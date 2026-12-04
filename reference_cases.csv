@@ -1,0 +1,31 @@
+id,category,title,sex,height_cm,weight_kg,form,target_mg_L,interval_h,smoker,heart_failure,cirrhosis,drug_factor,already_on,current_level,measured_level,current_dose,steady_state,expected_status,expected_dosing_weight,expected_loading_mg,expected_infusion_mg_h,expected_oral_dose_mg,expected_adjusted,flags_or_reason
+T01,Dosing weight and IV start,"IV initiation, ideal-weight male",Male,175,70,Aminophylline IV,10,,False,False,False,none,,,,,,ok,70.0,440.0,35.0,,,
+T02,Dosing weight and IV start,"IV initiation, female",Female,160,60,Aminophylline IV,10,,False,False,False,none,,,,,,ok,52.38,325.0,26.0,,,
+T03,Dosing weight and IV start,Obese male uses IBW,Male,170,110,Aminophylline IV,10,,False,False,False,none,,,,,,ok,65.94,410.0,33.0,,,
+T04,Dosing weight and IV start,Underweight female uses actual weight,Female,165,42,Aminophylline IV,10,,False,False,False,none,,,,,,ok,42.0,265.0,21.0,,,
+T05,Clearance factors,"Smoker, theophylline IV",Male,178,75,Theophylline IV,10,,True,False,False,none,,,,,,ok,73.18,365.0,47.0,,,
+T06,Clearance factors,Heart failure,Female,160,60,Aminophylline IV,10,,False,True,False,none,,,,,,ok,52.38,325.0,13.0,,,
+T07,Clearance factors,Cirrhosis,Male,170,80,Aminophylline IV,10,,False,False,True,none,,,,,,ok,65.94,410.0,16.0,,,
+T08,Clearance factors,Heart failure and cirrhosis,Male,170,80,Aminophylline IV,10,,False,True,True,none,,,,,,ok,65.94,410.0,8.0,,,
+T09,Clearance factors,Clearance-lowering drug,Male,175,70,Aminophylline IV,10,,False,False,False,low,,,,,,ok,70.0,440.0,21.0,,,
+T10,Clearance factors,Enzyme inducer,Male,175,70,Aminophylline IV,10,,False,False,False,high,,,,,,ok,70.0,440.0,56.0,,,
+T11,Clearance factors,Smoker plus inducer,Male,175,70,Theophylline IV,8,,True,False,False,high,,,,,,ok,70.0,280.0,57.0,,,
+T12,Loading when already on drug,"Already on theophylline, level 6",Male,175,70,Aminophylline IV,10,,False,False,False,none,True,6,,,,ok,70.0,175.0,35.0,,,
+T13,Loading when already on drug,"Already on drug, level above target",Male,175,70,Aminophylline IV,10,,False,False,False,none,True,12,,,,ok,70.0,0.0,35.0,,,
+T14,Loading when already on drug,"Already on aminophylline, level 9",Male,165,68,Aminophylline IV,10,,False,False,False,none,True,9,,,,ok,61.41,40.0,31.0,,,
+T15,Safety caps,Loading exceeds 7 mg/kg cap,Male,175,70,Aminophylline IV,15,,False,False,False,none,,,,,,ok,70.0,655.0,53.0,,,blocked_cap
+T16,Safety caps,Infusion exceeds 1 mg/kg/h cap,Male,178,75,Aminophylline IV,15,,True,False,False,high,,,,,,ok,73.18,685.0,141.0,,,"blocked_cap,blocked_cap"
+T17,Safety caps,"Missing current level, prior exposure",Male,175,70,Aminophylline IV,10,,False,False,False,none,True,,,,,blocked,70.0,,,,,missing_current_level
+T18,Oral model,"Oral model, nonsmoker",Male,175,70,Theophylline oral,10,12,False,False,False,none,,,,,,ok,70.0,,,350.0,,
+T19,Oral model,"Oral model, smoker exceeds 900 mg/day boundary",Male,178,75,Theophylline oral,10,12,True,False,False,none,,,,,,ok,73.18,,,550.0,,blocked_cap
+T20,Oral model,"Oral model, heart failure q12h",Female,160,60,Theophylline oral,8,12,False,True,False,none,,,,,,ok,52.38,,,100.0,,
+T21,Oral model,"Oral model, q8h interval",Male,172,70,Theophylline oral,10,8,False,False,False,none,,,,,,ok,67.75,,,200.0,,
+T22,Level-based adjustment,"Oral adjustment, level 6 on 300 mg q12h",Male,178,75,Theophylline oral,10,12,True,False,False,none,,,6,300,,ok,73.18,,,,350.0,
+T23,Level-based adjustment,Oral adjustment hits 25% cap,Male,175,70,Theophylline oral,10,12,False,False,False,none,,,8,300,,ok,70.0,,,,350.0,
+T24,Level-based adjustment,"Oral adjustment, level slightly high",Male,175,70,Theophylline oral,10,12,False,False,False,none,,,11,400,,ok,70.0,,,,350.0,
+T25,Level-based adjustment,"Oral adjustment, level 15 to target 10",Male,175,70,Theophylline oral,10,12,False,False,False,none,,,15,600,,ok,70.0,,,,400.0,
+T26,Level-based adjustment,IV adjustment hits 25% cap,Male,175,70,Aminophylline IV,10,,False,False,False,none,,,8,30,,ok,70.0,,,,37.0,
+T27,Level-based adjustment,"IV adjustment, decrease",Male,175,70,Aminophylline IV,10,,False,False,False,none,,,14,40,,ok,70.0,,,,29.0,
+T28,Blocked cases,Level above automatic scope (18 mg/L),Male,175,70,Theophylline oral,10,12,False,False,False,none,,,18,600,,blocked,70.0,,,,,level_scope
+T29,Blocked cases,Level not at steady state,Male,175,70,Theophylline oral,10,12,False,False,False,none,,,6,300,False,blocked,70.0,,,,,not_steady
+T30,Blocked cases,Measured level of zero,Male,175,70,Theophylline oral,10,12,False,False,False,none,,,0,300,,blocked,70.0,,,,,level_scope
