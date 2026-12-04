@@ -1,0 +1,20 @@
+{
+  "build": "7.6-teaching",
+  "scope": "Engineering tests only; not clinical validation",
+  "core": {
+    "passed": 3075,
+    "failed": 0,
+    "failures": []
+  },
+  "browser": {
+    "browser": "Chromium / Playwright",
+    "passed": 68,
+    "failed": 0
+  },
+  "not_run": [
+    "GitHub Actions in the user repository",
+    "7.5 package (files unavailable in session)",
+    "Safari/iOS/Android",
+    "Independent clinical review"
+  ]
+}

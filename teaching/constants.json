@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "module": "theophylline",
+  "version": "7.6-teaching",
+  "reviewed": "2026-12-04",
+  "status_note": "Engineering/teaching constants. A label reference supports only the rows marked label_supported; model assumptions are inherited from the existing calculator and were NOT independently validated here.",
+  "constants": [
+    {
+      "id": "vd",
+      "value": "0.5 L/kg dosing weight",
+      "type": "model_assumption",
+      "source": "Existing calculator prototype",
+      "label_supported": false
+    },
+    {
+      "id": "cl",
+      "value": "0.04 L/kg/h dosing weight x factors",
+      "type": "model_assumption",
+      "source": "Existing calculator prototype",
+      "label_supported": false
+    },
+    {
+      "id": "smoker_factor",
+      "value": 1.6,
+      "type": "model_assumption",
+      "source": "Existing calculator prototype",
+      "label_supported": false
+    },
+    {
+      "id": "heart_failure_factor",
+      "value": 0.5,
+      "type": "model_assumption",
+      "source": "Existing calculator prototype",
+      "label_supported": false
+    },
+    {
+      "id": "cirrhosis_factor",
+      "value": 0.5,
+      "type": "model_assumption",
+      "source": "Existing calculator prototype",
+      "label_supported": false
+    },
+    {
+      "id": "interaction_factors",
+      "value": "0.6 lowers / 1.6 raises",
+      "type": "model_assumption",
+      "source": "Existing calculator prototype; drug-specific effects vary",
+      "label_supported": false
+    },
+    {
+      "id": "aminophylline_fraction",
+      "value": 0.8,
+      "type": "label_supported",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6d3d076-fc15-4178-b159-4100fc39066e",
+      "label_supported": true
+    },
+    {
+      "id": "dose_increase_cap",
+      "value": "about 25% of previous total daily dose",
+      "type": "label_supported",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
+      "label_supported": true
+    },
+    {
+      "id": "peak_sampling",
+      "value": "Peak at expected time at steady state; increase only after peak measured and dose tolerated; product-specific timing",
+      "type": "label_supported",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
+      "label_supported": true
+    },
+    {
+      "id": "target_scope",
+      "value": "5-15 mg/L teaching scope; levels above 15 not auto-adjusted",
+      "type": "prototype_boundary",
+      "source": "Prototype conservative scope",
+      "label_supported": false
+    },
+    {
+      "id": "loading_cap",
+      "value": "7 mg/kg dosing weight",
+      "type": "prototype_boundary",
+      "source": "Prototype conservative scope",
+      "label_supported": false
+    },
+    {
+      "id": "infusion_cap",
+      "value": "1 mg/kg/h dosing weight",
+      "type": "prototype_boundary",
+      "source": "Prototype conservative scope",
+      "label_supported": false
+    },
+    {
+      "id": "oral_daily_boundary",
+      "value": "900 mg/day",
+      "type": "prototype_boundary",
+      "source": "Prototype conservative scope; not a universal maximum",
+      "label_supported": false
+    },
+    {
+      "id": "rounding",
+      "value": "LD 5 mg; IV 1 mg/h; oral 50 mg; floating-point half-point guard 1e-9",
+      "type": "engineering_rule",
+      "source": "Teaching convention",
+      "label_supported": false
+    }
+  ]
+}

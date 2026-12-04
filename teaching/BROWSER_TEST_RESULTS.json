@@ -1,0 +1,347 @@
+{
+  "browser": "Chromium / Playwright",
+  "passed": 68,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "correct answer accepted T01",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 440 mg\n✔ Infusion: 35 mg/h"
+    },
+    {
+      "name": "worked solution shown T01",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T02",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 52.4 kg\n✔ Loading dose: 325 mg\n✔ Infusion: 26 mg/h"
+    },
+    {
+      "name": "worked solution shown T02",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 160 cm = 62.99 in → IBW = 52.38 kg; actual = 60 kg\nResult: 52.38 kg\n2. Clearanc"
+    },
+    {
+      "name": "correct answer accepted T03",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 65.9 kg\n✔ Loading dose: 410 mg\n✔ Infusion: 33 mg/h"
+    },
+    {
+      "name": "worked solution shown T03",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 170 cm = 66.93 in → IBW = 65.94 kg; actual = 110 kg\nResult: 65.94 kg\n2. Clearance"
+    },
+    {
+      "name": "correct answer accepted T04",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 42.0 kg\n✔ Loading dose: 265 mg\n✔ Infusion: 21 mg/h"
+    },
+    {
+      "name": "worked solution shown T04",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 165 cm = 64.96 in → IBW = 56.91 kg; actual = 42 kg\nResult: 42.00 kg\n2. Clearanc"
+    },
+    {
+      "name": "correct answer accepted T05",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 73.2 kg\n✔ Loading dose: 365 mg\n✔ Infusion: 47 mg/h"
+    },
+    {
+      "name": "worked solution shown T05",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T06",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 52.4 kg\n✔ Loading dose: 325 mg\n✔ Infusion: 13 mg/h"
+    },
+    {
+      "name": "worked solution shown T06",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 160 cm = 62.99 in → IBW = 52.38 kg; actual = 60 kg\nResult: 52.38 kg\n2. Clearanc"
+    },
+    {
+      "name": "correct answer accepted T07",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 65.9 kg\n✔ Loading dose: 410 mg\n✔ Infusion: 16 mg/h"
+    },
+    {
+      "name": "worked solution shown T07",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 170 cm = 66.93 in → IBW = 65.94 kg; actual = 80 kg\nResult: 65.94 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T08",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 65.9 kg\n✔ Loading dose: 410 mg\n✔ Infusion: 8 mg/h"
+    },
+    {
+      "name": "worked solution shown T08",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 170 cm = 66.93 in → IBW = 65.94 kg; actual = 80 kg\nResult: 65.94 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T09",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 440 mg\n✔ Infusion: 21 mg/h"
+    },
+    {
+      "name": "worked solution shown T09",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T10",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 440 mg\n✔ Infusion: 56 mg/h"
+    },
+    {
+      "name": "worked solution shown T10",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T11",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 280 mg\n✔ Infusion: 57 mg/h"
+    },
+    {
+      "name": "worked solution shown T11",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T12",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 175 mg\n✔ Infusion: 35 mg/h"
+    },
+    {
+      "name": "worked solution shown T12",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T13",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 0 mg\n✔ Infusion: 35 mg/h"
+    },
+    {
+      "name": "worked solution shown T13",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T14",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 61.4 kg\n✔ Loading dose: 40 mg\n✔ Infusion: 31 mg/h"
+    },
+    {
+      "name": "worked solution shown T14",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 165 cm = 64.96 in → IBW = 61.41 kg; actual = 68 kg\nResult: 61.41 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T15",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Cap flags: loading cap\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 655 mg\n✔ Infusion: 53 mg/h"
+    },
+    {
+      "name": "worked solution shown T15",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T16",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Cap flags: loading and infusion caps\n✔ Dosing weight: 73.2 kg\n✔ Loading dose: 685 mg\n✔ Infusion: 141 mg/h"
+    },
+    {
+      "name": "worked solution shown T16",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T17",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Dosing weight: 70.0 kg"
+    },
+    {
+      "name": "worked solution shown T17",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T18",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Oral dose: 350 mg per interval"
+    },
+    {
+      "name": "worked solution shown T18",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T19",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Cap flags: oral daily boundary\n✔ Dosing weight: 73.2 kg\n✔ Oral dose: 550 mg per interval"
+    },
+    {
+      "name": "worked solution shown T19",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T20",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 52.4 kg\n✔ Oral dose: 100 mg per interval"
+    },
+    {
+      "name": "worked solution shown T20",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 160 cm = 62.99 in → IBW = 52.38 kg; actual = 60 kg\nResult: 52.38 kg\n2. Clearanc"
+    },
+    {
+      "name": "correct answer accepted T21",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 67.7 kg\n✔ Oral dose: 200 mg per interval"
+    },
+    {
+      "name": "worked solution shown T21",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 172 cm = 67.72 in → IBW = 67.75 kg; actual = 70 kg\nResult: 67.75 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T22",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 73.2 kg\n✔ Adjusted dose: 350"
+    },
+    {
+      "name": "worked solution shown T22",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T23",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Adjusted dose: 350"
+    },
+    {
+      "name": "worked solution shown T23",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T24",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Adjusted dose: 350"
+    },
+    {
+      "name": "worked solution shown T24",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T25",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Adjusted dose: 400"
+    },
+    {
+      "name": "worked solution shown T25",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T26",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Adjusted dose: 37"
+    },
+    {
+      "name": "worked solution shown T26",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T27",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Adjusted dose: 29"
+    },
+    {
+      "name": "worked solution shown T27",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T28",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Dosing weight: 70.0 kg"
+    },
+    {
+      "name": "worked solution shown T28",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T29",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Dosing weight: 70.0 kg"
+    },
+    {
+      "name": "worked solution shown T29",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "correct answer accepted T30",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Dosing weight: 70.0 kg"
+    },
+    {
+      "name": "worked solution shown T30",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+    },
+    {
+      "name": "wrong rounded answer 400 flagged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "explore IV case",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2.800 L/h; Vd = 35.00 L; t½ = 8.66 h\nResult: CL 2.80 L/h · Vd 35.0 L · t½ 8.7 h\n3. Loading dose / جرعة التحميل\nFormula: LD = (target − current level) × Vd ÷ S; S = 0.8 for aminophylline, 1 for theophylline; round to 5 mg\nWorking: (10 − 0) × 35.00 ÷ 0.8 = 437.5 mg → 440 mg\nResult: 440 mg (6.3 mg/kg)\n4. Maintenance infusion / جرعة الإدامة\nFormula: Rate = target × CL ÷ S; round to 1 mg/h\nWorking: 10 × 2.800 ÷ 0.8 = 35.00 → 35 mg/h\nResult: 35 mg/h (0.50 mg/kg/h)\n5. Check predicted level / فحص المستوى المتوقع\nFormula: Css = S × rate ÷ CL\nWorking: 0.8 × 35 ÷ 2.800 = 10.00\nResult: 10.0 mg/L\nEducational result only. Population estimates do not replace measured levels, clinical review or the exact product label."
+    },
+    {
+      "name": "explore invalid target blocked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "explore unknown steady state blocked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "explore toxic level blocked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile no horizontal overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no JavaScript errors",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no innerHTML in UI source",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}
