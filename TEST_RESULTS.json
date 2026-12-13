@@ -1,20 +1,21 @@
 {
-  "build": "7.6-teaching",
-  "scope": "Engineering tests only; not clinical validation",
-  "core": {
-    "passed": 3075,
+  "build": "7.6-research",
+  "scope": "Engineering regression only; NOT clinical validation",
+  "core_tests": {
+    "passed": 4197,
     "failed": 0,
     "failures": []
   },
-  "browser": {
+  "browser_tests": {
     "browser": "Chromium / Playwright",
-    "passed": 68,
+    "passed": 131,
     "failed": 0
   },
+  "index_sha256": "7f2f719964c78039052da9151b6bc148ca709ba00b5110c5e9bc0e43354e4991",
   "not_run": [
     "GitHub Actions in the user repository",
-    "7.5 package (files unavailable in session)",
-    "Safari/iOS/Android",
-    "Independent clinical review"
+    "Safari / iOS / Android",
+    "Independent clinical review",
+    "Live deployment"
   ]
 }

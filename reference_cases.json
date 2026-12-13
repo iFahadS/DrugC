@@ -14,18 +14,14 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "ok",
-      "LD_raw": 437.5,
+      "half": 8.66434,
       "LD": 440.0,
-      "LD_status": null,
       "rate": 35.0,
-      "rate_status": null,
-      "ss": 10.0,
-      "half": 8.66434
+      "ss": 10.0
     }
   },
   {
@@ -43,18 +39,14 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 52.38189,
       "CL": 2.095276,
       "V": 26.190945,
-      "factor": 1.0,
-      "status": "ok",
-      "LD_raw": 327.386811,
+      "half": 8.66434,
       "LD": 325.0,
-      "LD_status": null,
       "rate": 26.0,
-      "rate_status": null,
-      "ss": 9.927095,
-      "half": 8.66434
+      "ss": 9.927095
     }
   },
   {
@@ -72,18 +64,14 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 65.937008,
       "CL": 2.63748,
       "V": 32.968504,
-      "factor": 1.0,
-      "status": "ok",
-      "LD_raw": 412.106299,
+      "half": 8.66434,
       "LD": 410.0,
-      "LD_status": null,
       "rate": 33.0,
-      "rate_status": null,
-      "ss": 10.009553,
-      "half": 8.66434
+      "ss": 10.009553
     }
   },
   {
@@ -101,18 +89,14 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 42.0,
       "CL": 1.68,
       "V": 21.0,
-      "factor": 1.0,
-      "status": "ok",
-      "LD_raw": 262.5,
+      "half": 8.66434,
       "LD": 265.0,
-      "LD_status": null,
       "rate": 21.0,
-      "rate_status": null,
-      "ss": 10.0,
-      "half": 8.66434
+      "ss": 10.0
     }
   },
   {
@@ -130,18 +114,14 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 73.181102,
       "CL": 4.683591,
       "V": 36.590551,
-      "factor": 1.6,
-      "status": "ok",
-      "LD_raw": 365.905512,
+      "half": 5.415212,
       "LD": 365.0,
-      "LD_status": null,
       "rate": 47.0,
-      "rate_status": null,
-      "ss": 10.035036,
-      "half": 5.415212
+      "ss": 10.035036
     }
   },
   {
@@ -159,18 +139,14 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 52.38189,
       "CL": 1.047638,
       "V": 26.190945,
-      "factor": 0.5,
-      "status": "ok",
-      "LD_raw": 327.386811,
+      "half": 17.32868,
       "LD": 325.0,
-      "LD_status": null,
       "rate": 13.0,
-      "rate_status": null,
-      "ss": 9.927095,
-      "half": 17.32868
+      "ss": 9.927095
     }
   },
   {
@@ -188,18 +164,14 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 65.937008,
       "CL": 1.31874,
       "V": 32.968504,
-      "factor": 0.5,
-      "status": "ok",
-      "LD_raw": 412.106299,
+      "half": 17.32868,
       "LD": 410.0,
-      "LD_status": null,
       "rate": 16.0,
-      "rate_status": null,
-      "ss": 9.706234,
-      "half": 17.32868
+      "ss": 9.706234
     }
   },
   {
@@ -217,18 +189,14 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 65.937008,
       "CL": 0.65937,
       "V": 32.968504,
-      "factor": 0.25,
-      "status": "ok",
-      "LD_raw": 412.106299,
+      "half": 34.657359,
       "LD": 410.0,
-      "LD_status": null,
       "rate": 8.0,
-      "rate_status": null,
-      "ss": 9.706234,
-      "half": 34.657359
+      "ss": 9.706234
     }
   },
   {
@@ -246,18 +214,14 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 1.68,
       "V": 35.0,
-      "factor": 0.6,
-      "status": "ok",
-      "LD_raw": 437.5,
+      "half": 14.440566,
       "LD": 440.0,
-      "LD_status": null,
       "rate": 21.0,
-      "rate_status": null,
-      "ss": 10.0,
-      "half": 14.440566
+      "ss": 10.0
     }
   },
   {
@@ -275,18 +239,14 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 4.48,
       "V": 35.0,
-      "factor": 1.6,
-      "status": "ok",
-      "LD_raw": 437.5,
+      "half": 5.415212,
       "LD": 440.0,
-      "LD_status": null,
       "rate": 56.0,
-      "rate_status": null,
-      "ss": 10.0,
-      "half": 5.415212
+      "ss": 10.0
     }
   },
   {
@@ -304,18 +264,14 @@
     "target": 8,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 7.168,
       "V": 35.0,
-      "factor": 2.56,
-      "status": "ok",
-      "LD_raw": 280.0,
+      "half": 3.384508,
       "LD": 280.0,
-      "LD_status": null,
       "rate": 57.0,
-      "rate_status": null,
-      "ss": 7.952009,
-      "half": 3.384508
+      "ss": 7.952009
     }
   },
   {
@@ -335,18 +291,14 @@
     "on": true,
     "cur": 6,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "ok",
-      "LD_raw": 175.0,
+      "half": 8.66434,
       "LD": 175.0,
-      "LD_status": null,
       "rate": 35.0,
-      "rate_status": null,
-      "ss": 10.0,
-      "half": 8.66434
+      "ss": 10.0
     }
   },
   {
@@ -366,18 +318,14 @@
     "on": true,
     "cur": 12,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "ok",
-      "LD_raw": 0.0,
+      "half": 8.66434,
       "LD": 0.0,
-      "LD_status": null,
       "rate": 35.0,
-      "rate_status": null,
-      "ss": 10.0,
-      "half": 8.66434
+      "ss": 10.0
     }
   },
   {
@@ -397,18 +345,14 @@
     "on": true,
     "cur": 9,
     "expected": {
+      "status": "ok",
       "dw": 61.409449,
       "CL": 2.456378,
       "V": 30.704724,
-      "factor": 1.0,
-      "status": "ok",
-      "LD_raw": 38.380906,
+      "half": 8.66434,
       "LD": 40.0,
-      "LD_status": null,
       "rate": 31.0,
-      "rate_status": null,
-      "ss": 10.096166,
-      "half": 8.66434
+      "ss": 10.096166
     }
   },
   {
@@ -426,18 +370,15 @@
     "target": 15,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "ok",
-      "LD_raw": 656.25,
+      "half": 8.66434,
       "LD": 655.0,
-      "LD_status": "blocked_cap",
       "rate": 53.0,
-      "rate_status": null,
       "ss": 15.142857,
-      "half": 8.66434
+      "LD_status": "blocked_cap"
     }
   },
   {
@@ -455,18 +396,16 @@
     "target": 15,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 73.181102,
       "CL": 7.493745,
       "V": 36.590551,
-      "factor": 2.56,
-      "status": "ok",
-      "LD_raw": 686.072835,
+      "half": 3.384508,
       "LD": 685.0,
-      "LD_status": "blocked_cap",
       "rate": 141.0,
-      "rate_status": "blocked_cap",
       "ss": 15.052554,
-      "half": 3.384508
+      "LD_status": "blocked_cap",
+      "rate_status": "blocked_cap"
     }
   },
   {
@@ -485,13 +424,12 @@
     "tau": 12,
     "on": true,
     "expected": {
+      "status": "blocked",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "blocked",
-      "reason": "missing_current_level",
-      "half": 8.66434
+      "half": 8.66434,
+      "reason": "missing_current_level"
     }
   },
   {
@@ -509,17 +447,14 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "ok",
-      "dm": 336.0,
+      "half": 8.66434,
       "dose": 350.0,
       "daily": 700.0,
-      "dose_status": null,
-      "avg": 10.416667,
-      "half": 8.66434
+      "avg": 10.416667
     }
   },
   {
@@ -537,17 +472,15 @@
     "target": 10,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 73.181102,
       "CL": 4.683591,
       "V": 36.590551,
-      "factor": 1.6,
-      "status": "ok",
-      "dm": 562.030866,
+      "half": 5.415212,
       "dose": 550.0,
       "daily": 1100.0,
-      "dose_status": "blocked_cap",
       "avg": 9.785939,
-      "half": 5.415212
+      "dose_status": "blocked_cap"
     }
   },
   {
@@ -565,17 +498,14 @@
     "target": 8,
     "tau": 12,
     "expected": {
+      "status": "ok",
       "dw": 52.38189,
       "CL": 1.047638,
       "V": 26.190945,
-      "factor": 0.5,
-      "status": "ok",
-      "dm": 100.573228,
+      "half": 17.32868,
       "dose": 100.0,
       "daily": 200.0,
-      "dose_status": null,
-      "avg": 7.954403,
-      "half": 17.32868
+      "avg": 7.954403
     }
   },
   {
@@ -593,17 +523,14 @@
     "target": 10,
     "tau": 8,
     "expected": {
+      "status": "ok",
       "dw": 67.748031,
       "CL": 2.709921,
       "V": 33.874016,
-      "factor": 1.0,
-      "status": "ok",
-      "dm": 216.793701,
+      "half": 8.66434,
       "dose": 200.0,
       "daily": 600.0,
-      "dose_status": null,
-      "avg": 9.22536,
-      "half": 8.66434
+      "avg": 9.22536
     }
   },
   {
@@ -622,16 +549,14 @@
     "tau": 12,
     "level": 6,
     "dose": 300,
+    "steady": true,
     "expected": {
+      "status": "ok",
       "dw": 73.181102,
       "CL": 4.683591,
       "V": 36.590551,
-      "factor": 1.6,
-      "status": "ok",
-      "adjusted": 350.0,
-      "raw": 375.0,
-      "q": 1.25,
-      "half": 5.415212
+      "half": 5.415212,
+      "adjusted": 350.0
     }
   },
   {
@@ -650,16 +575,14 @@
     "tau": 12,
     "level": 8,
     "dose": 300,
+    "steady": true,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "ok",
-      "adjusted": 350.0,
-      "raw": 375.0,
-      "q": 1.25,
-      "half": 8.66434
+      "half": 8.66434,
+      "adjusted": 350.0
     }
   },
   {
@@ -678,16 +601,14 @@
     "tau": 12,
     "level": 11,
     "dose": 400,
+    "steady": true,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "ok",
-      "adjusted": 350.0,
-      "raw": 363.636364,
-      "q": 0.909091,
-      "half": 8.66434
+      "half": 8.66434,
+      "adjusted": 350.0
     }
   },
   {
@@ -706,16 +627,14 @@
     "tau": 12,
     "level": 15,
     "dose": 600,
+    "steady": true,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "ok",
-      "adjusted": 400.0,
-      "raw": 400.0,
-      "q": 0.666667,
-      "half": 8.66434
+      "half": 8.66434,
+      "adjusted": 400.0
     }
   },
   {
@@ -734,16 +653,14 @@
     "tau": 12,
     "level": 8,
     "dose": 30,
+    "steady": true,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "ok",
-      "adjusted": 37.0,
-      "raw": 37.5,
-      "q": 1.25,
-      "half": 8.66434
+      "half": 8.66434,
+      "adjusted": 37.0
     }
   },
   {
@@ -762,16 +679,14 @@
     "tau": 12,
     "level": 14,
     "dose": 40,
+    "steady": true,
     "expected": {
+      "status": "ok",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "ok",
-      "adjusted": 29.0,
-      "raw": 28.571429,
-      "q": 0.714286,
-      "half": 8.66434
+      "half": 8.66434,
+      "adjusted": 29.0
     }
   },
   {
@@ -790,14 +705,14 @@
     "tau": 12,
     "level": 18,
     "dose": 600,
+    "steady": true,
     "expected": {
+      "status": "blocked",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "blocked",
-      "reason": "level_scope",
-      "half": 8.66434
+      "half": 8.66434,
+      "reason": "level_scope"
     }
   },
   {
@@ -818,13 +733,12 @@
     "dose": 300,
     "steady": false,
     "expected": {
+      "status": "blocked",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "blocked",
-      "reason": "not_steady",
-      "half": 8.66434
+      "half": 8.66434,
+      "reason": "not_steady"
     }
   },
   {
@@ -843,14 +757,14 @@
     "tau": 12,
     "level": 0,
     "dose": 300,
+    "steady": true,
     "expected": {
+      "status": "blocked",
       "dw": 70.0,
       "CL": 2.8,
       "V": 35.0,
-      "factor": 1.0,
-      "status": "blocked",
-      "reason": "level_scope",
-      "half": 8.66434
+      "half": 8.66434,
+      "reason": "level_scope"
     }
   }
 ]

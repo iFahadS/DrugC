@@ -1,6 +1,6 @@
 # Theophylline reference case bank (30 synthetic cases)
 
-Answers were produced by two independent calculation paths (floating-point and exact fractions) and then reproduced by the browser JavaScript. They are teaching answers for the stated model, not clinical recommendations.
+Answers come from an independent exact-fraction solver (`tests/gen_reference.py`) and are reproduced by the browser JavaScript. Teaching answers for the stated simplified model — not clinical recommendations.
 
 | ID | Case | Expected result |
 |---|---|---|
@@ -25,12 +25,12 @@ Answers were produced by two independent calculation paths (floating-point and e
 | T19 | Oral model, smoker exceeds 900 mg/day boundary | Oral 550 mg q12h (flag: daily boundary) |
 | T20 | Oral model, heart failure q12h | Oral 100 mg q12h |
 | T21 | Oral model, q8h interval | Oral 200 mg q8h |
-| T22 | Oral adjustment, level 6 on 300 mg q12h | Adjusted 350 |
-| T23 | Oral adjustment hits 25% cap | Adjusted 350 |
-| T24 | Oral adjustment, level slightly high | Adjusted 350 |
-| T25 | Oral adjustment, level 15 to target 10 | Adjusted 400 |
-| T26 | IV adjustment hits 25% cap | Adjusted 37 |
-| T27 | IV adjustment, decrease | Adjusted 29 |
+| T22 | Oral adjustment, level 6 on 300 mg q12h | Adjusted 350 mg q12h |
+| T23 | Oral adjustment hits 25% cap | Adjusted 350 mg q12h |
+| T24 | Oral adjustment, level slightly high | Adjusted 350 mg q12h |
+| T25 | Oral adjustment, level 15 to target 10 | Adjusted 400 mg q12h |
+| T26 | IV adjustment hits 25% cap | Adjusted 37 mg/h |
+| T27 | IV adjustment, decrease | Adjusted 29 mg/h |
 | T28 | Level above automatic scope (18 mg/L) | Blocked: level_scope |
 | T29 | Level not at steady state | Blocked: not_steady |
 | T30 | Measured level of zero | Blocked: level_scope |

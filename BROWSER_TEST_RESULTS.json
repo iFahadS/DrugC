@@ -1,345 +1,660 @@
 {
   "browser": "Chromium / Playwright",
-  "passed": 68,
+  "passed": 131,
   "failed": 0,
   "checks": [
     {
-      "name": "correct answer accepted T01",
+      "name": "all rewritten modules blocked by default",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no duplicate IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "teaching mode visible, others hidden",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "teaching badge text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "teaching correct answer accepted T01",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 440 mg\n✔ Infusion: 35 mg/h"
     },
     {
-      "name": "worked solution shown T01",
+      "name": "teaching worked solution T01",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T02",
+      "name": "teaching correct answer accepted T02",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 52.4 kg\n✔ Loading dose: 325 mg\n✔ Infusion: 26 mg/h"
     },
     {
-      "name": "worked solution shown T02",
+      "name": "teaching worked solution T02",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 160 cm = 62.99 in → IBW = 52.38 kg; actual = 60 kg\nResult: 52.38 kg\n2. Clearanc"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 160 cm = 62.99 in → IBW = 52.38 kg; actual = 60 kg\nResult: 52.38 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 52.38 × 1.000 = "
     },
     {
-      "name": "correct answer accepted T03",
+      "name": "teaching correct answer accepted T03",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 65.9 kg\n✔ Loading dose: 410 mg\n✔ Infusion: 33 mg/h"
     },
     {
-      "name": "worked solution shown T03",
+      "name": "teaching worked solution T03",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 170 cm = 66.93 in → IBW = 65.94 kg; actual = 110 kg\nResult: 65.94 kg\n2. Clearance"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 170 cm = 66.93 in → IBW = 65.94 kg; actual = 110 kg\nResult: 65.94 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 65.94 × 1.000 = 2"
     },
     {
-      "name": "correct answer accepted T04",
+      "name": "teaching correct answer accepted T04",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 42.0 kg\n✔ Loading dose: 265 mg\n✔ Infusion: 21 mg/h"
     },
     {
-      "name": "worked solution shown T04",
+      "name": "teaching worked solution T04",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 165 cm = 64.96 in → IBW = 56.91 kg; actual = 42 kg\nResult: 42.00 kg\n2. Clearanc"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 165 cm = 64.96 in → IBW = 56.91 kg; actual = 42 kg\nResult: 42.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 42.00 × 1.000 = "
     },
     {
-      "name": "correct answer accepted T05",
+      "name": "teaching correct answer accepted T05",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 73.2 kg\n✔ Loading dose: 365 mg\n✔ Infusion: 47 mg/h"
     },
     {
-      "name": "worked solution shown T05",
+      "name": "teaching worked solution T05",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: smoker ×1.6 → product 1.600. CL = 0.04 × 73.1"
     },
     {
-      "name": "correct answer accepted T06",
+      "name": "teaching correct answer accepted T06",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 52.4 kg\n✔ Loading dose: 325 mg\n✔ Infusion: 13 mg/h"
     },
     {
-      "name": "worked solution shown T06",
+      "name": "teaching worked solution T06",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 160 cm = 62.99 in → IBW = 52.38 kg; actual = 60 kg\nResult: 52.38 kg\n2. Clearanc"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 160 cm = 62.99 in → IBW = 52.38 kg; actual = 60 kg\nResult: 52.38 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: heart failure ×0.5 → product 0.500. CL = 0."
     },
     {
-      "name": "correct answer accepted T07",
+      "name": "teaching correct answer accepted T07",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 65.9 kg\n✔ Loading dose: 410 mg\n✔ Infusion: 16 mg/h"
     },
     {
-      "name": "worked solution shown T07",
+      "name": "teaching worked solution T07",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 170 cm = 66.93 in → IBW = 65.94 kg; actual = 80 kg\nResult: 65.94 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 170 cm = 66.93 in → IBW = 65.94 kg; actual = 80 kg\nResult: 65.94 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: cirrhosis ×0.5 → product 0.500. CL = 0.04 × 6"
     },
     {
-      "name": "correct answer accepted T08",
+      "name": "teaching correct answer accepted T08",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 65.9 kg\n✔ Loading dose: 410 mg\n✔ Infusion: 8 mg/h"
     },
     {
-      "name": "worked solution shown T08",
+      "name": "teaching worked solution T08",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 170 cm = 66.93 in → IBW = 65.94 kg; actual = 80 kg\nResult: 65.94 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 170 cm = 66.93 in → IBW = 65.94 kg; actual = 80 kg\nResult: 65.94 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: heart failure ×0.5, cirrhosis ×0.5 → product "
     },
     {
-      "name": "correct answer accepted T09",
+      "name": "teaching correct answer accepted T09",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 440 mg\n✔ Infusion: 21 mg/h"
     },
     {
-      "name": "worked solution shown T09",
+      "name": "teaching worked solution T09",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: clearance-lowering drug ×0.6 → product 0.600."
     },
     {
-      "name": "correct answer accepted T10",
+      "name": "teaching correct answer accepted T10",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 440 mg\n✔ Infusion: 56 mg/h"
     },
     {
-      "name": "worked solution shown T10",
+      "name": "teaching worked solution T10",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: enzyme inducer ×1.6 → product 1.600. CL = 0.0"
     },
     {
-      "name": "correct answer accepted T11",
+      "name": "teaching correct answer accepted T11",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 280 mg\n✔ Infusion: 57 mg/h"
     },
     {
-      "name": "worked solution shown T11",
+      "name": "teaching worked solution T11",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: smoker ×1.6, enzyme inducer ×1.6 → product 2."
     },
     {
-      "name": "correct answer accepted T12",
+      "name": "teaching correct answer accepted T12",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 175 mg\n✔ Infusion: 35 mg/h"
     },
     {
-      "name": "worked solution shown T12",
+      "name": "teaching worked solution T12",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T13",
+      "name": "teaching correct answer accepted T13",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 0 mg\n✔ Infusion: 35 mg/h"
     },
     {
-      "name": "worked solution shown T13",
+      "name": "teaching worked solution T13",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T14",
+      "name": "teaching correct answer accepted T14",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 61.4 kg\n✔ Loading dose: 40 mg\n✔ Infusion: 31 mg/h"
     },
     {
-      "name": "worked solution shown T14",
+      "name": "teaching worked solution T14",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 165 cm = 64.96 in → IBW = 61.41 kg; actual = 68 kg\nResult: 61.41 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 165 cm = 64.96 in → IBW = 61.41 kg; actual = 68 kg\nResult: 61.41 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 61.41 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T15",
+      "name": "teaching correct answer accepted T15",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Cap flags: loading cap\n✔ Dosing weight: 70.0 kg\n✔ Loading dose: 655 mg\n✔ Infusion: 53 mg/h"
     },
     {
-      "name": "worked solution shown T15",
+      "name": "teaching worked solution T15",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T16",
+      "name": "teaching correct answer accepted T16",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Cap flags: loading and infusion caps\n✔ Dosing weight: 73.2 kg\n✔ Loading dose: 685 mg\n✔ Infusion: 141 mg/h"
     },
     {
-      "name": "worked solution shown T16",
+      "name": "teaching worked solution T16",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: smoker ×1.6, enzyme inducer ×1.6 → product 2."
     },
     {
-      "name": "correct answer accepted T17",
+      "name": "teaching correct answer accepted T17",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Dosing weight: 70.0 kg"
     },
     {
-      "name": "worked solution shown T17",
+      "name": "teaching worked solution T17",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T18",
+      "name": "teaching correct answer accepted T18",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Oral dose: 350 mg per interval"
     },
     {
-      "name": "worked solution shown T18",
+      "name": "teaching worked solution T18",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T19",
+      "name": "teaching correct answer accepted T19",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Cap flags: oral daily boundary\n✔ Dosing weight: 73.2 kg\n✔ Oral dose: 550 mg per interval"
     },
     {
-      "name": "worked solution shown T19",
+      "name": "teaching worked solution T19",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: smoker ×1.6 → product 1.600. CL = 0.04 × 73.1"
     },
     {
-      "name": "correct answer accepted T20",
+      "name": "teaching correct answer accepted T20",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 52.4 kg\n✔ Oral dose: 100 mg per interval"
     },
     {
-      "name": "worked solution shown T20",
+      "name": "teaching worked solution T20",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 160 cm = 62.99 in → IBW = 52.38 kg; actual = 60 kg\nResult: 52.38 kg\n2. Clearanc"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 45.5 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 160 cm = 62.99 in → IBW = 52.38 kg; actual = 60 kg\nResult: 52.38 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: heart failure ×0.5 → product 0.500. CL = 0."
     },
     {
-      "name": "correct answer accepted T21",
+      "name": "teaching correct answer accepted T21",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 67.7 kg\n✔ Oral dose: 200 mg per interval"
     },
     {
-      "name": "worked solution shown T21",
+      "name": "teaching worked solution T21",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 172 cm = 67.72 in → IBW = 67.75 kg; actual = 70 kg\nResult: 67.75 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 172 cm = 67.72 in → IBW = 67.75 kg; actual = 70 kg\nResult: 67.75 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 67.75 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T22",
+      "name": "teaching correct answer accepted T22",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 73.2 kg\n✔ Adjusted dose: 350"
     },
     {
-      "name": "worked solution shown T22",
+      "name": "teaching worked solution T22",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 178 cm = 70.08 in → IBW = 73.18 kg; actual = 75 kg\nResult: 73.18 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: smoker ×1.6 → product 1.600. CL = 0.04 × 73.1"
     },
     {
-      "name": "correct answer accepted T23",
-      "passed": true,
-      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Adjusted dose: 350"
-    },
-    {
-      "name": "worked solution shown T23",
-      "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
-    },
-    {
-      "name": "correct answer accepted T24",
+      "name": "teaching correct answer accepted T23",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Adjusted dose: 350"
     },
     {
-      "name": "worked solution shown T24",
+      "name": "teaching worked solution T23",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T25",
+      "name": "teaching correct answer accepted T24",
+      "passed": true,
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Adjusted dose: 350"
+    },
+    {
+      "name": "teaching worked solution T24",
+      "passed": true,
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
+    },
+    {
+      "name": "teaching correct answer accepted T25",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Adjusted dose: 400"
     },
     {
-      "name": "worked solution shown T25",
+      "name": "teaching worked solution T25",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T26",
+      "name": "teaching correct answer accepted T26",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Adjusted dose: 37"
     },
     {
-      "name": "worked solution shown T26",
+      "name": "teaching worked solution T26",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T27",
+      "name": "teaching correct answer accepted T27",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✔ Adjusted dose: 29"
     },
     {
-      "name": "worked solution shown T27",
+      "name": "teaching worked solution T27",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T28",
-      "passed": true,
-      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Dosing weight: 70.0 kg"
-    },
-    {
-      "name": "worked solution shown T28",
-      "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
-    },
-    {
-      "name": "correct answer accepted T29",
+      "name": "teaching correct answer accepted T28",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Dosing weight: 70.0 kg"
     },
     {
-      "name": "worked solution shown T29",
+      "name": "teaching worked solution T28",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "correct answer accepted T30",
+      "name": "teaching correct answer accepted T29",
       "passed": true,
       "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Dosing weight: 70.0 kg"
     },
     {
-      "name": "worked solution shown T30",
+      "name": "teaching worked solution T29",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance,"
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "wrong rounded answer 400 flagged",
+      "name": "teaching correct answer accepted T30",
       "passed": true,
-      "detail": ""
+      "detail": "All checked items match. Compare your reasoning with the worked solution.\n✔ Automatic regimen allowed: no / withheld\n✔ Dosing weight: 70.0 kg"
     },
     {
-      "name": "explore IV case",
+      "name": "teaching worked solution T30",
       "passed": true,
-      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2.800 L/h; Vd = 35.00 L; t½ = 8.66 h\nResult: CL 2.80 L/h · Vd 35.0 L · t½ 8.7 h\n3. Loading dose / جرعة التحميل\nFormula: LD = (target − current level) × Vd ÷ S; S = 0.8 for aminophylline, 1 for theophylline; round to 5 mg\nWorking: (10 − 0) × 35.00 ÷ 0.8 = 437.5 mg → 440 mg\nResult: 440 mg (6.3 mg/kg)\n4. Maintenance infusion / جرعة الإدامة\nFormula: Rate = target × CL ÷ S; round to 1 mg/h\nWorking: 10 × 2.800 ÷ 0.8 = 35.00 → 35 mg/h\nResult: 35 mg/h (0.50 mg/kg/h)\n5. Check predicted level / فحص المستوى المتوقع\nFormula: Css = S × rate ÷ CL\nWorking: 0.8 × 35 ÷ 2.800 = 10.00\nResult: 10.0 mg/L\nEducational result only. Population estimates do not replace measured levels, clinical review or the exact product label."
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "explore invalid target blocked",
+      "name": "teaching wrong rounded answer flagged",
       "passed": true,
-      "detail": ""
+      "detail": "1 item(s) need review. Open the worked solution and compare each step.\n✔ Automatic regimen allowed: yes\n✔ Cap flags: none\n✔ Dosing weight: 70.0 kg\n✖ Adjusted dose: 350"
     },
     {
-      "name": "explore unknown steady state blocked",
+      "name": "teaching explore IV case",
       "passed": true,
-      "detail": ""
+      "detail": "1. Dosing weight / وزن الجرعة\nFormula: IBW = 50 + 2.3 × (height in − 60); use actual weight if lower\nWorking: Height = 175 cm = 68.90 in → IBW = 70.46 kg; actual = 70 kg\nResult: 70.00 kg\n2. Clearance, Vd, half-life / التصفية والحجم\nFormula: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg × dosing weight; t½ = 0.693 × Vd / CL\nWorking: Factors: none (×1.000). CL = 0.04 × 70.00 × 1.000 = 2."
     },
     {
-      "name": "explore toxic level blocked",
-      "passed": true,
-      "detail": ""
-    },
-    {
-      "name": "mobile no horizontal overflow",
+      "name": "teaching invalid target",
       "passed": true,
       "detail": ""
     },
     {
-      "name": "no JavaScript errors",
+      "name": "teaching unknown steady state blocked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "teaching toxic level blocked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "dig supported UI calculates",
+      "passed": true,
+      "detail": "Educational calculation — independent review requiredNOT a treatment order. Successful input checks do not establish clinical suitability.Arithmetic candidate: 137.5 mcgInterval retained: 24 h.Target, measured level and proportional estimate refer to the same verified time. One-compartment model is approximate; not a clinical order.Calculation details and model values{\n  \"kind\": \"timed-digoxin-edu"
+    },
+    {
+      "name": "phen supported UI calculates",
+      "passed": true,
+      "detail": "Educational calculation — independent review requiredNOT a treatment order. Successful input checks do not establish clinical suitability.Arithmetic candidate: 350 mg/dayTwo-point nonlinear fit is sensitive to assay error; no statistical uncertainty estimate. Same-product administered-dose units; no salt conversion or formulation switching. Reassess after adequate equilibration; label generally at"
+    },
+    {
+      "name": "tacro supported UI calculates",
+      "passed": true,
+      "detail": "Educational calculation — independent review requiredNOT a treatment order. Successful input checks do not establish clinical suitability.Arithmetic candidate: 5 mg/dayEqual split: 2.5 mg every 12 h.Arithmetic estimate ONLY; not label-endorsed titration rule and not an individualized exposure model. No automatic start, interaction correction, target selection or product conversion.Calculation deta"
+    },
+    {
+      "name": "cyclo supported UI calculates",
+      "passed": true,
+      "detail": "Educational calculation — independent review requiredNOT a treatment order. Successful input checks do not establish clinical suitability.Arithmetic candidate: 250 mg/dayEqual split: 125 mg every 12 h.Arithmetic estimate ONLY; not label-endorsed titration rule and not an individualized exposure model. No automatic start, interaction correction, target selection or product conversion.Calculation de"
+    },
+    {
+      "name": "ped supported UI calculates",
+      "passed": true,
+      "detail": "Educational calculation — independent review requiredNOT a treatment order. Successful input checks do not establish clinical suitability.IV/IO referencemgmLEpinephrine IV/IO0.1 mg/mL ONLY; every 3–5 min in algorithm. Clinical timing follows full AHA pathway.0.66 at 0.1 mg/mLAmiodarone initial IV/IORefractory VF/pVT only; alternative to lidocaine.30060 at 5 mg/mLAmiodarone subsequent IV/IOAHA word"
+    },
+    {
+      "name": "split supported UI calculates",
+      "passed": true,
+      "detail": "Educational calculation — independent review requiredNOT a treatment order. Successful input checks do not establish clinical suitability.375 + 187.5 + 187.5 = 750 mcgArithmetic split only: 1/2 then 1/4 then 1/4, assessment before each dose. Confirm route-specific order and timing (label: every 6–8 h). No loading total is selected by this utility.Calculation details and model values{\n  \"total\": 75"
+    },
+    {
+      "name": "dig invalid input clears result {'hours': 5}",
+      "passed": true,
+      "detail": "Calculation withheldSample hours missing or outside research bounds 6–24No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "dig invalid input clears result {'days': 1}",
+      "passed": true,
+      "detail": "Calculation withheldLess than five model half-lives: measured-level fitting withheldNo numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "dig invalid input clears result {'targetVerified': ''}",
+      "passed": true,
+      "detail": "Calculation withheldTarget is for the SAME post-dose time, not average vs trough must be explicitly verified.No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "dig invalid input clears result {'toxicity': 'yes'}",
+      "passed": true,
+      "detail": "Calculation withheldSuspected toxicity / acute deterioration must be explicitly absent; unknown is not No.No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "phen invalid input clears result {'level2': 8}",
+      "passed": true,
+      "detail": "Calculation withheldPairs too similar for a stable two-point fit (research 5% separation rule)No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "phen invalid input clears result {'albumin': 25}",
+      "passed": true,
+      "detail": "Calculation withheldAlbumin g/L missing or outside research bounds 35–55No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "phen invalid input clears result {'form': 'IV'}",
+      "passed": true,
+      "detail": "Calculation withheldOnly unchanged oral product supported; IV loading not automatedNo numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "phen invalid input clears result {'days2': 2}",
+      "passed": true,
+      "detail": "Calculation withheldDays at second dose missing or outside research bounds 10–3650No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "tacro invalid input clears result {'trough': ''}",
+      "passed": true,
+      "detail": "Calculation withheldWhole-blood pre-dose C0, not C2 or random must be explicitly verified.No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "tacro invalid input clears result {'hours': 2}",
+      "passed": true,
+      "detail": "Calculation withheldHours after prior dose (scope +/-15 min) missing or outside research bounds 11.75–12.25No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "tacro invalid input clears result {'interaction': 'yes'}",
+      "passed": true,
+      "detail": "Calculation withheldRelevant interaction or recent medication change must be explicitly absent; unknown is not No.No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "tacro invalid input clears result {'maintenance': ''}",
+      "passed": true,
+      "detail": "Calculation withheldEstablished stable maintenance, not initiation / rejection / conversion must be explicitly verified.No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "cyclo invalid input clears result {'days': 1}",
+      "passed": true,
+      "detail": "Calculation withheldUnchanged days (conservative scope >=7) missing or outside research bounds 7–3650No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "cyclo invalid input clears result {'protocol': ''}",
+      "passed": true,
+      "detail": "Calculation withheldRecord local protocol and assayNo numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "cyclo invalid input clears result {'targetVerified': ''}",
+      "passed": true,
+      "detail": "Calculation withheldTarget and step limit authorized for organ, phase, assay and co-therapy must be explicitly verified.No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "ped invalid input clears result {'weightVerified': ''}",
+      "passed": true,
+      "detail": "Calculation withheldMeasured weight independently verified must be explicitly verified.No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "ped invalid input clears result {'ageDays': 20}",
+      "passed": true,
+      "detail": "Calculation withheldAge days missing or outside research bounds 28–6573.5No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "ped invalid input clears result {'conc': 0}",
+      "passed": true,
+      "detail": "Calculation withheldPrepared amiodarone mg/mL (prototype 1–50) missing or outside research bounds 1–50No numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "ped invalid input clears result {'adultJ': 200}",
+      "passed": true,
+      "detail": "Calculation withheldAdult/device ceiling conflicts with 4 J/kg second shock in this limited implementation; use full device/local protocolNo numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "split invalid input clears result {'total': 700}",
+      "passed": true,
+      "detail": "Calculation withheldQuarter-dose cannot be measured with this increment; do not round split doses independentlyNo numeric dose or alternate fallback is supplied."
+    },
+    {
+      "name": "phenytoin free UI works",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "paediatric nonshockable excludes shock/antiarrhythmic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy theophylline unverified sample blocked",
+      "passed": true,
+      "detail": "Calculation withheldRecord exact product, sample timing and unchanged days."
+    },
+    {
+      "name": "legacy theophylline 25% cap after rounding",
+      "passed": true,
+      "detail": "Theophylline resultDosing weight (IBW)73.2 kgClearance (factor x1.60) / Vd4.68 L/h / 36.6 LHalf-life5.4 hRecommended oral regimenPopulation estimate withheld: above the 900 mg/day prototype boundary (not a universal maximum). Separate measured-level arithmetic requires all sample checks.Current 300 mg q12h: predicted average5.3 mg/LAdjusted: 350 mg every 12 hProportional same-sample concentration "
+    },
+    {
+      "name": "legacy nonsteady blocked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy aminophylline conversion",
+      "passed": true,
+      "detail": "Theophylline resultDosing weight (IBW)70.0 kgClearance (factor x1.00) / Vd2.80 L/h / 35.0 LHalf-life8.7 hRecommended IV regimenLoading: 440 mg over 30 min6.3 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min).Infusion: 35 mg/hPer kg IBW0.50 mg/kg/hPredicted steady-state level10.0 mg/LLoading requires early post-distribution monitoring under the product/local protocol. Do not wait "
+    },
+    {
+      "name": "legacy half-point guard (exact 21.5 mg/h -> 22)",
+      "passed": true,
+      "detail": "Theophylline resultDosing weight (IBW)43.0 kgClearance (factor x1.00) / Vd1.72 L/h / 21.5 LHalf-life8.7 hRecommended IV regimenLoading: 270 mg over 30 min6.3 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min).Infusion: 22 mg/hPer kg IBW0.51 mg/kg/hPredicted steady-state level10.2 mg/LLoading requires early post-distribution monitoring under the product/local protocol. Do not wait "
+    },
+    {
+      "name": "legacy critical output intercepted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "run legacy guard",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "grun legacy guard",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "frun legacy guard",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "zrun legacy guard",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation dig",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation phen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation tacro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation cyclo",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation ped",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation theo",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation vanc",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation gent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation amik",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation tobra",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation linez",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation fluc",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation anticoag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation theotutor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reset clears dig result",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "global scope reset clears rewritten results",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "dig mobile page overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "phen mobile page overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "tacro mobile page overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cyclo mobile page overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ped mobile page overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "teaching mobile page overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no uncaught JavaScript errors",
       "passed": true,
       "detail": "[]"
     },
     {
-      "name": "no innerHTML in UI source",
+      "name": "teaching UI script has no innerHTML",
       "passed": true,
       "detail": ""
     }
