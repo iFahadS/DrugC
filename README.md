@@ -1,4 +1,4 @@
-# Clinical Dosing Suite 7.7.1 (research / educational)
+# Clinical Dosing Suite 7.8 (research / educational)
 
 نسخة بحثية تعليمية غير معتمدة سريريًا. اقرأ `DISCLAIMER.md` و`SCOPE.md` قبل أي استخدام.
 
@@ -14,7 +14,7 @@
 
 **للمراجعة والاختبار التلقائي (موصى به):** ارفع أيضًا
 - مجلد `tests/`
-- مجلد `data/`
+- مجلد `data/` (يشمل `equations.json`)
 - مجلد `.github/` (فيه `workflows/tests.yml`؛ مجلد مخفي في بعض الأجهزة)
 - `README.md` و`SCOPE.md` و`CASES.md` و`CHANGELOG.md` و`DISCLAIMER.md`
 - `.gitignore` و`.nojekyll`
@@ -25,7 +25,7 @@
 
 ## بعد الرفع
 1. Settings → Pages → اختر الفرع (`main`) والمجلد (`/ (root)`) ثم Save.
-2. افتح رابط الموقع وتأكد أن أعلى الصفحة يقول `Version 7.7.1-research`.
+2. افتح رابط الموقع وتأكد أن أعلى الصفحة يقول `Version 7.8-research`.
 3. افتح تبويب **Actions** وتأكد أن سير العمل `Tests` ينجح.
 4. إذا بقيت نسخة قديمة في المتصفح: أغلق كل تبويبات الموقع، امسح بيانات الموقع/الـService Worker، وأعد التحميل.
 

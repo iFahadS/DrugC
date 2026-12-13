@@ -1,5 +1,14 @@
 # Changelog
 
+## 7.8 — 2026-12-14
+- Added `data/equations.json`, an equation register (41 entries) with status and source for each constant; `tests/core.cjs` checks its integrity.
+- Linezolid: an indication is now required; dose and duration follow the label table (400 mg PO q12h for uncomplicated skin infections in adults, 600 mg q12h otherwise).
+- Fluconazole: systemic Candida regimen is now fixed 800 mg then 400 mg daily with the label wording (was weight-based 12/6 mg/kg).
+- Aminoglycosides: removed the unsupported "tobramycin-specific" ke option; relabelled the alternative equation; results now state the equation used.
+- Vancomycin: result states the population model and its difference from Matzke; infusion-rate note now quotes the label accurately.
+- Digoxin: model concentration shown only for tablets and IV (label-verified bioavailability).
+- `tests/legacy.py` grows to 97 checks (linezolid indications, fluconazole fixed regimen, aminoglycoside model note, tobramycin option removal); the new tests fail on 7.7.1.
+
 ## 7.7.1 — 2026-12-14
 - Removed the "Theophylline steps" panel and its code. Nothing teaching-related remains in `index.html`.
 - Decision recorded: vancomycin keeps the current population model.

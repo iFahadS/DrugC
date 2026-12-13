@@ -21,7 +21,7 @@ def agl(age,sex,ht,wt,scr,km,P,T):
     fem=sex=='Female';ibw=(45.5 if fem else 50)+2.3*max(0,ht/2.54-60)
     dw=wt if wt<ibw else (ibw+.4*(wt-ibw) if wt>1.2*ibw else ibw)
     crcl=max(0,(140-age)*dw/(72*scr))*(.85 if fem else 1)
-    ke={'sz':.00293*crcl+.014,'mz':.0024*crcl+.01,'tb':.0031*crcl+.01}[km];V=.25*dw;CL=ke*V;ti=.5
+    ke={'sz':.00293*crcl+.014,'mz':.0024*crcl+.01}[km];V=.25*dw;CL=ke*V;ti=.5
     rt=None
     for tt in [8,12,18,24,36,48,72]:
         if P*math.exp(-ke*(tt-ti))<=max(T,.01):rt=tt;break
@@ -59,7 +59,7 @@ async def main():
         r=await call('run');txt=await pg.locator('#out').inner_text()
         m=re.search(r'Infuse over at least\s*([\d.]+) h',txt);ld=re.search(r'(\d+) mg IV once',txt)
         t('vancomycin loading 25 mg/kg capped by 10 mg/min rate',bool(m and ld and int(ld.group(1))==2000 and abs(float(m.group(1))-2000/600)<0.06),(m and m.group(1),ld and ld.group(1),txt[:150]))
-        for drug,km,P,T,age,sex,ht,wt,scr in [('gent','sz',8,1,50,'Male',175,80,1.0),('gent','sz',10,1,70,'Female',160,60,1.4),('amik','mz',25,5,45,'Male',180,90,0.9),('tobra','tb',8,1,60,'Female',165,70,1.1)]:
+        for drug,km,P,T,age,sex,ht,wt,scr in [('gent','sz',8,1,50,'Male',175,80,1.0),('gent','sz',10,1,70,'Female',160,60,1.4),('amik','mz',25,5,45,'Male',180,90,0.9),('tobra','sz',8,1,60,'Female',165,70,1.1)]:
             await pg.locator(f'#drugs button[data-d="{drug}"]').click()
             await setv({'gdrug':drug,'gage':str(age),'gsex':sex,'ght':str(ht),'gwt':str(wt),'gscr':str(scr),'gunit':'mg','gdial':'No','gtrend':'Stable','gkm':km,'gp':str(P),'gt':str(T),'gd':'','gtau':''})
             r=await call('grun');txt=await pg.locator('#gout').inner_text();ref=agl(age,sex,ht,wt,scr,km,P,T)
@@ -69,11 +69,25 @@ async def main():
             if m and pt:
                 pk,tr=sim_peak_trough(int(m.group(1)),ref['CL'],ref['V'],int(m.group(2)),.5)
                 t(f'{drug} predicted peak/trough equal simulation',abs(float(pt.group(1))-pk)<0.06 and abs(float(pt.group(2))-tr)<0.06,(pt.groups(),pk,tr))
+        t('tobramycin-specific unsupported equation option removed',await pg.locator('#gkm option[value="tb"]').count()==0)
+        await pg.locator('#drugs button[data-d="tobra"]').click();await setv({'gdrug':'tobra','gkm':'sz'});await call('grun')
+        t('aminoglycoside result states the model used','Population model: ke = 0.00293 x CrCl + 0.014' in await pg.locator('#gout').inner_text())
         await pg.locator('#drugs button[data-d="fluc"]').click()
         async def fluc(vals):
             await setv({'fdial':'No','funit':'mg',**vals});await call('frun');return await pg.locator('#fout').inner_text()
         x=await fluc({'fage':'40','fsex':'Male','fwt':'72','fscr':'1','find':'Invasive candidiasis'});t('fluconazole normal renal: load 800 then 400','Load 800 mg once, then 400 mg every 24 h' in x,x[:200])
         x=await fluc({'fage':'70','fsex':'Female','fwt':'60','fscr':'1.5','find':'Invasive candidiasis'});t('fluconazole CrCl<=50: load capped at 400, maintenance halved','Load 400 mg once' in x and 'limited to 400 mg' in x,x[:260])
+        x=await fluc({'fage':'40','fsex':'Male','fwt':'50','fscr':'1','find':'Invasive candidiasis'});t('fluconazole fixed (not weight-based) regimen at 50 kg','Load 800 mg once, then 400 mg every 24 h' in x and 'optimal dosage has not been established' in x,x[:260])
+        x=await fluc({'fage':'40','fsex':'Male','fwt':'110','fscr':'1','find':'Invasive candidiasis'});t('fluconazole fixed regimen at 110 kg','Load 800 mg once, then 400 mg every 24 h' in x,x[:200])
+        lin=lambda ind,age='40',scr='1',dial='No':{'zage':age,'zsex':'Male','zwt':'70','zscr':scr,'zunit':'mg','zdial':dial,'zind':ind,'zser':'No','zlvl':'','zdays':''}
+        async def linz(vals):
+            await setv(vals);await call('zrun');return await pg.locator('#zout').inner_text()
+        await pg.locator('#drugs button[data-d="linez"]').click()
+        x=await linz(lin(''));t('linezolid requires an indication','indication' in x and 'every 12 h' not in x,x[:200])
+        for ind,dose,route,dur in [('np','600','IV or PO','10 to 14'),('cap','600','IV or PO','10 to 14'),('csssi','600','IV or PO','10 to 14'),('vre','600','IV or PO','14 to 28'),('ussi','400','orally','10 to 14')]:
+            x=await linz(lin(ind));t(f'linezolid label regimen {ind}',f'{dose} mg every 12 h, {route}' in x and f'{dur} days' in x,x[:260])
+        x=await linz(lin('ussi',scr='4'));t('linezolid uncomplicated skin still 400 mg with renal impairment (no adjustment)','400 mg every 12 h' in x and 'does not require renal dose adjustment' in x,x[:260])
+        x=await linz(lin('vre',dial='Hemodialysis'));t('linezolid dialysis blocked','withheld' in x and 'every 12 h' not in x,x[:200])
         x=await fluc({'fage':'40','fsex':'Male','fwt':'72','fscr':'1','find':'Oesophageal candidiasis'});t('fluconazole oesophageal 200 then 100','Load 200 mg once, then 100 mg every 24 h' in x,x[:200])
         async def ac(p):return await pg.evaluate('(p)=>{const r=acDose({week:[],...p});return {status:r.status,dose:r.dose??null,hours:r.hours??null}}',p)
         cases=[

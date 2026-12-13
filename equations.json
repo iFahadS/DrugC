@@ -1,0 +1,385 @@
+{
+  "schema": 1,
+  "version": "7.8",
+  "retrieved": "2026-12-14",
+  "statuses": {
+    "verified": "matches a retrieved source or an independent test",
+    "assumption": "inherited or arithmetic assumption without a source",
+    "prototype_boundary": "engineering limit of the prototype",
+    "decision": "a documented choice",
+    "open": "not yet verified"
+  },
+  "entries": [
+    {
+      "id": "vanc.closed_forms",
+      "module": "vancomycin",
+      "item": "Steady-state peak, trough and AUC24 for intermittent infusion",
+      "status": "verified",
+      "source": "test: tests/legacy.py",
+      "retrieved": "2026-12-14",
+      "note": "Matches numerical integration within 0.2% (5 regimens); AUC24 = daily dose / CL exact."
+    },
+    {
+      "id": "vanc.two_level",
+      "module": "vancomycin",
+      "item": "Two-level Sawchuk-Zaske fit of CL and Vd",
+      "status": "verified",
+      "source": "test: tests/legacy.py",
+      "retrieved": "2026-12-14",
+      "note": "Recovers simulated CL and Vd within 1% in 5 patients."
+    },
+    {
+      "id": "vanc.target_auc",
+      "module": "vancomycin",
+      "item": "AUC24 target 400-600 mg*h/L for MRSA",
+      "status": "verified",
+      "source": "https://academic.oup.com/jpids/article/9/3/281/5871024",
+      "retrieved": "2026-12-14",
+      "note": "Consensus guideline statement."
+    },
+    {
+      "id": "vanc.loading_dose",
+      "module": "vancomycin",
+      "item": "Loading dose 25 mg/kg actual weight, maximum 3000 mg",
+      "status": "verified",
+      "source": "https://academic.oup.com/jpids/article/9/3/281/5871024",
+      "retrieved": "2026-12-14",
+      "note": "Guideline: 20-35 mg/kg (critically ill), 20-25 mg/kg in obese adults, actual weight, not above 3000 mg. Loading is suggested for specific groups, the calculator offers it as an option."
+    },
+    {
+      "id": "vanc.infusion_rate",
+      "module": "vancomycin",
+      "item": "Loading infusion at least 60 min and not faster than 10 mg/min (600 mg/h)",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60bee69b-be70-412c-9e83-a24a0a8a5e7b",
+      "retrieved": "2026-12-14",
+      "note": "Label: infuse over 60 minutes or greater; 10 mg/min or less is associated with fewer infusion-related events. The 15 mg/kg/h limit is a calculator rule."
+    },
+    {
+      "id": "vanc.population_model",
+      "module": "vancomycin",
+      "item": "Population model CL = 0.65 x CrCl, Vd = 0.7 L/kg",
+      "status": "decision",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/6732213/",
+      "retrieved": "2026-12-14",
+      "note": "Decision 14 Dec 2026: keep. Matzke: CL = 3.66 + 0.689 x CrCl (mL/min), Vd 0.72-0.90 L/kg with no significant relation to CrCl. The kept model gives 9-35% lower clearance in four test patients. The UI states the model and that levels take priority."
+    },
+    {
+      "id": "vanc.crcl_weight",
+      "module": "vancomycin",
+      "item": "Cockcroft-Gault with adjusted weight when BMI >= 30",
+      "status": "assumption",
+      "source": "n/a",
+      "retrieved": "2026-12-14",
+      "note": "Calculator convention, not re-verified."
+    },
+    {
+      "id": "vanc.caps",
+      "module": "vancomycin",
+      "item": "Single dose 2000 mg, daily 4500 mg, rounding 250 mg",
+      "status": "prototype_boundary",
+      "source": "n/a",
+      "retrieved": "2026-12-14",
+      "note": "Prototype limits, not label limits."
+    },
+    {
+      "id": "agl.closed_forms",
+      "module": "aminoglycosides",
+      "item": "End-infusion peak, trough and dose back-calculation",
+      "status": "verified",
+      "source": "test: tests/legacy.py",
+      "retrieved": "2026-12-14",
+      "note": "UI equals independent formula and numerical simulation in 4 cases."
+    },
+    {
+      "id": "agl.ke_textbook",
+      "module": "aminoglycosides",
+      "item": "ke = 0.00293 x CrCl + 0.014 (used for gentamicin and tobramycin)",
+      "status": "verified",
+      "source": "https://accesspharmacy.mhmedical.com/content.aspx?bookid=2577&sectionid=234135883",
+      "retrieved": "2026-12-14",
+      "note": "Textbook initial-dosing equation for aminoglycosides; also in university PK course material."
+    },
+    {
+      "id": "agl.ke_alternative",
+      "module": "aminoglycosides",
+      "item": "ke = 0.0024 x CrCl + 0.010 (default for amikacin)",
+      "status": "decision",
+      "source": "https://rxkinetics.com/kin_help/hlp_aminoglycoside_formulas.htm",
+      "retrieved": "2026-12-14",
+      "note": "Published alternative general equation; always lower ke than the textbook equation, so intervals are longer (more conservative). Sources differ; UI states which equation is used. Previous labels \"Matzke/Dettli\" were unsupported and removed."
+    },
+    {
+      "id": "agl.tobramycin_specific",
+      "module": "aminoglycosides",
+      "item": "ke = 0.0031 x CrCl + 0.010 (tobramycin-specific option)",
+      "status": "decision",
+      "source": "n/a",
+      "retrieved": "2026-12-14",
+      "note": "Removed in 7.8: no source found. Tobramycin uses the textbook equation."
+    },
+    {
+      "id": "agl.vd",
+      "module": "aminoglycosides",
+      "item": "Vd = 0.25 L/kg dosing weight",
+      "status": "verified",
+      "source": "https://rxkinetics.com/kin_help/hlp_aminoglycoside_formulas.htm",
+      "retrieved": "2026-12-14",
+      "note": "Population average 0.25 L/kg is used in the interval graphs of this source; the same source uses 0.27 L/kg in its dose formula."
+    },
+    {
+      "id": "agl.dosing_weight",
+      "module": "aminoglycosides",
+      "item": "Dosing weight = IBW + 0.4 x (actual - IBW) when actual > 120% IBW",
+      "status": "decision",
+      "source": "n/a",
+      "retrieved": "2026-12-14",
+      "note": "Institutions use 120% or 125%; kept at 120%."
+    },
+    {
+      "id": "agl.caps",
+      "module": "aminoglycosides",
+      "item": "Dose caps 7 mg/kg (gentamicin, tobramycin) and 15 mg/kg (amikacin)",
+      "status": "prototype_boundary",
+      "source": "n/a",
+      "retrieved": "2026-12-14",
+      "note": "Conservative prototype limits."
+    },
+    {
+      "id": "linez.regimens",
+      "module": "linezolid",
+      "item": "600 mg q12h for pneumonia, complicated skin infections and VRE faecium; 400 mg PO q12h for uncomplicated skin infections in adults; durations 10-14 or 14-28 days",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3c55eb4-50f2-47f0-a424-5a6779518e1d",
+      "retrieved": "2026-12-14",
+      "note": "Label table (adults and adolescents 12 years and older)."
+    },
+    {
+      "id": "linez.renal",
+      "module": "linezolid",
+      "item": "No renal dose adjustment",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3c55eb4-50f2-47f0-a424-5a6779518e1d",
+      "retrieved": "2026-12-14",
+      "note": "Label; metabolite accumulation noted."
+    },
+    {
+      "id": "fluc.invasive",
+      "module": "fluconazole",
+      "item": "Systemic Candida: 800 mg day 1 then 400 mg daily (fixed)",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
+      "retrieved": "2026-12-14",
+      "note": "Label: optimal dosage not established; up to 400 mg daily used; loading dose generally twice the daily dose. Weight-based adult scheme (12/6 mg/kg) removed in 7.8."
+    },
+    {
+      "id": "fluc.oesophageal",
+      "module": "fluconazole",
+      "item": "Oesophageal candidiasis 200 mg day 1 then 100 mg daily (up to 400 mg)",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
+      "retrieved": "2026-12-14",
+      "note": "Label."
+    },
+    {
+      "id": "fluc.renal",
+      "module": "fluconazole",
+      "item": "CrCl <= 50 without dialysis: 50% of daily dose; loading 50-400 mg in impaired renal function",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
+      "retrieved": "2026-12-14",
+      "note": "Label table; dialysis cases blocked in the calculator."
+    },
+    {
+      "id": "fluc.cryptococcal",
+      "module": "fluconazole",
+      "item": "Cryptococcal meningitis (label 400 mg day 1 then 200 mg daily)",
+      "status": "decision",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
+      "retrieved": "2026-12-14",
+      "note": "Blocked in the calculator: current practice uses combination therapy and other doses; not modelled."
+    },
+    {
+      "id": "ac.apixaban_af",
+      "module": "anticoagulants",
+      "item": "Apixaban NVAF: 2.5 mg BID if at least 2 of age >=80, weight <=60 kg, SCr >=1.5 mg/dL",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a454cd24-0c6d-46e8-b1e4-197388606175",
+      "retrieved": "2026-12-14",
+      "note": "Label; boundary tests."
+    },
+    {
+      "id": "ac.apixaban_vte",
+      "module": "anticoagulants",
+      "item": "Apixaban VTE: 10 mg BID x7 days then 5 mg BID; extended 2.5 mg BID after >= 6 months",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a454cd24-0c6d-46e8-b1e4-197388606175",
+      "retrieved": "2026-12-14",
+      "note": "Label."
+    },
+    {
+      "id": "ac.rivaroxaban",
+      "module": "anticoagulants",
+      "item": "Rivaroxaban AF 20/15 mg by CrCl 50; VTE 15 mg BID x21 d then 20 mg; extended 10 mg",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e95389b-0a93-4560-98c5-02637fb2600f",
+      "retrieved": "2026-12-14",
+      "note": "Label; boundary tests."
+    },
+    {
+      "id": "ac.dabigatran",
+      "module": "anticoagulants",
+      "item": "Dabigatran AF 150 mg (CrCl >30) / 75 mg (15-30); VTE only CrCl >30",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9",
+      "retrieved": "2026-12-14",
+      "note": "Label; boundary tests."
+    },
+    {
+      "id": "ac.edoxaban",
+      "module": "anticoagulants",
+      "item": "Edoxaban AF 60/30 mg by CrCl 50, not for CrCl >95; VTE 30 mg if CrCl 15-50 or weight <=60 kg",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e77d3400-56ad-11e3-949a-0800200c9a66",
+      "retrieved": "2026-12-14",
+      "note": "Label; boundary tests."
+    },
+    {
+      "id": "ac.fondaparinux",
+      "module": "anticoagulants",
+      "item": "Fondaparinux treatment 5/7.5/10 mg by weight; contraindicated CrCl <30; prophylaxis not under 50 kg",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d3b30c68-cf45-4b46-8ba6-72090f7ba01a",
+      "retrieved": "2026-12-14",
+      "note": "Label; boundary tests."
+    },
+    {
+      "id": "ac.enoxaparin_renal",
+      "module": "anticoagulants",
+      "item": "Enoxaparin CrCl <30: therapeutic 1 mg/kg once daily; medical prophylaxis 30 mg once daily",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45a66675-b159-42b8-9f18-ff80f28e1503",
+      "retrieved": "2026-12-14",
+      "note": "Label Table 1; no adjustment at CrCl 30-80 but monitor for bleeding."
+    },
+    {
+      "id": "ac.enoxaparin_standard",
+      "module": "anticoagulants",
+      "item": "Enoxaparin 1 mg/kg q12h therapeutic; 40 mg daily medical prophylaxis",
+      "status": "open",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45a66675-b159-42b8-9f18-ff80f28e1503",
+      "retrieved": "2026-12-14",
+      "note": "1 mg/kg q12h therapeutic confirmed in label; the 40 mg daily medical-prophylaxis text was not in the retrieved excerpt.",
+      "next_step": "Re-retrieve the label prophylaxis section."
+    },
+    {
+      "id": "theo.aminophylline_fraction",
+      "module": "theophylline",
+      "item": "Aminophylline = 0.8 x theophylline",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6d3d076-fc15-4178-b159-4100fc39066e",
+      "retrieved": "2026-12-14",
+      "note": "Label."
+    },
+    {
+      "id": "theo.increase_cap",
+      "module": "theophylline",
+      "item": "Dose increases about 25% per step; peak sampling is product-specific",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
+      "retrieved": "2026-12-14",
+      "note": "Label."
+    },
+    {
+      "id": "theo.population_model",
+      "module": "theophylline",
+      "item": "CL 0.04 L/kg/h, Vd 0.5 L/kg and clearance factors (smoker 1.6, heart failure 0.5, cirrhosis 0.5, lowering drug 0.6, inducer 1.6)",
+      "status": "assumption",
+      "source": "n/a",
+      "retrieved": "2026-12-14",
+      "note": "Inherited; calculator output verified against an independent exact solver (30 cases), but the constants have no source."
+    },
+    {
+      "id": "theo.caps",
+      "module": "theophylline",
+      "item": "Loading cap 7 mg/kg, infusion cap 1 mg/kg/h, oral boundary 900 mg/day, target scope 5-15 mg/L",
+      "status": "prototype_boundary",
+      "source": "n/a",
+      "retrieved": "2026-12-14",
+      "note": "Prototype limits, not universal maxima."
+    },
+    {
+      "id": "dig.clearance_volume",
+      "module": "digoxin",
+      "item": "CL = (0.8 x W + CrCl) x 0.06 L/h; heart failure (0.33 x W + 0.9 x CrCl) x 0.06; Vd = 3.8 x W + 3.1 x CrCl",
+      "status": "verified",
+      "source": "https://pkineticdrugdosing.com/documents/digoxin.html",
+      "retrieved": "2026-12-14",
+      "note": "Sheiner / Koup-Jusko equations appear in several pharmacokinetics texts; W is IBW or lean weight in the sources, the app uses IBW or actual if lower."
+    },
+    {
+      "id": "dig.bioavailability",
+      "module": "digoxin",
+      "item": "Tablets 60-80% (model 0.7), IV 100%",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e23bf2a6-1c24-44c4-8135-e469900f84b2",
+      "retrieved": "2026-12-14",
+      "note": "Label. Elixir and capsule bioavailability not verified: model concentration is not shown for those forms."
+    },
+    {
+      "id": "dig.sampling_loading",
+      "module": "digoxin",
+      "item": "Sample at least 6 h after dose; loading half then 1/4 and 1/4 every 6-8 h",
+      "status": "verified",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e23bf2a6-1c24-44c4-8135-e469900f84b2",
+      "retrieved": "2026-12-14",
+      "note": "Label. Concentration is 10-25% lower at 24 h than at 8 h with once-daily dosing, which is why target and sample must refer to the same time."
+    },
+    {
+      "id": "phen.two_point",
+      "module": "phenytoin",
+      "item": "Km = (D2-D1)/(D1/C1-D2/C2); Vmax = D1(C1+Km)/C1",
+      "status": "verified",
+      "source": "test: tests/core.cjs",
+      "retrieved": "2026-12-14",
+      "note": "Algebraic consequence of D = Vmax - Km x D/C at two steady states; the test recovers Km 4 and Vmax 450 exactly."
+    },
+    {
+      "id": "phen.targets",
+      "module": "phenytoin",
+      "item": "Total 10-20 mg/L; free 1-2 mg/L; albumin 35-55 g/L total path",
+      "status": "open",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
+      "retrieved": "2026-12-14",
+      "note": "Targets and total-level scope were set from the label in an earlier session; not re-retrieved on 14 Dec 2026.",
+      "next_step": "Re-retrieve Dilantin label text and record exact wording."
+    },
+    {
+      "id": "tx.formulation",
+      "module": "tacrolimus, cyclosporine",
+      "item": "Formulations not interchangeable; trough monitoring essential",
+      "status": "verified",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/050715s041,050716s041,050735s003,050736s001,050737s003,050738s001lbl.pdf",
+      "retrieved": "2026-12-14",
+      "note": "Neoral and Sandimmune are not bioequivalent; tacrolimus label states monitoring of blood concentrations is essential."
+    },
+    {
+      "id": "tx.proportional",
+      "module": "tacrolimus, cyclosporine",
+      "item": "Dnew = Dold x target / measured C0 within a protocol-entered change limit",
+      "status": "assumption",
+      "source": "n/a",
+      "retrieved": "2026-12-14",
+      "note": "Arithmetic assumption, not a label titration rule; requires protocol-authorized target and limit."
+    },
+    {
+      "id": "ped.aha_2025",
+      "module": "paediatric arrest",
+      "item": "Epinephrine 0.01 mg/kg (0.1 mg/mL, max 1 mg); amiodarone 5 mg/kg (max 300 mg, repeats max 150 mg) or lidocaine 1 mg/kg; shocks 2 J/kg, 4 J/kg, then >=4 J/kg up to 10 J/kg or adult dose",
+      "status": "verified",
+      "source": "https://www.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-PALS-CA-250123.pdf",
+      "retrieved": "2026-12-14",
+      "note": "AHA PALS cardiac arrest algorithm 2025. Educational reference only."
+    }
+  ]
+}

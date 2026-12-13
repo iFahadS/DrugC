@@ -1,5 +1,5 @@
 {
-  "passed": 85,
+  "passed": 97,
   "failed": 0,
   "checks": [
     {
@@ -65,7 +65,7 @@
     {
       "name": "gent UI regimen equals independent formula",
       "passed": true,
-      "detail": "(('140', '12'), 140, 12, 'Gentamicin result\\nCrCl (dosing weight 70.5 kg)\\n88.1 mL/min\\nke / half-life\\n0.272 /h \u00b7 2.5 h\\nVd\\n17.6 L\\nEducational reference model\\n140 mg every 12 h (infuse over ')"
+      "detail": "(('140', '12'), 140, 12, 'Gentamicin result\\nCrCl (dosing weight 70.5 kg)\\n88.1 mL/min\\nke / half-life\\n0.272 /h \u00b7 2.5 h\\nVd\\n17.6 L\\nPopulation model: ke = 0.00293 x CrCl + 0.014 (textbook ami')"
     },
     {
       "name": "gent predicted peak/trough equal simulation",
@@ -75,7 +75,7 @@
     {
       "name": "gent UI regimen equals independent formula",
       "passed": true,
-      "detail": "(('120', '24'), 120, 24, 'Gentamicin result\\nCrCl (dosing weight 52.4 kg)\\n30.9 mL/min\\nke / half-life\\n0.105 /h \u00b7 6.6 h\\nVd\\n13.1 L\\nEducational reference model\\n120 mg every 24 h (infuse over ')"
+      "detail": "(('120', '24'), 120, 24, 'Gentamicin result\\nCrCl (dosing weight 52.4 kg)\\n30.9 mL/min\\nke / half-life\\n0.105 /h \u00b7 6.6 h\\nVd\\n13.1 L\\nPopulation model: ke = 0.00293 x CrCl + 0.014 (textbook ami')"
     },
     {
       "name": "gent predicted peak/trough equal simulation",
@@ -85,7 +85,7 @@
     {
       "name": "amik UI regimen equals independent formula",
       "passed": true,
-      "detail": "(('490', '8'), 490, 8, 'Amikacin result\\nCrCl (dosing weight 81.0 kg)\\n118.7 mL/min\\nke / half-life\\n0.295 /h \u00b7 2.3 h\\nVd\\n20.2 L\\nEducational reference model\\n490 mg every 8 h (infuse over 30')"
+      "detail": "(('490', '8'), 490, 8, 'Amikacin result\\nCrCl (dosing weight 81.0 kg)\\n118.7 mL/min\\nke / half-life\\n0.295 /h \u00b7 2.3 h\\nVd\\n20.2 L\\nPopulation model: ke = 0.0024 x CrCl + 0.010 (alternative pu')"
     },
     {
       "name": "amik predicted peak/trough equal simulation",
@@ -95,12 +95,22 @@
     {
       "name": "tobra UI regimen equals independent formula",
       "passed": true,
-      "detail": "(('120', '18'), 120, 18, 'Tobramycin result\\nCrCl (dosing weight 62.1 kg)\\n53.4 mL/min\\nke / half-life\\n0.175 /h \u00b7 4.0 h\\nVd\\n15.5 L\\nEducational reference model\\n120 mg every 18 h (infuse over ')"
+      "detail": "(('120', '18'), 120, 18, 'Tobramycin result\\nCrCl (dosing weight 62.1 kg)\\n53.4 mL/min\\nke / half-life\\n0.170 /h \u00b7 4.1 h\\nVd\\n15.5 L\\nPopulation model: ke = 0.00293 x CrCl + 0.014 (textbook ami')"
     },
     {
       "name": "tobra predicted peak/trough equal simulation",
       "passed": true,
-      "detail": "(('7.7', '0.4'), 7.724419093548314, 0.3585129474533013)"
+      "detail": "(('7.8', '0.4'), 7.767011740255474, 0.39395338471010655)"
+    },
+    {
+      "name": "tobramycin-specific unsupported equation option removed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "aminoglycoside result states the model used",
+      "passed": true,
+      "detail": ""
     },
     {
       "name": "fluconazole normal renal: load 800 then 400",
@@ -110,12 +120,62 @@
     {
       "name": "fluconazole CrCl<=50: load capped at 400, maintenance halved",
       "passed": true,
-      "detail": "Fluconazole result\nCrCl (Cockcroft-Gault)\n33.1 mL/min\nEducational reference model\nLoad 400 mg once, then 200 mg every 24 h\nPer kg (actual weight)\n7 / 3 mg/kg\nCalculated before rounding\n720 / 360 mg\nCrCl 50 or below: the maintenance dose is halved. The loading "
+      "detail": "Fluconazole result\nCrCl (Cockcroft-Gault)\n33.1 mL/min\nEducational reference model\nLoad 400 mg once, then 200 mg every 24 h\nPer kg (actual weight)\n7 / 3 mg/kg\nCalculated before rounding\n800 / 400 mg\nLabel: for systemic Candida infections the optimal dosage has "
+    },
+    {
+      "name": "fluconazole fixed (not weight-based) regimen at 50 kg",
+      "passed": true,
+      "detail": "Fluconazole result\nCrCl (Cockcroft-Gault)\n69.4 mL/min\nEducational reference model\nLoad 800 mg once, then 400 mg every 24 h\nPer kg (actual weight)\n16 / 8 mg/kg\nCalculated before rounding\n800 / 400 mg\nLabel: for systemic Candida infections the optimal dosage has"
+    },
+    {
+      "name": "fluconazole fixed regimen at 110 kg",
+      "passed": true,
+      "detail": "Fluconazole result\nCrCl (Cockcroft-Gault)\n152.8 mL/min\nEducational reference model\nLoad 800 mg once, then 400 mg every 24 h\nPer kg (actual weight)\n7 / 4 mg/kg\nCalculated before rounding\n800 / 400 mg\nL"
+    },
+    {
+      "name": "linezolid requires an indication",
+      "passed": true,
+      "detail": "Linezolid result\nFill all required inputs (age, sex, weight, SCr, indication) with valid values."
+    },
+    {
+      "name": "linezolid label regimen np",
+      "passed": true,
+      "detail": "Linezolid result\nCrCl (Cockcroft-Gault, actual weight)\n97.2 mL/min\nEducational reference model\n600 mg every 12 h, IV or PO\nLabel duration for this indication: 10 to 14 days. Oral bioavailability is about 100%. No weight adjustment (adults and adolescents 12 ye"
+    },
+    {
+      "name": "linezolid label regimen cap",
+      "passed": true,
+      "detail": "Linezolid result\nCrCl (Cockcroft-Gault, actual weight)\n97.2 mL/min\nEducational reference model\n600 mg every 12 h, IV or PO\nLabel duration for this indication: 10 to 14 days. Oral bioavailability is about 100%. No weight adjustment (adults and adolescents 12 ye"
+    },
+    {
+      "name": "linezolid label regimen csssi",
+      "passed": true,
+      "detail": "Linezolid result\nCrCl (Cockcroft-Gault, actual weight)\n97.2 mL/min\nEducational reference model\n600 mg every 12 h, IV or PO\nLabel duration for this indication: 10 to 14 days. Oral bioavailability is about 100%. No weight adjustment (adults and adolescents 12 ye"
+    },
+    {
+      "name": "linezolid label regimen vre",
+      "passed": true,
+      "detail": "Linezolid result\nCrCl (Cockcroft-Gault, actual weight)\n97.2 mL/min\nEducational reference model\n600 mg every 12 h, IV or PO\nLabel duration for this indication: 14 to 28 days. Oral bioavailability is about 100%. No weight adjustment (adults and adolescents 12 ye"
+    },
+    {
+      "name": "linezolid label regimen ussi",
+      "passed": true,
+      "detail": "Linezolid result\nCrCl (Cockcroft-Gault, actual weight)\n97.2 mL/min\nEducational reference model\n400 mg every 12 h, orally\nLabel duration for this indication: 10 to 14 days. Oral bioavailability is about 100%. No weight adjustment (adults and adolescents 12 year"
+    },
+    {
+      "name": "linezolid uncomplicated skin still 400 mg with renal impairment (no adjustment)",
+      "passed": true,
+      "detail": "Linezolid result\nWARNING: Serum creatinine unusual (usual 45-350 umol/L)\nCrCl (Cockcroft-Gault, actual weight)\n24.3 mL/min\nEducational reference model\n400 mg every 12 h, orally\nLabel duration for this indication: 10 to 14 days. Oral bioavailability is about 10"
+    },
+    {
+      "name": "linezolid dialysis blocked",
+      "passed": true,
+      "detail": "Calculation withheld\n\nRenal replacement therapy not supported by this population model; no generic dialysis dose supplied."
     },
     {
       "name": "fluconazole oesophageal 200 then 100",
       "passed": true,
-      "detail": "Fluconazole result\nCrCl (Cockcroft-Gault)\n100.0 mL/min\nEducational reference model\nLoad 200 mg once, then 100 mg every 24 h\nPer kg (actual weight)\n3 / 1 mg/kg\nCalculated before rounding\n200 / 100 mg\nO"
+      "detail": "Fluconazole resultCrCl (Cockcroft-Gault)100.0 mL/minEducational reference modelLoad 200 mg once, then 100 mg every 24 hPer kg (actual weight)3 / 1 mg/kgCalculated before rounding200 / 100 mgOesophagea"
     },
     {
       "name": "anticoagulant label boundary {\"crcl\": 50, \"drug\": \"rivaroxaban\", \"ind\": \"af\", \"weight\": 70}",

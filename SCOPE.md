@@ -1,4 +1,4 @@
-# Scope and limits — 7.7.1 research
+# Scope and limits — 7.8 research
 
 ## Provenance
 Rebuilt from the original 7.3 `index.html` plus the documented changes (7.4 safeguards, 7.5 rewritten modules, 7.6 teaching mode). The earlier 7.5 files were not available in this session, so this is a rebuild, not a byte-for-byte copy.
@@ -13,7 +13,7 @@ The calculator is checked against an independent exact-fraction solver on 30 fix
 - Paediatric arrest: restricted AHA 2025 educational core (epinephrine IV/IO 0.1 mg/mL, amiodarone OR lidocaine for VF/pVT, shock energies). No ET drugs, airway sizes, fluids, electrolytes or perfusing-rhythm pathways. Not for real emergencies.
 
 ## Legacy modules
-Vancomycin, aminoglycosides, linezolid, fluconazole, anticoagulants and theophylline calculator keep conservative gates (acute screen, stable renal function, no RRT, verified level timing, output withheld when a critical rule fails). They are NOT comprehensively validated; four `Math.round` calls remain unaudited for floating-point ties.
+Vancomycin, aminoglycosides, linezolid (indication required), fluconazole (fixed label-based regimens), anticoagulants and theophylline calculator keep conservative gates; their status per equation is in data/equations.json (acute screen, stable renal function, no RRT, verified level timing, output withheld when a critical rule fails). They are NOT comprehensively validated; four `Math.round` calls remain unaudited for floating-point ties.
 
 ## What the tests prove — and do not
 Engineering regression only: arithmetic, input blocking, rendering, navigation, mobile page overflow in Chromium. They do not prove clinical suitability, label equivalence for every product, interaction coverage, Safari/iOS behaviour, or that GitHub Actions passes in your repository.

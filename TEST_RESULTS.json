@@ -1,8 +1,8 @@
 {
-  "build": "7.7.1-research",
+  "build": "7.8-research",
   "scope": "Engineering verification only; NOT clinical validation",
   "core": {
-    "passed": 1127,
+    "passed": 1129,
     "failed": 0
   },
   "browser": {
@@ -11,10 +11,11 @@
     "failed": 0
   },
   "legacy": {
-    "passed": 85,
+    "passed": 97,
     "failed": 0
   },
-  "index_sha256": "c8a355a8df4baea6d2ff3c2b843e9e2c3fa148601b9b7c13099ff97f93938625",
+  "register": "data/equations.json: 41 entries (28 verified, 5 decision, 3 assumption, 3 prototype_boundary, 2 open)",
+  "index_sha256": "4c0b4532c8eaa05d544ad663a4444a540e45671bd1ba89a5bcf8699a043ae426",
   "not_run": [
     "GitHub Actions in the user repository",
     "Safari / iOS / Android",

@@ -1,21 +1,13 @@
 # Roadmap — next five updates
 
-Product direction: dose calculation + drug-interaction checking. Practice cases and the theophylline steps panel were removed in 7.7.1. Vancomycin keeps the current population model (decision, 14 Dec 2026).
+Product direction: dose calculation + drug-interaction checking. Educational status: the app is currently educational (owner will say if this becomes commercial). Practice cases and the theophylline steps panel were removed in 7.7.1. Vancomycin keeps the current population model (decision, 14 Dec 2026).
 
 Rules for every update: each equation or rule has a cited source and retrieval date; each rule has an independent test; no hidden numeric multipliers; version note in CHANGELOG; items that cannot be verified stay blocked or clearly labelled.
 
-## Update 1 — 7.8: Equation register and open items
-Goal: every number the app shows traces to a source or is labelled as a model assumption.
-Work:
-- Create `data/equations.json` (id, formula, units, source, retrieval date, scope, status). Generate the UI "model used" line from it.
-- Vancomycin: keep CL = 0.65 x CrCl, Vd 0.7 L/kg (decision). Display model name and a standing note that it is a simplified population estimate that gives lower clearance than Matzke (9-35% in the four test patients); levels or Bayesian estimation take priority.
-- Tobramycin and amikacin ke equations: check against primary papers; until then show "model not verified" beside results.
-- Dosing-weight threshold (120% vs 125% of IBW): choose and document.
-- Fluconazole: replace the weight-based adult candidiasis scheme with explicit, cited fixed regimens or block it; verify oesophageal regimen.
-- Linezolid: add the indication list (uncomplicated skin infection in adults is 400 mg q12h in the label).
-- Anticoagulants: verify apixaban VTE/extended regimens and enoxaparin renal therapeutic wording.
-Tests: literature worked examples as golden tests; the existing simulation and label-boundary tests stay.
-Exit: no OPEN item in VERIFICATION.md without a written decision.
+## Update 1 — 7.8: Equation register and pending items (DONE 14 Dec 2026)
+Delivered: `data/equations.json` (41 entries), model statements in the vancomycin and aminoglycoside results, label-based linezolid and fluconazole regimens, removal of the unsupported tobramycin equation, digoxin model shown only for verified forms, verification of the five rewritten modules (see VERIFICATION.md).
+Carried forward: two OPEN items (enoxaparin 40 mg prophylaxis text; phenytoin targets and albumin scope) move to Update 3.
+Decisions recorded: vancomycin keeps the current model; amikacin keeps the lower-ke equation with a "sources differ" note; dosing-weight threshold stays at 120%.
 
 ## Update 2 — 7.9: Interaction engine v1
 Goal: flag clinically relevant interactions among the app's drugs and common co-medications, with mechanism and management, without silent dose changes.
@@ -28,14 +20,14 @@ Work:
 Tests: one fixture per rule with its source; negative tests (no interaction flagged for unrelated pairs); no-multiplier test.
 Exit: every shown interaction has a cited source and a test.
 
-## Update 3 — 7.10: Re-verify rewritten modules and shared patient profile
-Goal: finish verification of digoxin, phenytoin, tacrolimus, cyclosporine and the paediatric arrest constants; stop re-entering patient data per drug.
+## Update 3 — 7.10: Close open items and shared patient profile
+Goal: close the two OPEN register items, verify any new interaction rules, and stop re-entering patient data per drug.
 Work:
-- Verify population equations (for example digoxin CL and Vd, phenytoin Km and Vmax handling) against primary sources and add them to the register.
+- Re-retrieve the enoxaparin prophylaxis text and the Dilantin label wording; update the register.
 - One shared patient profile (age, sex, height, weight, SCr, units) feeding all drugs; unit-conversion tests (mg/dL vs micromol/L).
 - Extend the interaction check to the current medication list.
 Tests: golden examples from sources; cross-module consistency of CrCl.
-Exit: no NOT CHECKED item remains in VERIFICATION.md.
+Exit: no OPEN item remains in the register.
 
 ## Update 4 — 7.11: Architecture and quality gates
 Goal: maintainable code and automatic safeguards.

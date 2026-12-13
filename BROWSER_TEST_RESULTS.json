@@ -21,7 +21,7 @@
     {
       "name": "dig supported UI calculates",
       "passed": true,
-      "detail": "Educational calculation — independent review requiredNOT a treatment order. Successful input checks do not establish clinical suitability.Arithmetic candidate: 137.5 mcgInterval retained: 24 h.Target, measured level and proportional estimate refer to the same verified time. One-compartment model is approximate; not a clinical order.Calculation details and model values{\n  \"kind\": \"timed-digoxin-edu"
+      "detail": "Educational calculation — independent review requiredNOT a treatment order. Successful input checks do not establish clinical suitability.Arithmetic candidate: 137.5 mcgInterval retained: 24 h.Target, measured level and proportional estimate refer to the same verified time. One-compartment model is approximate; the model concentration is shown only for tablets (60-80% label bioavailability) and IV"
     },
     {
       "name": "phen supported UI calculates",
