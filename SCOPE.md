@@ -1,10 +1,10 @@
-# Scope and limits — 7.6 research
+# Scope and limits — 7.7.1 research
 
 ## Provenance
 Rebuilt from the original 7.3 `index.html` plus the documented changes (7.4 safeguards, 7.5 rewritten modules, 7.6 teaching mode). The earlier 7.5 files were not available in this session, so this is a rebuild, not a byte-for-byte copy.
 
-## Theophylline teaching mode
-30 synthetic cases solved by an independent exact-fraction solver and reproduced by the browser JavaScript (also checked against 3000 random cases). Model: CL = 0.04 L/kg/h × dosing weight × factors; Vd = 0.5 L/kg; aminophylline 0.8. These constants are inherited prototype assumptions (see `data/constants.json`); only the 0.8 fraction, the ~25% increase guidance and the product-specific peak-sampling principle are label-supported. Caps (7 mg/kg loading, 1 mg/kg/h infusion, 900 mg/day, 5–15 mg/L) are prototype boundaries, not universal limits.
+## Theophylline
+The calculator is checked against an independent exact-fraction solver on 30 fixture cases (`data/reference_cases.json`). Model constants (CL 0.04 L/kg/h, Vd 0.5 L/kg, clearance factors) are inherited assumptions; only the aminophylline fraction 0.8, the ~25% increase guidance and product-specific peak-sampling principle are label-supported (see `data/constants.json`). Caps (7 mg/kg loading, 1 mg/kg/h infusion, 900 mg/day, 5-15 mg/L) are prototype boundaries.
 
 ## Rewritten modules (research / educational arithmetic only)
 - Digoxin: proportional adjustment only when the target refers to the same post-dose time as the verified sample (>=6 h, >=5 model half-lives unchanged). No automatic loading total; a separate utility splits a prescribed total 1/2, 1/4, 1/4 exactly or refuses.

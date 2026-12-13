@@ -2,14 +2,12 @@ const assert=require('node:assert/strict');const fs=require('node:fs');const pat
 const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
 function script(id){const m=html.match(new RegExp('<script id="'+id+'">([\\s\\S]*?)</script>'));if(!m)throw Error('missing script '+id);return m[1];}
 const ctx=vm.createContext({});ctx.window=ctx;
-for(const id of ['src-dosing-core','src-theo-core','src-cases'])vm.runInContext(script(id),ctx);
-const C=ctx.DosingCore,T=ctx.TheoTeach,CASES=ctx.THEO_CASES;
+for(const id of ['src-dosing-core'])vm.runInContext(script(id),ctx);
+const C=ctx.DosingCore;
 const F=JSON.parse(fs.readFileSync(path.join(__dirname,'fixtures.json')));
-const REF=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/reference_cases.json')));
-const RAND=JSON.parse(fs.readFileSync(path.join(__dirname,'generated/random_expected.json')));
 const records=[];function t(name,fn){try{fn();records.push({name,passed:true})}catch(e){records.push({name,passed:false,error:e.message})}}
 const base=m=>({...F.common,...F[m]});const calc=(m,p={})=>C.calculate(m,{...base(m),...p});const close=(a,b,tol=1e-7)=>assert.ok(Math.abs(a-b)<=tol,`${a} != ${b}`);
-t('embedded cases equal committed reference file',()=>assert.deepEqual(JSON.parse(JSON.stringify(CASES)),REF));
+t('removed practice and steps code is not shipped',()=>{assert.equal(ctx.THEO_CASES,undefined);assert.ok(!html.includes('tt_caseSel')&&!html.includes('TheoTeach')&&!html.includes('theotutor'))});
 // ---- rewritten modules
 for(const m of ['dig','phen','tacro','cyclo','ped','split'])t(m+' supported path works',()=>assert.equal(calc(m).ok,true,JSON.stringify(calc(m))));
 for(const m of ['dig','phen','tacro','cyclo'])for(const [k,v] of Object.entries({age:17,toxicity:'yes',rrt:'yes',pregnancy:'yes',stable:'',interaction:'yes',adherence:'',sample:'',steady:''}))t(m+' blocks '+k,()=>assert.equal(calc(m,{[k]:v}).ok,false));
@@ -41,15 +39,5 @@ for(const [k,v] of Object.entries({training:'',weightVerified:'',concentrationVe
 for(let d=1;d<=1000;d++)t('rounding limit '+d,()=>{const x=C.bounded(d*1.25,50,50,d*1.25);if(x!==null){assert.ok(x<=d*1.25+1e-8);assert.ok(x>=50);close(x/50,Math.round(x/50))}});
 for(const v of [NaN,Infinity,-Infinity,0,-1])t('bounded invalid '+v,()=>assert.equal(C.bounded(v,50,50,500),null));
 t('case2 cap after rounding',()=>assert.equal(C.bounded(375,50,50,375),350));
-// ---- teaching module: 30 reference cases vs independent exact solver
-function cmp(c,e,o){assert.equal(o.status,e.status);assert.ok(Math.abs(o.dw-e.dw)<1e-5);for(const k of ['LD','rate','dose']){if(e[k]!==undefined&&e[k]!==null)assert.equal(o[k],e[k])}if(e.status==='ok'&&'adjusted' in e)assert.equal(o.adjusted??null,e.adjusted);
- assert.equal(o.LD_status||null,e.LD_status||null);assert.equal(o.rate_status||null,e.rate_status||null);assert.equal(o.dose_status||null,e.dose_status||null);}
-for(const c of REF)t('reference '+c.id,()=>cmp(c,c.expected,T.teach(c)));
-for(const c of REF)t('worked steps '+c.id,()=>{const o=T.teach(c);assert.ok(o.steps.length>=2);assert.ok(o.steps.every(s=>s.title&&s.formula&&s.working&&s.result))});
-for(const c of REF.filter(x=>x.expected.status==='blocked'))t('blocked has no numeric dose '+c.id,()=>{const o=T.teach(c);for(const k of ['LD','rate','dose','adjusted'])assert.equal(o[k],undefined)});
-for(const r of RAND)t('exact-solver random '+r.case.id,()=>{const o=T.teach(r.case);if(o.status==='invalid')return;cmp(r.case,r.expected,o)});
-t('half-point 55.5 rounds up',()=>assert.equal(T.teach({sex:'Female',ht:186,wt:74,form:'Aminophylline IV',target:15,tau:8}).rate,56));
-for(const [n,c] of Object.entries({badSex:{sex:'',ht:175,wt:70,form:'Aminophylline IV',target:10},nanHt:{sex:'Male',ht:NaN,wt:70,form:'Aminophylline IV',target:10},lowTarget:{sex:'Male',ht:175,wt:70,form:'Aminophylline IV',target:2},oralNoTau:{sex:'Male',ht:175,wt:70,form:'Theophylline oral',target:10}}))t('teaching invalid '+n,()=>assert.equal(T.teach(c).status,'invalid'));
-t('teaching unknown steady state blocks',()=>assert.equal(T.teach({sex:'Male',ht:175,wt:70,form:'Theophylline oral',target:10,tau:12,level:6,dose:300}).status,'blocked'));
 const result={passed:records.filter(x=>x.passed).length,failed:records.filter(x=>!x.passed).length,failures:records.filter(x=>!x.passed)};
 fs.writeFileSync(path.join(__dirname,'../CORE_TEST_RESULTS.json'),JSON.stringify(result,null,2));console.log(JSON.stringify({passed:result.passed,failed:result.failed}));for(const f of result.failures.slice(0,10))console.error(f);process.exitCode=result.failed?1:0;

@@ -1,5 +1,18 @@
 # Changelog
 
+## 7.7.1 — 2026-12-14
+- Removed the "Theophylline steps" panel and its code. Nothing teaching-related remains in `index.html`.
+- Decision recorded: vancomycin keeps the current population model.
+- `tests/legacy.py` now also checks the theophylline calculator against the independent exact-fraction solver on 30 fixture cases (85 checks in total). The fixtures stay in `data/` and `tests/gen_reference.py`.
+
+## 7.7 — 2026-12-14
+- Removed the practice-case mode, answer checking and the embedded case bank. The theophylline panel is now "Theophylline steps" (explains the calculation). The 30 reference cases stay in `data/` as test fixtures only.
+- Fixed: vancomycin loading infusion rate now limited to 10 mg/min (600 mg/h) per label (was 750 mg/h).
+- Fixed: fluconazole loading dose limited to 400 mg when CrCl <=50 mL/min without dialysis (label: 50-400 mg).
+- Fixed: uncaught exception in the vancomycin panel when a cap rule fired.
+- Added `tests/legacy.py` (55 checks: numerical simulation, label thresholds, UI vs independent formulas) and `VERIFICATION.md`, `ROADMAP.md`.
+- Not changed (decision needed): vancomycin population model, tobramycin/amikacin ke equations, fluconazole adult weight-based regimen.
+
 ## 7.6 — 2026-12-13 (merged build)
 - Single `index.html` containing: the original calculators with conservative gates, the five rewritten modules (digoxin, phenytoin, tacrolimus, cyclosporine, paediatric arrest core), and the new theophylline teaching mode.
 - Theophylline teaching: 30 synthetic reference cases, answer checking, worked steps, explore mode.

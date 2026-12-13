@@ -1,4 +1,4 @@
-# Theophylline reference case bank (30 synthetic cases)
+# Theophylline test fixtures (30 synthetic cases; not shipped in the app)
 
 Answers come from an independent exact-fraction solver (`tests/gen_reference.py`) and are reproduced by the browser JavaScript. Teaching answers for the stated simplified model — not clinical recommendations.
 

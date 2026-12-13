@@ -1,0 +1,431 @@
+{
+  "passed": 85,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "vancomycin ss() closed form vs simulation 1000mg q12h",
+      "passed": true,
+      "detail": "(30.419565957611848, 30.44127399602741, 11.847869353058446, 11.857282573217514)"
+    },
+    {
+      "name": "vancomycin ss() closed form vs simulation 1250mg q12h",
+      "passed": true,
+      "detail": "(27.25068477757888, 27.25563580282447, 8.054147420688917, 8.056750554166165)"
+    },
+    {
+      "name": "vancomycin ss() closed form vs simulation 750mg q24h",
+      "passed": true,
+      "detail": "(25.486649263757158, 25.49929026527369, 7.6185903457419535, 7.62285231370719)"
+    },
+    {
+      "name": "vancomycin ss() closed form vs simulation 2000mg q8h",
+      "passed": true,
+      "detail": "(44.58890303080654, 44.61252823977902, 20.032948268170447, 20.0457011006302)"
+    },
+    {
+      "name": "vancomycin ss() closed form vs simulation 500mg q24h",
+      "passed": true,
+      "detail": "(22.85157497286212, 22.889442361848857, 12.709347290877082, 12.73060714359932)"
+    },
+    {
+      "name": "vancomycin two-level fit recovers CL 5 V 50",
+      "passed": true,
+      "detail": "('ok', '5.00', '50.0', '4. Result\\nWARNING: Target trough 8 is unusual (usual 10-20)\\nCreatinine clearance\\n100.0 mL/min\\nCleara')"
+    },
+    {
+      "name": "vancomycin two-level fit recovers CL 3 V 45",
+      "passed": true,
+      "detail": "('ok', '3.00', '45.0', '4. Result\\nWARNING: Target trough 8 is unusual (usual 10-20)\\nWARNING: Level 2 4.981742 is unusual (us')"
+    },
+    {
+      "name": "vancomycin two-level fit recovers CL 8 V 70",
+      "passed": true,
+      "detail": "('ok', '8.00', '70.0', '4. Result\\nWARNING: Target trough 8 is unusual (usual 10-20)\\nCreatinine clearance\\n100.0 mL/min\\nCleara')"
+    },
+    {
+      "name": "vancomycin two-level fit recovers CL 2 V 40",
+      "passed": true,
+      "detail": "('ok', '2.00', '40.0', '4. Result\\nWARNING: Target trough 8 is unusual (usual 10-20)\\nCreatinine clearance\\n100.0 mL/min\\nCleara')"
+    },
+    {
+      "name": "vancomycin two-level fit recovers CL 4.2 V 55",
+      "passed": true,
+      "detail": "('ok', '4.20', '55.0', '4. Result\\nWARNING: Target trough 8 is unusual (usual 10-20)\\nWARNING: Infusion rate above 1000 mg/h\\nC')"
+    },
+    {
+      "name": "vancomycin cap path does not throw",
+      "passed": true,
+      "detail": "('ok', [])"
+    },
+    {
+      "name": "vancomycin loading 25 mg/kg capped by 10 mg/min rate",
+      "passed": true,
+      "detail": "('3.3', '2000', '4. Result\\nCreatinine clearance\\n100.0 mL/min\\nClearance\\n3.90 L/h\\nVolume of distribution\\n56.0 L\\nElimination rate / half-life\\n0.070 /h \u00b7 10.0 h\\nPopulation')"
+    },
+    {
+      "name": "gent UI regimen equals independent formula",
+      "passed": true,
+      "detail": "(('140', '12'), 140, 12, 'Gentamicin result\\nCrCl (dosing weight 70.5 kg)\\n88.1 mL/min\\nke / half-life\\n0.272 /h \u00b7 2.5 h\\nVd\\n17.6 L\\nEducational reference model\\n140 mg every 12 h (infuse over ')"
+    },
+    {
+      "name": "gent predicted peak/trough equal simulation",
+      "passed": true,
+      "detail": "(('7.7', '0.3'), 7.7271975478936525, 0.33790691283277235)"
+    },
+    {
+      "name": "gent UI regimen equals independent formula",
+      "passed": true,
+      "detail": "(('120', '24'), 120, 24, 'Gentamicin result\\nCrCl (dosing weight 52.4 kg)\\n30.9 mL/min\\nke / half-life\\n0.105 /h \u00b7 6.6 h\\nVd\\n13.1 L\\nEducational reference model\\n120 mg every 24 h (infuse over ')"
+    },
+    {
+      "name": "gent predicted peak/trough equal simulation",
+      "passed": true,
+      "detail": "(('9.7', '0.8'), 9.718240761516878, 0.8317362820614457)"
+    },
+    {
+      "name": "amik UI regimen equals independent formula",
+      "passed": true,
+      "detail": "(('490', '8'), 490, 8, 'Amikacin result\\nCrCl (dosing weight 81.0 kg)\\n118.7 mL/min\\nke / half-life\\n0.295 /h \u00b7 2.3 h\\nVd\\n20.2 L\\nEducational reference model\\n490 mg every 8 h (infuse over 30')"
+    },
+    {
+      "name": "amik predicted peak/trough equal simulation",
+      "passed": true,
+      "detail": "(('24.8', '2.7'), 24.850145916848767, 2.7178345056875335)"
+    },
+    {
+      "name": "tobra UI regimen equals independent formula",
+      "passed": true,
+      "detail": "(('120', '18'), 120, 18, 'Tobramycin result\\nCrCl (dosing weight 62.1 kg)\\n53.4 mL/min\\nke / half-life\\n0.175 /h \u00b7 4.0 h\\nVd\\n15.5 L\\nEducational reference model\\n120 mg every 18 h (infuse over ')"
+    },
+    {
+      "name": "tobra predicted peak/trough equal simulation",
+      "passed": true,
+      "detail": "(('7.7', '0.4'), 7.724419093548314, 0.3585129474533013)"
+    },
+    {
+      "name": "fluconazole normal renal: load 800 then 400",
+      "passed": true,
+      "detail": "Fluconazole result\nCrCl (Cockcroft-Gault)\n100.0 mL/min\nEducational reference model\nLoad 800 mg once, then 400 mg every 24 h\nPer kg (actual weight)\n11 / 6 mg/kg\nCalculated before rounding\n800 / 400 mg\n"
+    },
+    {
+      "name": "fluconazole CrCl<=50: load capped at 400, maintenance halved",
+      "passed": true,
+      "detail": "Fluconazole result\nCrCl (Cockcroft-Gault)\n33.1 mL/min\nEducational reference model\nLoad 400 mg once, then 200 mg every 24 h\nPer kg (actual weight)\n7 / 3 mg/kg\nCalculated before rounding\n720 / 360 mg\nCrCl 50 or below: the maintenance dose is halved. The loading "
+    },
+    {
+      "name": "fluconazole oesophageal 200 then 100",
+      "passed": true,
+      "detail": "Fluconazole result\nCrCl (Cockcroft-Gault)\n100.0 mL/min\nEducational reference model\nLoad 200 mg once, then 100 mg every 24 h\nPer kg (actual weight)\n3 / 1 mg/kg\nCalculated before rounding\n200 / 100 mg\nO"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 50, \"drug\": \"rivaroxaban\", \"ind\": \"af\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 15, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 50.01, \"drug\": \"rivaroxaban\", \"ind\": \"af\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 20, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 15, \"day\": 21, \"drug\": \"rivaroxaban\", \"ind\": \"vte\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 15, 'hours': 12}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 15, \"day\": 22, \"drug\": \"rivaroxaban\", \"ind\": \"vte\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 20, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 14.9, \"day\": 3, \"drug\": \"rivaroxaban\", \"ind\": \"vte\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'review', 'dose': None, 'hours': None}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 30, \"drug\": \"dabigatran\", \"ind\": \"af\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 75, 'hours': 12}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 30.01, \"drug\": \"dabigatran\", \"ind\": \"af\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 150, 'hours': 12}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 14.9, \"drug\": \"dabigatran\", \"ind\": \"af\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'review', 'dose': None, 'hours': None}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 30, \"drug\": \"dabigatran\", \"ind\": \"vte\", \"lead\": 7, \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'review', 'dose': None, 'hours': None}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 30.01, \"drug\": \"dabigatran\", \"ind\": \"vte\", \"lead\": 7, \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 150, 'hours': 12}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 95, \"drug\": \"edoxaban\", \"ind\": \"af\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 60, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 95.01, \"drug\": \"edoxaban\", \"ind\": \"af\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'review', 'dose': None, 'hours': None}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 50, \"drug\": \"edoxaban\", \"ind\": \"af\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 30, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 50.01, \"drug\": \"edoxaban\", \"ind\": \"af\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 60, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 80, \"drug\": \"edoxaban\", \"ind\": \"vte\", \"lead\": 7, \"weight\": 60}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 30, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 80, \"drug\": \"edoxaban\", \"ind\": \"vte\", \"lead\": 7, \"weight\": 60.1}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 60, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 50, \"drug\": \"edoxaban\", \"ind\": \"vte\", \"lead\": 7, \"weight\": 90}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 30, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 60, \"drug\": \"fondaparinux\", \"ind\": \"vte\", \"weight\": 49.9}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 5, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 60, \"drug\": \"fondaparinux\", \"ind\": \"vte\", \"weight\": 50}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 7.5, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 60, \"drug\": \"fondaparinux\", \"ind\": \"vte\", \"weight\": 100}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 7.5, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 60, \"drug\": \"fondaparinux\", \"ind\": \"vte\", \"weight\": 100.1}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 10, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 29.9, \"drug\": \"fondaparinux\", \"ind\": \"vte\", \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'review', 'dose': None, 'hours': None}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 60, \"drug\": \"fondaparinux\", \"ind\": \"surgical\", \"weight\": 49.9}",
+      "passed": true,
+      "detail": "{'status': 'review', 'dose': None, 'hours': None}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 30, \"drug\": \"enoxaparin\", \"ind\": \"vte\", \"weight\": 80}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 80, 'hours': 12}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 29.9, \"drug\": \"enoxaparin\", \"ind\": \"vte\", \"weight\": 80}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 80, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 30, \"drug\": \"enoxaparin\", \"ind\": \"medical\", \"weight\": 80}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 40, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"crcl\": 29.9, \"drug\": \"enoxaparin\", \"ind\": \"medical\", \"weight\": 80}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 30, 'hours': 24}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"age\": 80, \"crcl\": 60, \"drug\": \"apixaban\", \"ind\": \"af\", \"scr\": 1.0, \"weight\": 60}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 2.5, 'hours': 12}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"age\": 80, \"crcl\": 60, \"drug\": \"apixaban\", \"ind\": \"af\", \"scr\": 1.0, \"weight\": 60.1}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 5, 'hours': 12}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"age\": 79, \"crcl\": 60, \"drug\": \"apixaban\", \"ind\": \"af\", \"scr\": 1.5, \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 5, 'hours': 12}"
+    },
+    {
+      "name": "anticoagulant label boundary {\"age\": 80, \"crcl\": 60, \"drug\": \"apixaban\", \"ind\": \"af\", \"scr\": 1.5, \"weight\": 70}",
+      "passed": true,
+      "detail": "{'status': 'dose', 'dose': 2.5, 'hours': 12}"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T01 IV initiation, ideal-weight male",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x1.00) / Vd | 2.80 L/h / 35.0 L | Half-life | 8.7 h | Recommended IV regimen | Loading: 440 mg over 30 min | 6.3 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 35 mg/h | Per kg')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T02 IV initiation, female",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 52.4 kg | Clearance (factor x1.00) / Vd | 2.10 L/h / 26.2 L | Half-life | 8.7 h | Recommended IV regimen | Loading: 325 mg over 30 min | 6.2 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 26 mg/h | Per kg')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T03 Obese male uses IBW",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 65.9 kg | Clearance (factor x1.00) / Vd | 2.64 L/h / 33.0 L | Half-life | 8.7 h | Recommended IV regimen | Loading: 410 mg over 30 min | 6.2 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 33 mg/h | Per kg')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T04 Underweight female uses actual weight",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 42.0 kg | Clearance (factor x1.00) / Vd | 1.68 L/h / 21.0 L | Half-life | 8.7 h | Recommended IV regimen | Loading: 265 mg over 30 min | 6.3 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 21 mg/h | Per kg')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T05 Smoker, theophylline IV",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 73.2 kg | Clearance (factor x1.60) / Vd | 4.68 L/h / 36.6 L | Half-life | 5.4 h | Recommended IV regimen | Loading: 365 mg over 30 min | 5.0 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 47 mg/h | Per kg')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T06 Heart failure",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 52.4 kg | Clearance (factor x0.50) / Vd | 1.05 L/h / 26.2 L | Half-life | 17.3 h | Recommended IV regimen | Loading: 325 mg over 30 min | 6.2 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 13 mg/h | Per k')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T07 Cirrhosis",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 65.9 kg | Clearance (factor x0.50) / Vd | 1.32 L/h / 33.0 L | Half-life | 17.3 h | Recommended IV regimen | Loading: 410 mg over 30 min | 6.2 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 16 mg/h | Per k')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T08 Heart failure and cirrhosis",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 65.9 kg | Clearance (factor x0.25) / Vd | 0.66 L/h / 33.0 L | Half-life | 34.7 h | Recommended IV regimen | Loading: 410 mg over 30 min | 6.2 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 8 mg/h | Per kg')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T09 Clearance-lowering drug",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x0.60) / Vd | 1.68 L/h / 35.0 L | Half-life | 14.4 h | Recommended IV regimen | Loading: 440 mg over 30 min | 6.3 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 21 mg/h | Per k')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T10 Enzyme inducer",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x1.60) / Vd | 4.48 L/h / 35.0 L | Half-life | 5.4 h | Recommended IV regimen | Loading: 440 mg over 30 min | 6.3 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 56 mg/h | Per kg')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T11 Smoker plus inducer",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x2.56) / Vd | 7.17 L/h / 35.0 L | Half-life | 3.4 h | Recommended IV regimen | Loading: 280 mg over 30 min | 4.0 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 57 mg/h | Per kg')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T12 Already on theophylline, level 6",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x1.00) / Vd | 2.80 L/h / 35.0 L | Half-life | 8.7 h | Recommended IV regimen | Loading: 175 mg over 30 min | 2.5 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 35 mg/h | Per kg')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T13 Already on drug, level above target",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x1.00) / Vd | 2.80 L/h / 35.0 L | Half-life | 8.7 h | Recommended IV regimen | No loading dose needed. | Infusion: 35 mg/h | Per kg IBW | 0.50 mg/kg/h | Predicted steady-state level | 10.0 mg/L | Loading requires ear')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T14 Already on aminophylline, level 9",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 61.4 kg | Clearance (factor x1.00) / Vd | 2.46 L/h / 30.7 L | Half-life | 8.7 h | Recommended IV regimen | Loading: 40 mg over 30 min | 0.7 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 31 mg/h | Per kg ')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T15 Loading exceeds 7 mg/kg cap",
+      "passed": true,
+      "detail": "('ok', 'Critical rule failed \u2014 numeric outputs withheld |  | Loading: NOT SUGGESTED - exceeds the safety cap (7 mg/kg IBW). Pharmacist review required.')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T16 Infusion exceeds 1 mg/kg/h cap",
+      "passed": true,
+      "detail": "('ok', 'Critical rule failed \u2014 numeric outputs withheld |  | Loading: NOT SUGGESTED - exceeds the safety cap (7 mg/kg IBW). Pharmacist review required. Infusion: NOT SUGGESTED - exceeds the safety cap (1.0 mg/kg IBW/h). Pharmacist review required.')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T17 Missing current level, prior exposure",
+      "passed": true,
+      "detail": "('ok', 'Calculation withheld |  | Prior exposure reported but current level missing; unknown is not zero.')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T18 Oral model, nonsmoker",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x1.00) / Vd | 2.80 L/h / 35.0 L | Half-life | 8.7 h | Recommended oral regimen | 350 mg every 12 h (theophylline) | Calculated before rounding | 336 mg | Predicted average level | 10.4 mg/L | Educational population')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T19 Oral model, smoker exceeds 900 mg/day boundary",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 73.2 kg | Clearance (factor x1.60) / Vd | 4.68 L/h / 36.6 L | Half-life | 5.4 h | Recommended oral regimen | Population estimate withheld: above the 900 mg/day prototype boundary (not a universal maximum). Separate measured-level ar')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T20 Oral model, heart failure q12h",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 52.4 kg | Clearance (factor x0.50) / Vd | 1.05 L/h / 26.2 L | Half-life | 17.3 h | Recommended oral regimen | 100 mg every 12 h (theophylline) | Calculated before rounding | 101 mg | Predicted average level | 8.0 mg/L | Educational population')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T21 Oral model, q8h interval",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 67.7 kg | Clearance (factor x1.00) / Vd | 2.71 L/h / 33.9 L | Half-life | 8.7 h | Recommended oral regimen | 200 mg every 8 h (theophylline) | Calculated before rounding | 217 mg | Predicted average level | 9.2 mg/L | Educational population a')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T22 Oral adjustment, level 6 on 300 mg q12h",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 73.2 kg | Clearance (factor x1.60) / Vd | 4.68 L/h / 36.6 L | Half-life | 5.4 h | Recommended oral regimen | Population estimate withheld: above the 900 mg/day prototype boundary (not a universal maximum). Separate measured-level ar')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T23 Oral adjustment hits 25% cap",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x1.00) / Vd | 2.80 L/h / 35.0 L | Half-life | 8.7 h | Recommended oral regimen | 350 mg every 12 h (theophylline) | Calculated before rounding | 336 mg | Predicted average level | 10.4 mg/L | Educational population')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T24 Oral adjustment, level slightly high",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x1.00) / Vd | 2.80 L/h / 35.0 L | Half-life | 8.7 h | Recommended oral regimen | 350 mg every 12 h (theophylline) | Calculated before rounding | 336 mg | Predicted average level | 10.4 mg/L | Educational population')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T25 Oral adjustment, level 15 to target 10",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x1.00) / Vd | 2.80 L/h / 35.0 L | Half-life | 8.7 h | Recommended oral regimen | 350 mg every 12 h (theophylline) | Calculated before rounding | 336 mg | Predicted average level | 10.4 mg/L | Educational population')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T26 IV adjustment hits 25% cap",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x1.00) / Vd | 2.80 L/h / 35.0 L | Half-life | 8.7 h | Recommended IV regimen | Loading: 90 mg over 30 min | 1.3 mg/kg IBW. Aminophylline: infuse slowly (not faster than 25 mg/min). | Infusion: 35 mg/h | Per kg ')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T27 IV adjustment, decrease",
+      "passed": true,
+      "detail": "('ok', 'Theophylline result | Dosing weight (IBW) | 70.0 kg | Clearance (factor x1.00) / Vd | 2.80 L/h / 35.0 L | Half-life | 8.7 h | Recommended IV regimen | No loading dose needed. | Infusion: 35 mg/h | Per kg IBW | 0.50 mg/kg/h | Predicted steady-state level | 10.0 mg/L | Loading requires ear')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T28 Level above automatic scope (18 mg/L)",
+      "passed": true,
+      "detail": "('ok', 'Calculation withheld |  | Current/measured level outside conservative automatic-adjustment scope. Assess clinically.')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T29 Level not at steady state",
+      "passed": true,
+      "detail": "('ok', 'Calculation withheld |  | Current dose, recent exposure and verified steady state required.')"
+    },
+    {
+      "name": "legacy theophylline equals exact solver T30 Measured level of zero",
+      "passed": true,
+      "detail": "('ok', 'Calculation withheld |  | Current/measured level outside conservative automatic-adjustment scope. Assess clinically.')"
+    },
+    {
+      "name": "no uncaught JavaScript errors",
+      "passed": true,
+      "detail": "[]"
+    }
+  ]
+}

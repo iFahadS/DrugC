@@ -1,21 +1,23 @@
 {
-  "build": "7.6-research",
-  "scope": "Engineering regression only; NOT clinical validation",
-  "core_tests": {
-    "passed": 4197,
-    "failed": 0,
-    "failures": []
-  },
-  "browser_tests": {
-    "browser": "Chromium / Playwright",
-    "passed": 131,
+  "build": "7.7.1-research",
+  "scope": "Engineering verification only; NOT clinical validation",
+  "core": {
+    "passed": 1127,
     "failed": 0
   },
-  "index_sha256": "7f2f719964c78039052da9151b6bc148ca709ba00b5110c5e9bc0e43354e4991",
+  "browser": {
+    "browser": "Chromium / Playwright",
+    "passed": 62,
+    "failed": 0
+  },
+  "legacy": {
+    "passed": 85,
+    "failed": 0
+  },
+  "index_sha256": "c8a355a8df4baea6d2ff3c2b843e9e2c3fa148601b9b7c13099ff97f93938625",
   "not_run": [
     "GitHub Actions in the user repository",
     "Safari / iOS / Android",
-    "Independent clinical review",
-    "Live deployment"
+    "Independent clinical review"
   ]
 }
