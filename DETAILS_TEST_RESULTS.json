@@ -1,0 +1,131 @@
+{
+  "passed": 25,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "vancomycin: details show equations, values, results and registered sources",
+      "passed": true,
+      "detail": "(8, [], [])"
+    },
+    {
+      "name": "vancomycin details CrCl equals independent computation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "vancomycin details dose equals the displayed regimen and the independent computation",
+      "passed": true,
+      "detail": "(1000, '4. Result\\nCreatinine clearance\\n100.0 mL/min\\nClearance\\n3.90 L/h\\nVolume of distribution\\n56.0 L\\nElimination rate / half-life\\n0.070 /h \u00b7 10.0 h\\nPopulation estimate (no levels): simplified model CL = 0.65 x CrCl, Vd = 0.7 L/kg. It gives lower clearance than Matzke (0.689 x CrCl + 3.66 mL"
+    },
+    {
+      "name": "gentamicin: details show equations, values, results and registered sources",
+      "passed": true,
+      "detail": "(7, [], [])"
+    },
+    {
+      "name": "gentamicin details dose and interval equal the displayed regimen",
+      "passed": true,
+      "detail": "('140', '12')"
+    },
+    {
+      "name": "amikacin (alternative equation): details show equations, values, results and registered sources",
+      "passed": true,
+      "detail": "(7, [], [])"
+    },
+    {
+      "name": "theophylline IV: details show equations, values, results and registered sources",
+      "passed": true,
+      "detail": "(6, [], [])"
+    },
+    {
+      "name": "theophylline IV details equal displayed loading and infusion",
+      "passed": true,
+      "detail": "('440', '35')"
+    },
+    {
+      "name": "theophylline oral: details show equations, values, results and registered sources",
+      "passed": true,
+      "detail": "(4, [], [])"
+    },
+    {
+      "name": "theophylline oral details equal displayed dose",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "theophylline adjustment: details show equations, values, results and registered sources",
+      "passed": true,
+      "detail": "(5, [], [])"
+    },
+    {
+      "name": "theophylline adjustment still shows the 25%-bounded result",
+      "passed": true,
+      "detail": "Theophylline result\nDosing weight (IBW)\n70.0 kg\nClearance (factor x1.00) / Vd\n2.80 L/h / 35.0 L\nHalf-life\n8.7 h\nRecommended oral regimen\n350 mg every 12 h (theophylline)\nCalculated before rounding\n336"
+    },
+    {
+      "name": "linezolid: details show equations, values, results and registered sources",
+      "passed": true,
+      "detail": "(3, [], [])"
+    },
+    {
+      "name": "linezolid details equal displayed dose",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fluconazole: details show equations, values, results and registered sources",
+      "passed": true,
+      "detail": "(3, [], [])"
+    },
+    {
+      "name": "fluconazole details equal displayed regimen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anticoagulant: apixaban criteria shown and dose equals result",
+      "passed": true,
+      "detail": "Calculation details / \u062a\u0641\u0627\u0635\u064a\u0644 \u0627\u0644\u062d\u0633\u0627\u0628Creatinine clearance (Cockcroft\u2013Gault, actual weight)Equation: (140 \u2212 age) \u00d7 weight \u00f7 (72 \u00d7 SCr) \u00d7 0.85 if femaleValues: (140 \u2212 82) \u00d7 58 \u00f7 (72 \u00d7 1 mg/dL)Result: 46.7"
+    },
+    {
+      "name": "anticoagulant: enoxaparin renal rule shown",
+      "passed": true,
+      "detail": "Calculation details / \u062a\u0641\u0627\u0635\u064a\u0644 \u0627\u0644\u062d\u0633\u0627\u0628Creatinine clearance (Cockcroft\u2013Gault, actual weight)Equation: (140 \u2212 age) \u00d7 weight \u00f7 (72 \u00d7 SCr) \u00d7 0.85 if femaleValues: (140 \u2212 60) \u00d7 80 \u00f7 (72 \u00d7 3 mg/dL)Result: 29.6 mL/minBasis: verified \u00b7 Cockcroft-Gault"
+    },
+    {
+      "name": "dig: details show equations and registered sources",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "phen: details show equations and registered sources",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "tacro: details show equations and registered sources",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "cyclo: details show equations and registered sources",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "ped: details show equations and registered sources",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "split: details show equations and registered sources",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no uncaught JavaScript errors",
+      "passed": true,
+      "detail": "[]"
+    }
+  ]
+}

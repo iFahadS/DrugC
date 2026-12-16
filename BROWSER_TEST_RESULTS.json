@@ -46,7 +46,7 @@
     {
       "name": "split supported UI calculates",
       "passed": true,
-      "detail": "Educational calculation — independent review requiredNOT a treatment order. Successful input checks do not establish clinical suitability.375 + 187.5 + 187.5 = 750 mcgArithmetic split only: 1/2 then 1/4 then 1/4, assessment before each dose. Confirm route-specific order and timing (label: every 6–8 h). No loading total is selected by this utility.Calculation details and model values{\n  \"total\": 75"
+      "detail": "Educational calculation — independent review requiredNOT a treatment order. Successful input checks do not establish clinical suitability.375 + 187.5 + 187.5 = 750 mcgArithmetic split only: 1/2 then 1/4 then 1/4, assessment before each dose. Confirm route-specific order and timing (label: every 6–8 h). No loading total is selected by this utility.Calculation details / تفاصيل الحسابExact split of t"
     },
     {
       "name": "dig invalid input clears result {'hours': 5}",

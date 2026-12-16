@@ -55,3 +55,15 @@ Matzke Vd is 0.72-0.90 L/kg; the kept model uses 0.7 L/kg.
 
 ## Not verified
 Vancomycin BMI >= 30 adjusted-weight convention; theophylline constants; all prototype boundaries (caps, rounding steps); interaction rules (not built yet); clinical suitability of any output.
+
+## 7.9 additions (16 Dec 2026)
+
+### Interaction engine
+- Source: the FDA labels already used by the app (digoxin, theophylline, phenytoin, tacrolimus, cyclosporine, linezolid, fluconazole, apixaban, rivaroxaban, dabigatran, edoxaban, aminoglycosides). 131 rules, all with a source URL and section.
+- Method: the label tables were read and every drug named in them was turned into a rule; classes (for example "strong CYP3A inhibitors") use the label's own member list.
+- `tests/interactions.cjs` (304 checks) re-reads the embedded rule data and re-tests every drug named in the digoxin table, the theophylline Table II, the Prograf table, the apixaban and linezolid sections. Any missed or wrong-severity rule fails the build.
+- Limits: no interaction checking for drugs outside the rule set (the UI says so explicitly); no severity grading beyond the label wording; no dose change is made by the tab.
+
+### Calculation details
+- Every calculator now exposes the equation, the substituted numbers, the intermediate results and the register entry (status + source) for each step.
+- `tests/details.py` (25 checks) confirms that, for every module, the detail block exists, has at least two steps, cites only registered bases, and that its numbers equal the displayed result and an independent recomputation.

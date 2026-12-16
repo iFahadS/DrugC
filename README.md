@@ -1,10 +1,11 @@
-# Clinical Dosing Suite 7.8 (research / educational)
+# Clinical Dosing Suite 7.9 (research / educational)
 
 نسخة بحثية تعليمية غير معتمدة سريريًا. اقرأ `DISCLAIMER.md` و`SCOPE.md` قبل أي استخدام.
 
 ## ماذا يحتوي `index.html`؟
 ملف واحد فيه كل شيء (لا يحتاج ملفات JavaScript خارجية):
 - الحاسبات القديمة مع بوابات حجب محافظة (فانكومايسين، أمينوغليكوزيدات، لينزوليد، فلوكونازول، مضادات التخثر، ثيوفيلين).
+- تبويب التداخلات الدوائية (131 قاعدة من نشرات FDA) وتفاصيل الحساب لكل معادلة.
 - الأقسام الخمسة المعاد بناؤها: Digoxin وPhenytoin وTacrolimus وCyclosporine وإنعاش الأطفال (مرجع تعليمي محدود).
 
 ## ما الذي ترفعه إلى GitHub؟
@@ -14,7 +15,7 @@
 
 **للمراجعة والاختبار التلقائي (موصى به):** ارفع أيضًا
 - مجلد `tests/`
-- مجلد `data/` (يشمل `equations.json`)
+- مجلد `data/` (يشمل `equations.json` و`interactions.json`)
 - مجلد `.github/` (فيه `workflows/tests.yml`؛ مجلد مخفي في بعض الأجهزة)
 - `README.md` و`SCOPE.md` و`CASES.md` و`CHANGELOG.md` و`DISCLAIMER.md`
 - `.gitignore` و`.nojekyll`
@@ -25,7 +26,7 @@
 
 ## بعد الرفع
 1. Settings → Pages → اختر الفرع (`main`) والمجلد (`/ (root)`) ثم Save.
-2. افتح رابط الموقع وتأكد أن أعلى الصفحة يقول `Version 7.8-research`.
+2. افتح رابط الموقع وتأكد أن أعلى الصفحة يقول `Version 7.9-research`.
 3. افتح تبويب **Actions** وتأكد أن سير العمل `Tests` ينجح.
 4. إذا بقيت نسخة قديمة في المتصفح: أغلق كل تبويبات الموقع، امسح بيانات الموقع/الـService Worker، وأعد التحميل.
 

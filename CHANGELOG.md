@@ -1,5 +1,12 @@
 # Changelog
 
+## 7.9 — 2026-12-16
+- New Interactions tab: 131 label-based rules with severity, effect, management, section and source link for every alert.
+- Calculation details: every calculator shows the equation, the substituted values, the result, and the register status/source of each step, in a collapsible "Calculation details" block.
+- Interaction alerts also appear inside the calculator result when the medication list contains a matching drug.
+- Removed the commercial "Plans" mock-up card (the app stays educational and free).
+- New test suite `tests/interactions.cjs` (304 checks): rule integrity, engine behaviour, and every drug named in each label snapshot.
+
 ## 7.8 — 2026-12-14
 - Added `data/equations.json`, an equation register (41 entries) with status and source for each constant; `tests/core.cjs` checks its integrity.
 - Linezolid: an indication is now required; dose and duration follow the label table (400 mg PO q12h for uncomplicated skin infections in adults, 600 mg q12h otherwise).

@@ -1,12 +1,11 @@
 {
-  "build": "7.8-research",
-  "scope": "Engineering verification only; NOT clinical validation",
+  "build": "7.9-research",
+  "scope": "Engineering verification only; NOT clinical validation (owner decision: keep the educational, non-approved wording)",
   "core": {
     "passed": 1129,
     "failed": 0
   },
   "browser": {
-    "browser": "Chromium / Playwright",
     "passed": 62,
     "failed": 0
   },
@@ -14,8 +13,20 @@
     "passed": 97,
     "failed": 0
   },
-  "register": "data/equations.json: 41 entries (28 verified, 5 decision, 3 assumption, 3 prototype_boundary, 2 open)",
-  "index_sha256": "4c0b4532c8eaa05d544ad663a4444a540e45671bd1ba89a5bcf8699a043ae426",
+  "details": {
+    "passed": 25,
+    "failed": 0
+  },
+  "interactions": {
+    "passed": 304,
+    "failed": 0
+  },
+  "reference": {
+    "cases": 30,
+    "status": "verified"
+  },
+  "interaction_rules": 131,
+  "equation_register": "41 entries",
   "not_run": [
     "GitHub Actions in the user repository",
     "Safari / iOS / Android",

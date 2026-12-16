@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "7.8",
+  "version": "7.9",
   "retrieved": "2026-12-14",
   "statuses": {
     "verified": "matches a retrieved source or an independent test",
@@ -380,6 +380,51 @@
       "source": "https://www.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-PALS-CA-250123.pdf",
       "retrieved": "2026-12-14",
       "note": "AHA PALS cardiac arrest algorithm 2025. Educational reference only."
+    },
+    {
+      "id": "common.cockcroft_gault",
+      "module": "all",
+      "item": "Cockcroft-Gault creatinine clearance: (140 - age) x weight / (72 x SCr) x 0.85 if female",
+      "status": "verified",
+      "source": "https://www.hiv.uw.edu/page/clinical-calculators/crcl",
+      "retrieved": "2026-12-14",
+      "note": "Original: Cockcroft DW, Gault MH, Nephron 1976;16:31-41. Estimates CrCl; not adjusted for body surface area and may be less accurate in obesity. Weight choice differs by module and is stated in each result."
+    },
+    {
+      "id": "common.devine_ibw",
+      "module": "all",
+      "item": "Devine ideal body weight: 50 kg (men) or 45.5 kg (women) + 2.3 kg per inch over 60 inches",
+      "status": "verified",
+      "source": "https://www.ecgwaves.com/tools/ideal-body-weight",
+      "retrieved": "2026-12-14",
+      "note": "Below 60 inches the increment is zero. The source notes the formula has not been validated in large prospective studies."
+    },
+    {
+      "id": "common.scr_conversion",
+      "module": "all",
+      "item": "Serum creatinine: 1 mg/dL = 88.4 micromol/L",
+      "status": "verified",
+      "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6336217/table/undtbl9/",
+      "retrieved": "2026-12-14",
+      "note": "Conversion factor table."
+    },
+    {
+      "id": "dig.proportional",
+      "module": "digoxin",
+      "item": "Proportional dose adjustment: new dose = current dose x target / measured level at the same post-dose time",
+      "status": "assumption",
+      "source": "n/a",
+      "retrieved": "2026-12-14",
+      "note": "Linear-kinetics arithmetic assumption; the label notes concentration varies with sampling time, which is why target and sample must refer to the same time. Not a label titration rule."
+    },
+    {
+      "id": "vanc.one_level",
+      "module": "vancomycin",
+      "item": "Single-level fit: clearance found by bisection with population Vd",
+      "status": "assumption",
+      "source": "n/a",
+      "retrieved": "2026-12-14",
+      "note": "Calculator method for one measured level; population Vd is assumed; not verified against a reference method."
     }
   ]
 }

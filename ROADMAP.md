@@ -9,6 +9,10 @@ Delivered: `data/equations.json` (41 entries), model statements in the vancomyci
 Carried forward: two OPEN items (enoxaparin 40 mg prophylaxis text; phenytoin targets and albumin scope) move to Update 3.
 Decisions recorded: vancomycin keeps the current model; amikacin keeps the lower-ke equation with a "sources differ" note; dosing-weight threshold stays at 120%.
 
+## Update 1b — 7.9: Interaction engine and calculation details (DONE 16 Dec 2026)
+Delivered: Interactions tab (131 rules, each with effect, management, mechanism/section and source), per-calculation equation details in every module, interaction alerts inside calculator results, removal of the commercial plans mock-up.
+Carried forward: expanding the rule set beyond the app drugs (needs a licensed source such as DDInter for non-commercial use), and severity grading review.
+
 ## Update 2 — 7.9: Interaction engine v1
 Goal: flag clinically relevant interactions among the app's drugs and common co-medications, with mechanism and management, without silent dose changes.
 Work:
