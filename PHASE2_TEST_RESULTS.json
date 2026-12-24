@@ -1,0 +1,231 @@
+{
+ "passed": 45,
+ "failed": 0,
+ "checks": [
+  {
+   "name": "Ctrl+K opens the palette and focuses the search box",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "page content is inert while the palette is open",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "palette exposes dialog/combobox/listbox semantics",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "Esc closes and focus returns to the previous element",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "typing \"vanc\" ranks Vancomycin first",
+   "passed": true,
+   "detail": "['Open: Vancomycincalculator', 'Open: Anticoagulantscalculator']"
+  },
+  {
+   "name": "Enter opens the vancomycin calculator and closes the palette",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "\"aminoglycoside\" lists gentamicin, amikacin and tobramycin",
+   "passed": true,
+   "detail": "Open: Gentamicincalculator Open: Amikacincalculator Open: Tobramycincalculator"
+  },
+  {
+   "name": "Ctrl+K toggles the palette closed",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "\"warfarin\" opens the anticoagulant calculator",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "arrow keys move the active option (and wrap)",
+   "passed": true,
+   "detail": "('cmdk_o0', 'cmdk_o1', 'cmdk_o0')"
+  },
+  {
+   "name": "ArrowUp from the first option wraps to the last",
+   "passed": true,
+   "detail": "cmdk_o15"
+  },
+  {
+   "name": "Tab keeps focus inside the palette",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "no match shows an explicit message",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "Enter with no match does nothing and keeps the palette open",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "\"Clear patient\" action empties the patient bar",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "\"Go to patient bar\" focuses the age field",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "a known drug offers \"Add to medication list\"",
+   "passed": true,
+   "detail": "['Open: Linezolidcalculator', 'Add \"linezolid\" to the interaction medication listinteractions']"
+  },
+  {
+   "name": "adding from the palette puts the drug in the interaction list",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "the visible search button opens the palette (touch)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "clicking the backdrop closes the palette",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "every form control has an accessible name (227 controls)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "every button has a name",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "no duplicate ids",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "no positive tabindex",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "external links use rel=noopener",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "aria-controls / aria-labelledby targets exist",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "document language, title, one h1 and one main landmark",
+   "passed": true,
+   "detail": "{'unlabeled': [], 'unnamedButtons': [], 'dup': [], 'posTab': 0, 'blank': 0, 'badRefs': [], 'lang': 'en', 'title': 'Clinical Dosing Suite \u2014 7.10 research', 'h1': 1, 'main': 1, 'live': 14, 'controls': 227}"
+  },
+  {
+   "name": "result areas are live regions (at least 10)",
+   "passed": true,
+   "detail": "14"
+  },
+  {
+   "name": "first Tab stop is the skip link",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "skip link moves to the main content",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "search button is reachable by keyboard",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "keyboard focus shows a visible focus ring",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "patient bar summary toggles with the keyboard",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "light theme: all text meets WCAG AA 4.5:1 (15 samples)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "light theme: input border meets 3:1",
+   "passed": true,
+   "detail": "3.49"
+  },
+  {
+   "name": "dark theme: all text meets WCAG AA 4.5:1 (15 samples)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "dark theme: input border meets 3:1",
+   "passed": true,
+   "detail": "4.03"
+  },
+  {
+   "name": "every calculation step has a Copy button",
+   "passed": true,
+   "detail": "(7, 7)"
+  },
+  {
+   "name": "a \"Copy all steps\" button exists",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "steps are numbered by a CSS counter (marker, increment, reset)",
+   "passed": true,
+   "detail": "['counter(s)', 's 1', 's 0']"
+  },
+  {
+   "name": "Copy step puts exactly that step on the clipboard (no button text)",
+   "passed": true,
+   "detail": "Ideal body weightEquation: 50 + 2.3 \u00d7 (height in \u2212 60), not below the base valueValues: height 175 cm = 68.9 in \u2192 IBW 70"
+  },
+  {
+   "name": "button confirms with \"Copied\"",
+   "passed": true,
+   "detail": "Copied"
+  },
+  {
+   "name": "Copy all gives one numbered line per step",
+   "passed": true,
+   "detail": "(7, 7)"
+  },
+  {
+   "name": "copied steps contain the equation and the CrCl result",
+   "passed": true,
+   "detail": "1. Ideal body weightEquation: 50 + 2.3 \u00d7 (height in \u2212 60), not below the base valueValues: height 175 cm = 68.9 in \u2192 IBW 70.46 kgResult: 70.5 kgBasis: verified "
+  },
+  {
+   "name": "no uncaught JavaScript errors",
+   "passed": true,
+   "detail": "[]"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
-  "build": "7.10-phase1-research",
+  "build": "7.10-phase2-research",
   "scope": "Engineering verification only; NOT clinical validation (owner decision: keep the educational, non-approved wording)",
   "core": {
     "passed": 1129,
@@ -35,5 +35,10 @@
   "patientbar": {
     "passed": 45,
     "failed": 0
-  }
+  },
+  "phase2": {
+    "passed": 45,
+    "failed": 0
+  },
+  "total_checks": 1737
 }

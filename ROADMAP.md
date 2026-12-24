@@ -14,7 +14,7 @@ Delivered: Interactions tab (131 rules, each with effect, management, mechanism/
 Carried forward: expanding the rule set beyond the app drugs (needs a licensed source such as DDInter for non-commercial use), and severity grading review.
 
 ## Update 3a — 7.10 phase 1: patient bar and design tokens (DONE 24 Dec 2026)
-Phase 2 (next): command palette (Ctrl+K), accessibility pass (labels, keyboard navigation, contrast), numbered calculation steps with copy buttons.
+Phase 2 (DONE 24 Dec 2026): command palette, accessibility pass, numbered steps with copy buttons. Remaining for 7.10: save/restore of calculator inputs per patient session and real-device checks.
 
 ## Update 2 — 7.9: Interaction engine v1
 Goal: flag clinically relevant interactions among the app's drugs and common co-medications, with mechanism and management, without silent dose changes.

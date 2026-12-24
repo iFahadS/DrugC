@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.10 (phase 2) — 2026-12-24
+- Command palette (Ctrl+K / Cmd+K or the Search button): open any calculator, go to the patient bar, clear the patient, or add a drug to the interaction list; keyboard-only operation, focus trap, focus restored on close.
+- Accessibility pass: skip link, main landmark, accessible names for all 227 form controls, live regions for results, visible focus ring, reduced-motion support, warning colour and input borders raised to meet WCAG AA contrast in both themes.
+- Calculation details: numbered steps with a Copy button per step and Copy all steps.
+- New test suite `tests/phase2.py` (45 checks) and `TEST_REPORT.md`.
+
 ## 7.10 (phase 1) — 2026-12-24
 - Shared patient bar: age, sex, height, weight and SCr (mg/dL or µmol/L) are entered once and fill the adult calculators (vancomycin, aminoglycosides, digoxin, theophylline, linezolid, fluconazole, anticoagulants, phenytoin/tacrolimus/cyclosporine age). Filled fields get a dashed border; editing one overrides it; "Clear patient" empties everything it filled. Paediatric inputs are never touched. Nothing is stored.
 - The bar shows IBW, BMI and Cockcroft-Gault CrCl (actual weight); each calculator still applies its own weight rule and shows it in its calculation details.

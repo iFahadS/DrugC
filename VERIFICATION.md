@@ -71,3 +71,6 @@ Vancomycin BMI >= 30 adjusted-weight convention; theophylline constants; all pro
 ## 7.10 phase 1 (24 Dec 2026)
 - Patient bar: 45 browser checks. Every mapped field in 8 calculators receives the bar value; the unit selects follow the bar; the mg/dL-only digoxin field converts from µmol/L; CrCl on the bar (independent formula) equals the vancomycin calculation details; clear empties all filled fields; paediatric inputs stay empty; no JavaScript errors.
 - Not verified: iOS/Android rendering, screen-reader behaviour (phase 2).
+
+## 7.10 phase 2 (24 Dec 2026)
+See `TEST_REPORT.md`: 1737 checks, 0 failures. Contrast, labels, landmarks, keyboard operation, focus management and clipboard output are tested; real-device and screen-reader behaviour are not.
