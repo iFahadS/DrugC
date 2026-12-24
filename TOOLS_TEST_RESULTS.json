@@ -1,0 +1,91 @@
+{
+ "passed": 17,
+ "failed": 0,
+ "checks": [
+  {
+   "name": "importer merges symmetric pairs and keeps the higher level",
+   "passed": true,
+   "detail": "4"
+  },
+  {
+   "name": "importer skips a drug paired with itself",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "importer maps levels (Unknown -> unclassified, Minor -> minor)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "importer trims and lower-cases names",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "layer is licensed non-commercial and attributed",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "every layer rule is marked as database evidence with a source",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "importer rejects unknown headers",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "commercial build sets the edition and has no layer",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "commercial build has no non-commercial marker",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "commercial build refuses a layer",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "educational build embeds the layer",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "unknown edition rejected",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "full interaction suite passes on the commercial build (391 checks)",
+   "passed": true,
+   "detail": "{'passed': 391, 'failed': 0}"
+  },
+  {
+   "name": "full interaction suite passes on the educational build with the layer (394 checks)",
+   "passed": true,
+   "detail": "{'passed': 394, 'failed': 0}"
+  },
+  {
+   "name": "openFDA parser keeps set id, date and drug name",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "every drafted sentence needs pharmacist review",
+   "passed": true,
+   "detail": "[{'sentence': '7.1 Amiodarone increases digoxin concentration by 70%.', 'status': 'needs-pharmacist-review'}, {'sentence': 'Reduce the digoxin dose by half.', 'status': 'needs-pharmacist-review'}]"
+  },
+  {
+   "name": "empty payload gives no candidates",
+   "passed": true,
+   "detail": ""
+  }
+ ]
+}

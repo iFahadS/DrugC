@@ -405,12 +405,12 @@
     {
       "name": "legacy theophylline equals exact solver T15 Loading exceeds 7 mg/kg cap",
       "passed": true,
-      "detail": "('ok', 'Critical rule failed \u2014 numeric outputs withheld |  | Loading: NOT SUGGESTED - exceeds the safety cap (7 mg/kg IBW). Pharmacist review required.')"
+      "detail": "('ok', 'Critical rule failed \u00e2\u20ac\u201d numeric outputs withheld |  | Loading: NOT SUGGESTED - exceeds the safety cap (7 mg/kg IBW). Pharmacist review required.')"
     },
     {
       "name": "legacy theophylline equals exact solver T16 Infusion exceeds 1 mg/kg/h cap",
       "passed": true,
-      "detail": "('ok', 'Critical rule failed \u2014 numeric outputs withheld |  | Loading: NOT SUGGESTED - exceeds the safety cap (7 mg/kg IBW). Pharmacist review required. Infusion: NOT SUGGESTED - exceeds the safety cap (1.0 mg/kg IBW/h). Pharmacist review required.')"
+      "detail": "('ok', 'Critical rule failed \u00e2\u20ac\u201d numeric outputs withheld |  | Loading: NOT SUGGESTED - exceeds the safety cap (7 mg/kg IBW). Pharmacist review required. Infusion: NOT SUGGESTED - exceeds the safety cap (1.0 mg/kg IBW/h). Pharmacist review required.')"
     },
     {
       "name": "legacy theophylline equals exact solver T17 Missing current level, prior exposure",

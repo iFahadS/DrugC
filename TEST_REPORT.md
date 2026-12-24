@@ -1,6 +1,6 @@
-# Test report — DrugC 7.10 (phase 2), 24 Dec 2026
+# Test report — DrugC 7.11, 24 Dec 2026
 
-Environment: Chromium (Playwright) at 430 px and 900 px widths, Node. Engineering verification only; not clinical validation and not a substitute for review on real devices.
+Environment: Chromium (Playwright), Node. Engineering verification only; not clinical validation.
 
 | Suite | File | Checks | Result |
 |---|---|---:|---|
@@ -9,23 +9,17 @@ Environment: Chromium (Playwright) at 430 px and 900 px widths, Node. Engineerin
 | Browser UI | tests/browser.py | 62 | pass |
 | Legacy drugs | tests/legacy.py | 97 | pass |
 | Calculation details | tests/details.py | 25 | pass |
-| Interaction rules | tests/interactions.cjs | 304 | pass |
+| Interaction rules and editions | tests/interactions.cjs | 397 | pass |
 | Patient bar | tests/patientbar.py | 45 | pass |
 | Palette, accessibility, copy | tests/phase2.py | 45 | pass |
-| Total | | 1737 | 0 failures |
+| Plan-B tooling (importer, editions, openFDA drafting) | tests/tools.py | 17 | pass |
+| Edition UI (educational vs commercial) | tests/editions_ui.py | 7 | pass |
+| **Total** | | **1854** | **0 failures** |
 
-## Phase 2 checks (45)
-- Palette (17): Ctrl+K opens and focuses the box; page inert while open; dialog/combobox/listbox roles; Esc closes and returns focus; "vanc" ranks Vancomycin first; Enter opens it; "aminoglycoside" lists three drugs; toggle; "warfarin" opens anticoagulants; arrows move and wrap; Tab trapped; no-match message and harmless Enter; Clear patient; Go to patient bar; add a drug to the interaction list; search button; backdrop closes.
-- Accessibility audit (10): all 227 form controls named; all buttons named; no duplicate ids; no positive tabindex; rel=noopener; ARIA references resolve; language, title, one h1, one main; at least 10 live regions; skip link first and working; search button reachable by keyboard; visible focus ring; keyboard toggle of the patient bar.
-- Contrast (4): every sampled text colour meets 4.5:1 in light and dark themes (15 samples each); input border meets 3:1 in both.
-- Copy buttons (6): one Copy button per step; Copy all; numbered steps; clipboard equals the step text; "Copied" feedback; numbered lines for Copy all.
-- No uncaught JavaScript errors.
-
-## Defects found and fixed in this phase
-1. Warning text (amber) had 3.92:1 contrast on white; darkened to meet 4.5:1.
-2. 69 form controls had no programmatic name; names added.
-3. Input borders were too faint (1.4:1); darkened to 3.5:1 or better.
-4. The new test suite was run against a deliberately broken copy (old amber colour, no `main`, unnamed search box): it failed 3 checks, so it detects these regressions.
+## New in 7.11
+- 93 more interaction checks: every drug named in the warfarin label table 7.2 (inhibitors, inducers) and the amiodarone label (digoxin, warfarin, simvastatin 20 mg limit) must produce an alert with the right direction and wording; amiodarone + warfarin, amiodarone + digoxin and fluconazole + warfarin must give exactly one alert (no duplicates).
+- Edition tests: the educational build with a layer shows database levels with attribution and hides a database level when a label rule exists for the same pair; the commercial build ignores a layer, drops rules without a commercial-use license, contains no non-commercial marker, and passes the full 397-check interaction suite.
+- Tooling tests: importer merges symmetric pairs and keeps the higher level, skips self-pairs, rejects unknown headers; make_edition refuses a layer for the commercial edition; openFDA draft parser marks every sentence as needing pharmacist review.
 
 ## Not tested
-- GitHub Actions in the owner's repository; Safari, iOS and Android; screen readers (NVDA, VoiceOver, TalkBack); axe-core (not available offline, so equivalent checks were written by hand); print layout.
+GitHub Actions in the owner's repository (the workflow now lists all suites); live openFDA calls (no internet in the test environment); the real DDInter CSV header names (importer stops with a message if they differ); Safari/iOS/Android; screen readers; legal and regulatory conclusions.

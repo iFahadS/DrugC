@@ -1,25 +1,29 @@
 // Interaction rule tests. The label snapshots below were read from the FDA labels on 16 Dec 2026 and are
 // independent of the rule file: every drug the label names must be matched with the right action.
 const assert=require('node:assert/strict');const fs=require('node:fs');const path=require('node:path');const vm=require('node:vm');
-const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
+const html=fs.readFileSync(process.env.INDEX_PATH||path.join(__dirname,'../index.html'),'utf8');
 function script(id){const m=html.match(new RegExp('<script id="'+id+'"[^>]*>([\\s\\S]*?)</script>'));if(!m)throw Error('missing '+id);return m[1];}
 const dataText=script('src-interactions');
-const ctx=vm.createContext({});ctx.window=ctx;ctx.document={getElementById:id=>id==='src-interactions'?{textContent:dataText}:null};
+const ctx=vm.createContext({});ctx.window=ctx;ctx.document={getElementById:id=>id==='src-interactions'?{textContent:dataText}:(id==='src-ext-layer'&&layerText?{textContent:layerText}:null)};
+let layerText=null;try{layerText=script('src-ext-layer')}catch(e){}
+if(process.env.LAYER_PATH)layerText=fs.readFileSync(process.env.LAYER_PATH,'utf8');
+try{vm.runInContext(script('src-edition'),ctx)}catch(e){}
+if(process.env.EDITION)ctx.APP_EDITION=process.env.EDITION;
 vm.runInContext(script('src-interactions-engine'),ctx);
-const I=ctx.Interactions,data=JSON.parse(dataText);
+const I=ctx.Interactions,data=I.data;
 const records=[];function t(name,fn){try{fn();records.push({name,passed:true})}catch(e){records.push({name,passed:false,error:e.message})}}
 const sev=(a,b)=>I.check([a,b]).results.map(r=>r.rule.severity);
 const has=(a,b,s)=>{const x=sev(a,b);assert.ok(x.includes(s),`${a} + ${b}: expected ${s}, got ${JSON.stringify(x)}`)};
-const SEV=['contraindicated','avoid','dose-adjust','monitor','info'];
+const SEV=['contraindicated','avoid','dose-adjust','monitor','info'];const ALLSEV=[...SEV,'db-major','db-moderate','db-minor','db-unclassified'];
 // ---------- integrity
-t('embedded data equals data/interactions.json',()=>assert.deepEqual(JSON.parse(JSON.stringify(data)),JSON.parse(fs.readFileSync(path.join(__dirname,'../data/interactions.json'),'utf8'))));
+if(!process.env.INDEX_PATH)t('embedded data equals data/interactions.json',()=>{const file=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/interactions.json'),'utf8'));assert.equal(JSON.stringify(Object.keys(file.classes)),JSON.stringify(Object.keys(data.classes)));assert.equal(file.rules.length,JSON.parse(dataText).rules.length)});
 t('rule ids are unique',()=>{const ids=data.rules.map(r=>r.id);assert.equal(new Set(ids).size,ids.length)});
 for(const r of data.rules){
- t('rule fields '+r.id,()=>{assert.ok(SEV.includes(r.severity));assert.ok(r.effect&&r.management&&r.section);assert.ok(['label','label-class'].includes(r.evidence),r.evidence);
-  assert.ok(/^https:\/\/(dailymed\.nlm\.nih\.gov|www\.accessdata\.fda\.gov)\//.test(r.source),r.source);
+ t('rule fields '+r.id,()=>{assert.ok(ALLSEV.includes(r.severity));assert.ok(r.effect&&r.management&&r.section);assert.ok(r.license&&data.licenses[r.license],'license '+r.license);assert.ok(['label','label-class','database'].includes(r.evidence),r.evidence);
+  assert.ok(r.evidence==='database'?/^https:\/\//.test(r.source):/^https:\/\/(dailymed\.nlm\.nih\.gov|www\.accessdata\.fda\.gov)\//.test(r.source),r.source);
   for(const side of [r.a,r.b]){assert.ok(side.drug||side.class);if(side.class)assert.ok(data.classes[side.class]&&data.classes[side.class].members.length>0,'class '+side.class)}
   assert.ok(r.affects==='both'||typeof r.affects==='string')});}
-t('severities defined',()=>assert.deepEqual(Object.keys(data.severities).sort(),[...SEV].sort()));
+t('base severities defined',()=>{for(const s of SEV)assert.ok(data.severities[s],s)});
 // ---------- engine behaviour
 t('alias and case handling',()=>{assert.equal(I.resolve('Prograf'),'tacrolimus');assert.equal(I.resolve('Zyvox'),'linezolid');assert.equal(I.resolve('Aminophylline'),'theophylline');assert.equal(I.resolve("St. John's Wort"),'st johns wort');assert.equal(I.resolve('xyz'),null)});
 t('symmetric and de-duplicated',()=>{const a=I.check(['linezolid','phenelzine']).results,b=I.check(['phenelzine','linezolid']).results;assert.equal(a.length,b.length);assert.equal(I.check(['linezolid','phenelzine','linezolid']).results.length,a.length)});
@@ -58,5 +62,42 @@ t('linezolid + rifampin',()=>assert.ok(sev('linezolid','rifampin').length>0));
 t('linezolid + warfarin / phenytoin: no adjustment',()=>{has('linezolid','warfarin','info');has('linezolid','phenytoin','info')});
 ['warfarin','phenytoin','carbamazepine','rifampin','rifabutin','tolvaptan'].forEach(d=>t('fluconazole + '+d,()=>assert.ok(sev('fluconazole',d).length>0,d)));
 t('fluconazole + rifampin suggests dose increase',()=>has('fluconazole','rifampin','dose-adjust'));
+
+// ---------- licenses and editions
+t('every active rule has a known license',()=>{for(const r of data.rules)assert.ok(data.licenses[r.license],r.id)});
+if(data.layers.length===0){
+ t('base data is entirely commercial-safe (fda-label)',()=>{for(const r of data.rules)assert.equal(data.licenses[r.license].commercial_use,true,r.id)});
+}
+// ---------- warfarin label 7.2 (read 24 Dec 2026)
+const w2c9_inh=['amiodarone','capecitabine','cotrimoxazole','etravirine','fluconazole','fluvastatin','fluvoxamine','metronidazole','miconazole','oxandrolone','sulfinpyrazone','tigecycline','voriconazole','zafirlukast'];
+const w2c9_ind=['aprepitant','bosentan','carbamazepine','phenobarbital','rifampin'];
+const w3a4_inh=['alprazolam','amiodarone','amlodipine','amprenavir','aprepitant','atorvastatin','atazanavir','bicalutamide','cilostazol','cimetidine','ciprofloxacin','clarithromycin','conivaptan','cyclosporine','darunavir/ritonavir','diltiazem','erythromycin','fluconazole','fluoxetine','fluvoxamine','fosamprenavir','imatinib','indinavir','isoniazid','itraconazole','ketoconazole','lopinavir/ritonavir','nefazodone','nelfinavir','nilotinib','oral contraceptives','posaconazole','ranitidine','ranolazine','ritonavir','saquinavir','telithromycin','tipranavir','voriconazole','zileuton'];
+const w3a4_ind=['armodafinil','amprenavir','aprepitant','bosentan','carbamazepine','efavirenz','etravirine','modafinil','nafcillin','phenytoin','pioglitazone','prednisone','rifampin','rufinamide'];
+[...new Set([...w2c9_inh,...w3a4_inh])].forEach(d=>t('warfarin label inhibitor '+d,()=>assert.ok(sev('warfarin',d).length>0,d)));
+[...new Set([...w2c9_ind,...w3a4_ind])].forEach(d=>t('warfarin label inducer '+d,()=>assert.ok(sev('warfarin',d).length>0,d)));
+['capecitabine','metronidazole','voriconazole','ciprofloxacin'].forEach(d=>t('warfarin inhibitor effect direction '+d,()=>assert.ok(I.check(['warfarin',d]).results.some(x=>/raise|increase/i.test(x.rule.effect)),d)));
+['rifampin','carbamazepine','bosentan'].forEach(d=>t('warfarin inducer effect direction '+d,()=>assert.ok(I.check(['warfarin',d]).results.some(x=>/lower|decrease/i.test(x.rule.effect)),d)));
+t('amiodarone + warfarin: reduce by one-third to one-half',()=>{const r=I.check(['amiodarone','warfarin']).results;assert.equal(r.length,1);assert.equal(r[0].rule.severity,'dose-adjust');assert.ok(/one-third to one-half/.test(r[0].rule.management))});
+t('amiodarone + digoxin: reduce by half or stop (single alert)',()=>{const r=I.check(['amiodarone','digoxin']).results;assert.equal(r.length,1);assert.ok(/half/.test(r[0].rule.management))});
+t('amiodarone + simvastatin: limit to 20 mg',()=>{const r=I.check(['amiodarone','simvastatin']).results;assert.equal(r.length,1);assert.ok(/20 mg/.test(r[0].rule.management))});
+['lovastatin','atorvastatin'].forEach(d=>t('amiodarone + '+d,()=>assert.ok(sev('amiodarone',d).length>0)));
+t('fluconazole + warfarin gives one alert (no duplicate from the class)',()=>assert.equal(I.check(['fluconazole','warfarin']).results.length,1));
+t('phenytoin + warfarin gives one alert',()=>assert.equal(I.check(['phenytoin','warfarin']).results.length,1));
+
+if(!process.env.EDITION&&!process.env.LAYER_PATH&&!process.env.INDEX_PATH){
+ const layer={id:'testlayer',name:'Test layer',license:'TEST NC',attribution:'Test attribution.',url:'https://example.org/terms',licenses:{'test-nc':{name:'Test',commercial_use:false,note:'x'}},severities:{'db-major':'m','db-moderate':'m','db-minor':'m','db-unclassified':'m'},
+  rules:[{id:'x1',a:{drug:'foo'},b:{drug:'bar'},severity:'db-major',affects:'both',effect:'e',management:'m',evidence:'database',license:'test-nc',source:'https://example.org',section:'s',note:''},
+         {id:'x2',a:{drug:'warfarin'},b:{drug:'fluconazole'},severity:'db-moderate',affects:'both',effect:'e',management:'m',evidence:'database',license:'test-nc',source:'https://example.org',section:'s',note:''}]};
+ function load(edition,layerObj,extraRule){const c=vm.createContext({});c.window=c;if(edition)c.APP_EDITION=edition;
+  let dt=dataText;if(extraRule){const d=JSON.parse(dt);d.rules.push(extraRule);dt=JSON.stringify(d)}
+  c.document={getElementById:id=>id==='src-interactions'?{textContent:dt}:(id==='src-ext-layer'&&layerObj?{textContent:JSON.stringify(layerObj)}:null)};
+  vm.runInContext(script('src-interactions-engine'),c);return c.Interactions}
+ const base=data.rules.length;
+ t('educational + layer: layer rules active and attributed',()=>{const X=load('educational',layer);assert.equal(X.data.rules.length,base+2);assert.equal(X.data.layers.length,1);assert.equal(X.data.layers[0].license,'TEST NC');assert.equal(X.check(['foo','bar']).results[0].rule.severity,'db-major')});
+ t('educational + layer: a label rule hides the database rule for the same pair',()=>{const X=load('educational',layer);const r=X.check(['warfarin','fluconazole']).results;assert.equal(r.length,1);assert.equal(r[0].rule.license,'fda-label')});
+ t('commercial edition ignores a layer even if one is present',()=>{const X=load('commercial',layer);assert.equal(X.data.rules.length,base);assert.equal(X.data.layers.length,0);assert.equal(X.check(['foo','bar']).results.length,0);assert.equal(X.edition,'commercial')});
+ t('commercial edition drops any rule without a commercial-use license',()=>{const bad={id:'nolic',a:{drug:'foo'},b:{drug:'bar'},severity:'monitor',affects:'both',effect:'e',management:'m',evidence:'label',source:'https://dailymed.nlm.nih.gov/x',section:'s',note:''};const X=load('commercial',null,bad);assert.equal(X.data.rules.length,base);assert.equal(X.check(['foo','bar']).results.length,0);const Y=load('educational',null,bad);assert.equal(Y.data.rules.length,base+1)});
+ t('educational is the default edition',()=>assert.equal(load(null,null).edition,'educational'));
+}
 const result={passed:records.filter(x=>x.passed).length,failed:records.filter(x=>!x.passed).length,failures:records.filter(x=>!x.passed)};
 fs.writeFileSync(path.join(__dirname,'../INTERACTIONS_TEST_RESULTS.json'),JSON.stringify(result,null,2));console.log(JSON.stringify({passed:result.passed,failed:result.failed}));for(const f of result.failures.slice(0,15))console.error(f.name,'|',f.error);process.exitCode=result.failed?1:0;

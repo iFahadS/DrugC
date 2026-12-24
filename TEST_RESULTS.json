@@ -1,5 +1,5 @@
 {
-  "build": "7.10-phase2-research",
+  "build": "7.11-research",
   "scope": "Engineering verification only; NOT clinical validation (owner decision: keep the educational, non-approved wording)",
   "core": {
     "passed": 1129,
@@ -18,14 +18,14 @@
     "failed": 0
   },
   "interactions": {
-    "passed": 304,
+    "passed": 397,
     "failed": 0
   },
   "reference": {
     "cases": 30,
     "status": "verified"
   },
-  "interaction_rules": 131,
+  "interaction_rules": 138,
   "equation_register": "41 entries",
   "not_run": [
     "GitHub Actions in the user repository",
@@ -40,5 +40,13 @@
     "passed": 45,
     "failed": 0
   },
-  "total_checks": 1737
+  "total_checks": 1854,
+  "tools": {
+    "passed": 17,
+    "failed": 0
+  },
+  "editions_ui": {
+    "passed": 7,
+    "failed": 0
+  }
 }

@@ -135,7 +135,7 @@
   {
    "name": "document language, title, one h1 and one main landmark",
    "passed": true,
-   "detail": "{'unlabeled': [], 'unnamedButtons': [], 'dup': [], 'posTab': 0, 'blank': 0, 'badRefs': [], 'lang': 'en', 'title': 'Clinical Dosing Suite \u2014 7.10 research', 'h1': 1, 'main': 1, 'live': 14, 'controls': 227}"
+   "detail": "{'unlabeled': [], 'unnamedButtons': [], 'dup': [], 'posTab': 0, 'blank': 0, 'badRefs': [], 'lang': 'en', 'title': 'Clinical Dosing Suite \u2014 7.11 research', 'h1': 1, 'main': 1, 'live': 14, 'controls': 227}"
   },
   {
    "name": "result areas are live regions (at least 10)",

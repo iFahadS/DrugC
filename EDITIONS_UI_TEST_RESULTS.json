@@ -1,0 +1,41 @@
+{
+ "passed": 7,
+ "failed": 0,
+ "checks": [
+  {
+   "name": "educational: database pair shown with its level",
+   "passed": true,
+   "detail": "Results (1)\nwarfarin + aspirin \u2014 Major (database)\nEffect: This pair is recorded in the interaction database with level \"major\". The database gives no label wording or size of effect.\nManagement (label"
+  },
+  {
+   "name": "educational: attribution and licence of the layer shown",
+   "passed": true,
+   "detail": "6-12-14): 140 rules. Interactions of the app drugs with selected co-medications, built from FDA labels retrieved on 14 Dec 2026. Not exhaustive: a missing rule is not evidence of no interaction. Rules"
+  },
+  {
+   "name": "educational: no JavaScript errors",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "educational: a label rule hides the database level for the same pair",
+   "passed": true,
+   "detail": "Results (1)\nwarfarin + fluconazole \u2014 Monitor\nEffect: Prothrombin time rises and bleeding events have been reported.\nManagement (label): Monitor PT/INR closely and adjust warfarin.\nAffects: warfarin \u00b7 "
+  },
+  {
+   "name": "commercial: the database-only pair is absent (no alert, explicit no-evidence wording)",
+   "passed": true,
+   "detail": "Results (0)\nNo rule in this rule set matched the entered medications. This is NOT evidence that no interaction exists: the rule set covers the app drugs and selected co-medications from FDA labels onl"
+  },
+  {
+   "name": "commercial: no attribution block and no JavaScript errors",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "commercial: label rules still work (amiodarone + warfarin)",
+   "passed": true,
+   "detail": "Results (1)\nwarfarin + amiodarone \u2014 Dose adjustment\nEffect: Amiodarone potentiates warfarin and can cause serious or fatal bleeding; it raises prothrombin time by about 100% after 3 to 4 days.\nManagem"
+  }
+ ]
+}

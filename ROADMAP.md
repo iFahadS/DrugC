@@ -16,6 +16,10 @@ Carried forward: expanding the rule set beyond the app drugs (needs a licensed s
 ## Update 3a — 7.10 phase 1: patient bar and design tokens (DONE 24 Dec 2026)
 Phase 2 (DONE 24 Dec 2026): command palette, accessibility pass, numbered steps with copy buttons. Remaining for 7.10: save/restore of calculator inputs per patient session and real-device checks.
 
+## Update 4 — 7.11: Licensed rule sets, editions, plan B (DONE 24 Dec 2026)
+Delivered: license field on every rule, educational/commercial editions, optional non-commercial layer importer, openFDA drafting tool, warfarin and amiodarone rules, `COMMERCIAL_PLAN.md`.
+Next for the interaction engine: pharmacist-reviewed rules for the priority drugs listed in COMMERCIAL_PLAN.md section 3.
+
 ## Update 2 — 7.9: Interaction engine v1
 Goal: flag clinically relevant interactions among the app's drugs and common co-medications, with mechanism and management, without silent dose changes.
 Work:

@@ -1,5 +1,12 @@
 # Changelog
 
+## 7.11 — 2026-12-24
+- Interaction rules now carry a `license` and the data file lists the licenses; the engine has two editions (`window.APP_EDITION`): educational (default) and commercial. The commercial edition keeps only rules whose license allows commercial use and ignores any optional external layer.
+- Optional non-commercial database layer: `tools/import_ddinter.py` turns DDInter CSV downloads into `data/ddinter_layer.json`; `tools/make_edition.py` embeds it only in the educational edition. Database levels are shown as "Major/Moderate/Minor (database)" with attribution, and a label rule always hides the database level for the same pair.
+- Plan-B tooling for a commercial-safe database: `tools/draft_from_openfda.py` drafts candidate sentences from the openFDA label endpoint for pharmacist review.
+- New rules from the warfarin and amiodarone labels (+7 rules, 3 classes; 138 rules in total): warfarin with CYP2C9/CYP3A4 inhibitors, inducers and mixed drugs; amiodarone with warfarin, digoxin and statins. Amiodarone moved out of the generic digoxin >50% class so the pair gives one precise alert.
+- Tests: `tests/interactions.cjs` 397 checks (was 304), `tests/tools.py` 17 checks, `tests/editions_ui.py` 7 checks. `COMMERCIAL_PLAN.md` documents the commercial route.
+
 ## 7.10 (phase 2) — 2026-12-24
 - Command palette (Ctrl+K / Cmd+K or the Search button): open any calculator, go to the patient bar, clear the patient, or add a drug to the interaction list; keyboard-only operation, focus trap, focus restored on close.
 - Accessibility pass: skip link, main landmark, accessible names for all 227 form controls, live regions for results, visible focus ring, reduced-motion support, warning colour and input borders raised to meet WCAG AA contrast in both themes.

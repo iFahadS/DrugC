@@ -1,4 +1,4 @@
-# Clinical Dosing Suite 7.10 (research / educational)
+# Clinical Dosing Suite 7.11 (research / educational)
 
 نسخة بحثية تعليمية غير معتمدة سريريًا. اقرأ `DISCLAIMER.md` و`SCOPE.md` قبل أي استخدام.
 
@@ -26,7 +26,7 @@
 
 ## بعد الرفع
 1. Settings → Pages → اختر الفرع (`main`) والمجلد (`/ (root)`) ثم Save.
-2. افتح رابط الموقع وتأكد أن أعلى الصفحة يقول `Version 7.10-research`.
+2. افتح رابط الموقع وتأكد أن أعلى الصفحة يقول `Version 7.11-research`.
 3. افتح تبويب **Actions** وتأكد أن سير العمل `Tests` ينجح.
 4. إذا بقيت نسخة قديمة في المتصفح: أغلق كل تبويبات الموقع، امسح بيانات الموقع/الـService Worker، وأعد التحميل.
 
@@ -39,3 +39,6 @@ python -m playwright install chromium
 python tests/browser.py
 python tests/legacy.py
 ```
+
+## خطة التحويل لنسخة تجارية
+انظر `COMMERCIAL_PLAN.md`: نسختان من نفس الكود (educational / commercial)، وطبقة DDInter اختيارية غير تجارية لا تدخل النسخة التجارية أبدًا، وأدوات `tools/` لبناء قاعدة بديلة من نشرات FDA.

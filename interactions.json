@@ -1,7 +1,7 @@
 {
- "version": "7.9",
+ "version": "7.11",
  "retrieved": "2026-12-14",
- "scope": "Interactions of the app drugs with selected co-medications, built from FDA labels retrieved on 14 Dec 2026. Not exhaustive: a missing rule is not evidence of no interaction.",
+ "scope": "Interactions of the app drugs with selected co-medications, built from FDA labels retrieved on 14 Dec 2026. Not exhaustive: a missing rule is not evidence of no interaction. Rules carry a license field; the commercial edition keeps only rules whose license allows commercial use.",
  "severities": {
   "contraindicated": "label contraindication",
   "avoid": "label says avoid",
@@ -58,7 +58,10 @@
   "lovenox": "enoxaparin",
   "arixtra": "fondaparinux",
   "dilantin": "phenytoin",
-  "coumadin": "warfarin"
+  "coumadin": "warfarin",
+  "jantoven": "warfarin",
+  "pacerone": "amiodarone",
+  "cotrimoxazole": "sulfamethoxazole/trimethoprim"
  },
  "classes": {
   "cyp3a_strong_inhibitor": {
@@ -139,7 +142,6 @@
   "dig_up_gt50": {
    "label": "Digoxin increase greater than 50%",
    "members": [
-    "amiodarone",
     "captopril",
     "clarithromycin",
     "dronedarone",
@@ -486,6 +488,95 @@
    ],
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/050715s041,050716s041,050735s003,050736s001,050737s003,050738s001lbl.pdf",
    "note": "Cyclosporine label names NSAIDs as potentiating renal dysfunction, particularly with dehydration."
+  },
+  "warfarin_inhibitor": {
+   "label": "Warfarin label 7.2: CYP2C9 or CYP3A4 inhibitors",
+   "members": [
+    "alprazolam",
+    "amlodipine",
+    "amprenavir",
+    "atazanavir",
+    "atorvastatin",
+    "bicalutamide",
+    "capecitabine",
+    "cilostazol",
+    "cimetidine",
+    "ciprofloxacin",
+    "clarithromycin",
+    "conivaptan",
+    "cyclosporine",
+    "darunavir/ritonavir",
+    "diltiazem",
+    "erythromycin",
+    "fluoxetine",
+    "fluvastatin",
+    "fluvoxamine",
+    "fosamprenavir",
+    "imatinib",
+    "indinavir",
+    "isoniazid",
+    "itraconazole",
+    "ketoconazole",
+    "lopinavir/ritonavir",
+    "metronidazole",
+    "miconazole",
+    "nefazodone",
+    "nelfinavir",
+    "nilotinib",
+    "oral contraceptives",
+    "oxandrolone",
+    "posaconazole",
+    "ranitidine",
+    "ranolazine",
+    "ritonavir",
+    "saquinavir",
+    "sulfamethoxazole/trimethoprim",
+    "sulfinpyrazone",
+    "telithromycin",
+    "tigecycline",
+    "tipranavir",
+    "voriconazole",
+    "zafirlukast",
+    "zileuton"
+   ],
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+   "note": "Union of the CYP2C9 and CYP3A4 inhibitor columns. Excluded because they have their own rule: amiodarone, fluconazole. Aprepitant and etravirine are in the mixed class."
+  },
+  "warfarin_inducer": {
+   "label": "Warfarin label 7.2: CYP2C9 or CYP3A4 inducers",
+   "members": [
+    "armodafinil",
+    "bosentan",
+    "carbamazepine",
+    "efavirenz",
+    "modafinil",
+    "nafcillin",
+    "phenobarbital",
+    "pioglitazone",
+    "prednisone",
+    "rifampin",
+    "rufinamide"
+   ],
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+   "note": "Union of the CYP2C9 and CYP3A4 inducer columns. Phenytoin has its own rule. Amprenavir is listed in both columns of the label table and is treated as an inhibitor."
+  },
+  "warfarin_mixed": {
+   "label": "Warfarin label 7.2: listed as both inhibitor and inducer",
+   "members": [
+    "aprepitant",
+    "etravirine"
+   ],
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+   "note": "Aprepitant and etravirine appear in both an inhibitor and an inducer column of the label table."
+  },
+  "amio_statin_other": {
+   "label": "Statins other than simvastatin named in the amiodarone label",
+   "members": [
+    "lovastatin",
+    "atorvastatin"
+   ],
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5520f11d-968d-4f4f-bf57-d14369c0d746",
+   "note": ""
   }
  },
  "rules": [
@@ -504,7 +595,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e23bf2a6-1c24-44c4-8135-e469900f84b2",
    "section": "7.2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "dig-lt50",
@@ -521,7 +613,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e23bf2a6-1c24-44c4-8135-e469900f84b2",
    "section": "7.2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "dig-unclear",
@@ -538,7 +631,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e23bf2a6-1c24-44c4-8135-e469900f84b2",
    "section": "7.2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "dig-down",
@@ -555,7 +649,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e23bf2a6-1c24-44c4-8135-e469900f84b2",
    "section": "7.2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "dig-cyclosporine",
@@ -572,7 +667,8 @@
    "evidence": "label",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/050715s041,050716s041,050735s003,050736s001,050737s003,050738s001lbl.pdf",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-allopurinol",
@@ -589,7 +685,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-cimetidine",
@@ -606,7 +703,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-ciprofloxacin",
@@ -623,7 +721,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-clarithromycin",
@@ -640,7 +739,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-disulfiram",
@@ -657,7 +757,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-enoxacin",
@@ -674,7 +775,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-erythromycin",
@@ -691,7 +793,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-ethinyl-estradiol",
@@ -708,7 +811,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-fluvoxamine",
@@ -725,7 +829,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-interferon-alfa",
@@ -742,7 +847,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-methotrexate",
@@ -759,7 +865,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-mexiletine",
@@ -776,7 +883,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-pentoxifylline",
@@ -793,7 +901,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-propafenone",
@@ -810,7 +919,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-propranolol",
@@ -827,7 +937,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-tacrine",
@@ -844,7 +955,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-thiabendazole",
@@ -861,7 +973,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-ticlopidine",
@@ -878,7 +991,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-verapamil",
@@ -895,7 +1009,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-fluconazole",
@@ -912,7 +1027,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-aminoglutethimide",
@@ -929,7 +1045,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-carbamazepine",
@@ -946,7 +1063,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-isoproterenol",
@@ -963,7 +1081,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-moricizine",
@@ -980,7 +1099,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-phenobarbital",
@@ -997,7 +1117,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-phenytoin",
@@ -1014,7 +1135,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-rifampin",
@@ -1031,7 +1153,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-st-johns-wort",
@@ -1048,7 +1171,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-sulfinpyrazone",
@@ -1065,7 +1189,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-lithium",
@@ -1082,7 +1207,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-diazepam",
@@ -1099,7 +1225,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-lorazepam",
@@ -1116,7 +1243,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-midazolam",
@@ -1133,7 +1261,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-flurazepam",
@@ -1150,7 +1279,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-halothane",
@@ -1167,7 +1297,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-ketamine",
@@ -1184,7 +1315,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-adenosine",
@@ -1201,7 +1333,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-fluconazole",
@@ -1218,7 +1351,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-ketoconazole",
@@ -1235,7 +1369,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-itraconazole",
@@ -1252,7 +1387,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-miconazole",
@@ -1269,7 +1405,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-voriconazole",
@@ -1286,7 +1423,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-amiodarone",
@@ -1303,7 +1441,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-fluoxetine",
@@ -1320,7 +1459,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-fluvoxamine",
@@ -1337,7 +1477,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-sertraline",
@@ -1354,7 +1495,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-cimetidine",
@@ -1371,7 +1513,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-omeprazole",
@@ -1388,7 +1531,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-sulfamethoxazole-trimethoprim",
@@ -1405,7 +1549,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-chloramphenicol",
@@ -1422,7 +1567,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-disulfiram",
@@ -1439,7 +1585,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-isoniazid",
@@ -1456,7 +1603,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-up-ticlopidine",
@@ -1473,7 +1621,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-down-carbamazepine",
@@ -1490,7 +1639,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-down-rifampin",
@@ -1507,7 +1657,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-down-ritonavir",
@@ -1524,7 +1675,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-down-nelfinavir",
@@ -1541,7 +1693,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-down-st johns wort",
@@ -1558,7 +1711,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-down-folic acid",
@@ -1575,7 +1729,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-down-sucralfate",
@@ -1592,7 +1747,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-down-theophylline",
@@ -1609,7 +1765,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-antacids",
@@ -1626,7 +1783,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-either-valproate",
@@ -1643,7 +1801,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-either-phenobarbital",
@@ -1660,7 +1819,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-lowers-apixaban",
@@ -1677,7 +1837,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a454cd24-0c6d-46e8-b1e4-197388606175",
    "section": "apixaban 7.2; rivaroxaban 7.3; Dilantin Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-lowers-dabigatran",
@@ -1694,7 +1855,8 @@
    "evidence": "label-class",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9",
    "section": "Dilantin Table 3; dabigatran 5.5; edoxaban 7.2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-lowers-edoxaban",
@@ -1711,7 +1873,8 @@
    "evidence": "label-class",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e77d3400-56ad-11e3-949a-0800200c9a66",
    "section": "Dilantin Table 3; dabigatran 5.5; edoxaban 7.2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-lowers-rivaroxaban",
@@ -1728,7 +1891,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e95389b-0a93-4560-98c5-02637fb2600f",
    "section": "apixaban 7.2; rivaroxaban 7.3; Dilantin Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-lowers-digoxin",
@@ -1745,7 +1909,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-lowers-cyclosporine",
@@ -1762,7 +1927,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-lowers-atorvastatin",
@@ -1779,7 +1945,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-lowers-simvastatin",
@@ -1796,7 +1963,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-lowers-fluvastatin",
@@ -1813,7 +1981,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-warfarin",
@@ -1830,7 +1999,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-azole-eff-fluconazole",
@@ -1847,7 +2017,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-azole-eff-ketoconazole",
@@ -1864,7 +2035,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-azole-eff-itraconazole",
@@ -1881,7 +2053,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-azole-eff-posaconazole",
@@ -1898,7 +2071,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "phen-azole-eff-voriconazole",
@@ -1915,7 +2089,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
    "section": "Table 3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "tacro-strong-inh",
@@ -1932,7 +2107,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b",
    "section": "Table 15",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "tacro-mild-inh",
@@ -1949,7 +2125,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b",
    "section": "Table 15",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "tacro-fluconazole",
@@ -1966,7 +2143,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "tacro-strong-ind",
@@ -1983,7 +2161,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b",
    "section": "Table 15",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "tacro-grapefruit",
@@ -2000,7 +2179,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b",
    "section": "Table 15",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "tacro-down-methylprednisolone",
@@ -2017,7 +2197,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b",
    "section": "Table 15",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "tacro-down-prednisone",
@@ -2034,7 +2215,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b",
    "section": "Table 15",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "tacro-down-caspofungin",
@@ -2051,7 +2233,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b",
    "section": "Table 15",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "tacro-up-metoclopramide",
@@ -2068,7 +2251,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b",
    "section": "Table 15",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "tacro-up-antacids",
@@ -2085,7 +2269,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b",
    "section": "Table 15",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "tacro-nephrotoxic",
@@ -2102,7 +2287,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b",
    "section": "Warnings",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "cyc-up",
@@ -2119,7 +2305,8 @@
    "evidence": "label",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/050715s041,050716s041,050735s003,050736s001,050737s003,050738s001lbl.pdf",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "cyc-down",
@@ -2136,7 +2323,8 @@
    "evidence": "label",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/050715s041,050716s041,050735s003,050736s001,050737s003,050738s001lbl.pdf",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "cyc-nephrotoxic",
@@ -2153,7 +2341,8 @@
    "evidence": "label",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/050715s041,050716s041,050735s003,050736s001,050737s003,050738s001lbl.pdf",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "cyc-statin",
@@ -2170,7 +2359,8 @@
    "evidence": "label",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/050715s041,050716s041,050735s003,050736s001,050737s003,050738s001lbl.pdf",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "fluc-warfarin",
@@ -2187,7 +2377,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "fluc-phenytoin",
@@ -2204,7 +2395,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "fluc-cyclosporine",
@@ -2221,7 +2413,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "fluc-amiodarone",
@@ -2238,7 +2431,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
    "section": "Warnings / Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "linez-maoi",
@@ -2255,7 +2449,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3c55eb4-50f2-47f0-a424-5a6779518e1d",
    "section": "4.2, 7.1",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "linez-serotonergic",
@@ -2272,7 +2467,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3c55eb4-50f2-47f0-a424-5a6779518e1d",
    "section": "5.3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "linez-adrenergic",
@@ -2289,7 +2485,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3c55eb4-50f2-47f0-a424-5a6779518e1d",
    "section": "7.2, 12.3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "linez-none-warfarin",
@@ -2306,7 +2503,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3c55eb4-50f2-47f0-a424-5a6779518e1d",
    "section": "12.3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "linez-none-phenytoin",
@@ -2323,7 +2521,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3c55eb4-50f2-47f0-a424-5a6779518e1d",
    "section": "12.3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "apix-comb-inh",
@@ -2340,7 +2539,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a454cd24-0c6d-46e8-b1e4-197388606175",
    "section": "2.6, 7.1",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "apix-comb-ind",
@@ -2357,7 +2557,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a454cd24-0c6d-46e8-b1e4-197388606175",
    "section": "7.2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "apix-bleeding",
@@ -2374,7 +2575,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a454cd24-0c6d-46e8-b1e4-197388606175",
    "section": "5.2, 7.3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "riva-comb-inh",
@@ -2391,7 +2593,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e95389b-0a93-4560-98c5-02637fb2600f",
    "section": "7.2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "riva-comb-ind",
@@ -2408,7 +2611,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e95389b-0a93-4560-98c5-02637fb2600f",
    "section": "7.3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "riva-bleeding",
@@ -2425,7 +2629,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e95389b-0a93-4560-98c5-02637fb2600f",
    "section": "5.2, 7.4",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "dabi-inducer",
@@ -2442,7 +2647,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9",
    "section": "5.5, 7",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "dabi-pgp-adjust",
@@ -2459,7 +2665,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9",
    "section": "2.2, 2.4, 7",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "dabi-pgp-noadj",
@@ -2476,7 +2683,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9",
    "section": "7.1",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "edox-rifampin",
@@ -2493,7 +2701,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e77d3400-56ad-11e3-949a-0800200c9a66",
    "section": "7.2",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "edox-pgp-vte",
@@ -2510,7 +2719,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e77d3400-56ad-11e3-949a-0800200c9a66",
    "section": "2.2, 7.3",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "agl-nephro",
@@ -2527,7 +2737,8 @@
    "evidence": "label-class",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51fffac8-fb6e-4f7f-b2de-440252781a42",
    "section": "Boxed warning",
-   "note": "Evidence: gentamicin label boxed warning; it names tobramycin, amikacin, vancomycin and other aminoglycosides. Applied to tobramycin and amikacin by class extension because their own labels were not retrieved."
+   "note": "Evidence: gentamicin label boxed warning; it names tobramycin, amikacin, vancomycin and other aminoglycosides. Applied to tobramycin and amikacin by class extension because their own labels were not retrieved.",
+   "license": "fda-label"
   },
   {
    "id": "agl-loop",
@@ -2544,7 +2755,8 @@
    "evidence": "label-class",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51fffac8-fb6e-4f7f-b2de-440252781a42",
    "section": "Boxed warning",
-   "note": "Gentamicin label; applied to the aminoglycoside class."
+   "note": "Gentamicin label; applied to the aminoglycoside class.",
+   "license": "fda-label"
   },
   {
    "id": "cyc-nsaid",
@@ -2561,7 +2773,8 @@
    "evidence": "label",
    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/050715s041,050716s041,050735s003,050736s001,050737s003,050738s001lbl.pdf",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-alcohol",
@@ -2578,7 +2791,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-ephedrine",
@@ -2595,7 +2809,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-pancuronium",
@@ -2612,7 +2827,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "theo-troleandomycin",
@@ -2629,7 +2845,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0d5d1cd-c79b-4229-929c-2eb3e4f43298&version=5",
    "section": "Table II",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "linez-rifampin",
@@ -2646,7 +2863,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3c55eb4-50f2-47f0-a424-5a6779518e1d",
    "section": "12.3",
-   "note": "Other strong enzyme inducers (carbamazepine, phenytoin, phenobarbital) could cause a similar or smaller decrease; not listed as separate rules."
+   "note": "Other strong enzyme inducers (carbamazepine, phenytoin, phenobarbital) could cause a similar or smaller decrease; not listed as separate rules.",
+   "license": "fda-label"
   },
   {
    "id": "fluc-carbamazepine",
@@ -2663,7 +2881,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "fluc-rifampin",
@@ -2680,7 +2899,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "fluc-rifabutin",
@@ -2697,7 +2917,8 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
   },
   {
    "id": "fluc-tolvaptan",
@@ -2714,7 +2935,141 @@
    "evidence": "label",
    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=701cd91f-4f79-48a7-8fe5-a9678d7a4ac8",
    "section": "Drug interactions",
-   "note": ""
+   "note": "",
+   "license": "fda-label"
+  },
+  {
+   "id": "warf-inhibitor",
+   "a": {
+    "drug": "warfarin"
+   },
+   "b": {
+    "class": "warfarin_inhibitor"
+   },
+   "severity": "monitor",
+   "affects": "warfarin",
+   "effect": "The warfarin label lists this drug as an inhibitor of CYP2C9 and/or CYP3A4; inhibitors of warfarin metabolism are expected to raise INR and bleeding risk.",
+   "management": "Monitor INR more closely when starting, stopping or changing the dose of the other drug.",
+   "evidence": "label",
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+   "section": "7.2",
+   "note": "Direction taken from the label's Inhibitors column; the table gives no size of effect.",
+   "license": "fda-label"
+  },
+  {
+   "id": "warf-inducer",
+   "a": {
+    "drug": "warfarin"
+   },
+   "b": {
+    "class": "warfarin_inducer"
+   },
+   "severity": "monitor",
+   "affects": "warfarin",
+   "effect": "The warfarin label lists this drug as an inducer of CYP2C9 and/or CYP3A4; inducers are expected to lower warfarin exposure and INR (loss of anticoagulation).",
+   "management": "Monitor INR more closely when starting, stopping or changing the dose of the other drug.",
+   "evidence": "label",
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+   "section": "7.2",
+   "note": "Direction taken from the label's Inducers column; the table gives no size of effect.",
+   "license": "fda-label"
+  },
+  {
+   "id": "warf-mixed",
+   "a": {
+    "drug": "warfarin"
+   },
+   "b": {
+    "class": "warfarin_mixed"
+   },
+   "severity": "monitor",
+   "affects": "warfarin",
+   "effect": "The warfarin label lists this drug as both an inhibitor and an inducer of warfarin-metabolising enzymes; the net effect on INR can go either way.",
+   "management": "Monitor INR closely when starting, stopping or changing the dose.",
+   "evidence": "label",
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+   "section": "7.2",
+   "note": "",
+   "license": "fda-label"
+  },
+  {
+   "id": "amio-warfarin",
+   "a": {
+    "drug": "amiodarone"
+   },
+   "b": {
+    "drug": "warfarin"
+   },
+   "severity": "dose-adjust",
+   "affects": "warfarin",
+   "effect": "Amiodarone potentiates warfarin and can cause serious or fatal bleeding; it raises prothrombin time by about 100% after 3 to 4 days.",
+   "management": "Reduce the warfarin dose by one-third to one-half and monitor prothrombin time/INR closely.",
+   "evidence": "label",
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5520f11d-968d-4f4f-bf57-d14369c0d746",
+   "section": "7",
+   "note": "Amiodarone is also a CYP2C9 inhibitor in the warfarin label table.",
+   "license": "fda-label"
+  },
+  {
+   "id": "amio-digoxin",
+   "a": {
+    "drug": "amiodarone"
+   },
+   "b": {
+    "drug": "digoxin"
+   },
+   "severity": "dose-adjust",
+   "affects": "digoxin",
+   "effect": "Amiodarone raises the serum digoxin concentration by about 70% after one day.",
+   "management": "Reduce the digoxin dose by half or discontinue it; if digoxin is continued, monitor for toxicity.",
+   "evidence": "label",
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5520f11d-968d-4f4f-bf57-d14369c0d746",
+   "section": "7",
+   "note": "",
+   "license": "fda-label"
+  },
+  {
+   "id": "amio-simvastatin",
+   "a": {
+    "drug": "amiodarone"
+   },
+   "b": {
+    "drug": "simvastatin"
+   },
+   "severity": "dose-adjust",
+   "affects": "simvastatin",
+   "effect": "Amiodarone raises simvastatin exposure (CYP3A inhibition).",
+   "management": "Limit simvastatin to 20 mg daily.",
+   "evidence": "label",
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5520f11d-968d-4f4f-bf57-d14369c0d746",
+   "section": "7",
+   "note": "",
+   "license": "fda-label"
+  },
+  {
+   "id": "amio-statin-other",
+   "a": {
+    "drug": "amiodarone"
+   },
+   "b": {
+    "class": "amio_statin_other"
+   },
+   "severity": "monitor",
+   "affects": "statin",
+   "effect": "Amiodarone raises plasma concentrations of lovastatin and atorvastatin.",
+   "management": "A lower starting dose of CYP3A4 substrates may be required; monitor for statin adverse effects.",
+   "evidence": "label",
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5520f11d-968d-4f4f-bf57-d14369c0d746",
+   "section": "7",
+   "note": "",
+   "license": "fda-label"
   }
- ]
+ ],
+ "licenses": {
+  "fda-label": {
+   "name": "FDA-approved drug labels (public documents), paraphrased",
+   "commercial_use": true,
+   "note": "Facts and recommendations restated in our own words; each rule links to its label. openFDA data is CC0."
+  }
+ }
 }

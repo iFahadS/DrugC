@@ -74,3 +74,9 @@ Vancomycin BMI >= 30 adjusted-weight convention; theophylline constants; all pro
 
 ## 7.10 phase 2 (24 Dec 2026)
 See `TEST_REPORT.md`: 1737 checks, 0 failures. Contrast, labels, landmarks, keyboard operation, focus management and clipboard output are tested; real-device and screen-reader behaviour are not.
+
+## 7.11 (24 Dec 2026)
+- Warfarin label 7.2 (CYP2C9/CYP3A4 inhibitor and inducer tables) and the amiodarone label (digoxin, warfarin, simvastatin 20 mg limit) were read and every named drug is covered by a snapshot test (93 new checks).
+- The warfarin rules take the direction of effect from the label's Inhibitors/Inducers columns; the table gives no size of effect, so no magnitude is claimed. Amprenavir appears in both columns and is treated as an inhibitor; aprepitant and etravirine appear in both and are reported as mixed.
+- Editions: the commercial build is checked for non-commercial markers and the whole interaction suite runs against both builds. The importer's CSV header names (drug A, drug B, level) were not verified against a downloaded file in this session; the importer stops with a message listing the headers it saw if they differ.
+- Not verified: live openFDA queries (no internet in the test environment); legal conclusions in COMMERCIAL_PLAN.md.
