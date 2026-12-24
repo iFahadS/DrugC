@@ -1,0 +1,231 @@
+{
+ "passed": 45,
+ "failed": 0,
+ "checks": [
+  {
+   "name": "bar computes IBW, BMI and CrCl (independent: IBW 70.5, BMI 26.1, CrCl 100.0)",
+   "passed": true,
+   "detail": "IBW 70.5 kg \u00b7 BMI 26.1 \u00b7 CrCl (Cockcroft-Gault, actual weight) 100.0 mL/min. Each calculator applies its own weight rule; see its calculation details."
+  },
+  {
+   "name": "bar fills age",
+   "passed": true,
+   "detail": "50"
+  },
+  {
+   "name": "bar fills gage",
+   "passed": true,
+   "detail": "50"
+  },
+  {
+   "name": "bar fills dig__age",
+   "passed": true,
+   "detail": "50"
+  },
+  {
+   "name": "bar fills tage",
+   "passed": true,
+   "detail": "50"
+  },
+  {
+   "name": "bar fills zage",
+   "passed": true,
+   "detail": "50"
+  },
+  {
+   "name": "bar fills fage",
+   "passed": true,
+   "detail": "50"
+  },
+  {
+   "name": "bar fills ac_age",
+   "passed": true,
+   "detail": "50"
+  },
+  {
+   "name": "bar fills phen__age",
+   "passed": true,
+   "detail": "50"
+  },
+  {
+   "name": "bar fills wt",
+   "passed": true,
+   "detail": "80"
+  },
+  {
+   "name": "bar fills gwt",
+   "passed": true,
+   "detail": "80"
+  },
+  {
+   "name": "bar fills dig__weight",
+   "passed": true,
+   "detail": "80"
+  },
+  {
+   "name": "bar fills twt",
+   "passed": true,
+   "detail": "80"
+  },
+  {
+   "name": "bar fills zwt",
+   "passed": true,
+   "detail": "80"
+  },
+  {
+   "name": "bar fills fwt",
+   "passed": true,
+   "detail": "80"
+  },
+  {
+   "name": "bar fills ac_weight",
+   "passed": true,
+   "detail": "80"
+  },
+  {
+   "name": "bar fills ht",
+   "passed": true,
+   "detail": "175"
+  },
+  {
+   "name": "bar fills ght",
+   "passed": true,
+   "detail": "175"
+  },
+  {
+   "name": "bar fills dig__height",
+   "passed": true,
+   "detail": "175"
+  },
+  {
+   "name": "bar fills tht",
+   "passed": true,
+   "detail": "175"
+  },
+  {
+   "name": "bar fills scr",
+   "passed": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "bar fills gscr",
+   "passed": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "bar fills zscr",
+   "passed": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "bar fills fscr",
+   "passed": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "bar fills ac_scr",
+   "passed": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "bar fills dig__scr",
+   "passed": true,
+   "detail": "1"
+  },
+  {
+   "name": "bar fills sex",
+   "passed": true,
+   "detail": "Male"
+  },
+  {
+   "name": "bar fills gsex",
+   "passed": true,
+   "detail": "Male"
+  },
+  {
+   "name": "bar fills dig__sex",
+   "passed": true,
+   "detail": "Male"
+  },
+  {
+   "name": "bar fills tsex",
+   "passed": true,
+   "detail": "Male"
+  },
+  {
+   "name": "bar fills zsex",
+   "passed": true,
+   "detail": "Male"
+  },
+  {
+   "name": "bar fills fsex",
+   "passed": true,
+   "detail": "Male"
+  },
+  {
+   "name": "bar fills ac_sex",
+   "passed": true,
+   "detail": "Male"
+  },
+  {
+   "name": "filled fields are marked",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "paediatric module is not touched",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "umol/L: unit selects follow, mg/dL-only field converts",
+   "passed": true,
+   "detail": "('umol', '1')"
+  },
+  {
+   "name": "CrCl identical after unit change",
+   "passed": true,
+   "detail": "IBW 70.5 kg \u00b7 BMI 26.1 \u00b7 CrCl (Cockcroft-Gault, actual weight) 100.0 mL/min. Each calculator applies its own weight rule; see its calculation details."
+  },
+  {
+   "name": "manual edit removes the marker (override)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "bar change overwrites the override and re-marks",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "vancomycin calculator uses bar values (CrCl 100.0 in its details)",
+   "passed": true,
+   "detail": "4. Result\nCreatinine clearance\n100.0 mL/min\nClearance\n3.90 L/h\nVolume of distribution\n56.0 L\nElimination rate / half-lif"
+  },
+  {
+   "name": "clear empties bar and every filled field",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "clear removes markers",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "summary resets",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "Done button collapses the bar",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "no uncaught JavaScript errors",
+   "passed": true,
+   "detail": "[]"
+  }
+ ]
+}

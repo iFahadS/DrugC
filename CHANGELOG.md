@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.10 (phase 1) — 2026-12-24
+- Shared patient bar: age, sex, height, weight and SCr (mg/dL or µmol/L) are entered once and fill the adult calculators (vancomycin, aminoglycosides, digoxin, theophylline, linezolid, fluconazole, anticoagulants, phenytoin/tacrolimus/cyclosporine age). Filled fields get a dashed border; editing one overrides it; "Clear patient" empties everything it filled. Paediatric inputs are never touched. Nothing is stored.
+- The bar shows IBW, BMI and Cockcroft-Gault CrCl (actual weight); each calculator still applies its own weight rule and shows it in its calculation details.
+- Design tokens (radius, shadow, focus ring), 44 px touch targets on touch screens, two-column fields on phones; the open bar scrolls with the page, the collapsed bar stays pinned.
+- New test suite `tests/patientbar.py` (45 checks).
+
 ## 7.9 — 2026-12-16
 - New Interactions tab: 131 label-based rules with severity, effect, management, section and source link for every alert.
 - Calculation details: every calculator shows the equation, the substituted values, the result, and the register status/source of each step, in a collapsible "Calculation details" block.

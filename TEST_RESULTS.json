@@ -1,5 +1,5 @@
 {
-  "build": "7.9-research",
+  "build": "7.10-phase1-research",
   "scope": "Engineering verification only; NOT clinical validation (owner decision: keep the educational, non-approved wording)",
   "core": {
     "passed": 1129,
@@ -31,5 +31,9 @@
     "GitHub Actions in the user repository",
     "Safari / iOS / Android",
     "Independent clinical review"
-  ]
+  ],
+  "patientbar": {
+    "passed": 45,
+    "failed": 0
+  }
 }

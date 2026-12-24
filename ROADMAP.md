@@ -13,6 +13,9 @@ Decisions recorded: vancomycin keeps the current model; amikacin keeps the lower
 Delivered: Interactions tab (131 rules, each with effect, management, mechanism/section and source), per-calculation equation details in every module, interaction alerts inside calculator results, removal of the commercial plans mock-up.
 Carried forward: expanding the rule set beyond the app drugs (needs a licensed source such as DDInter for non-commercial use), and severity grading review.
 
+## Update 3a — 7.10 phase 1: patient bar and design tokens (DONE 24 Dec 2026)
+Phase 2 (next): command palette (Ctrl+K), accessibility pass (labels, keyboard navigation, contrast), numbered calculation steps with copy buttons.
+
 ## Update 2 — 7.9: Interaction engine v1
 Goal: flag clinically relevant interactions among the app's drugs and common co-medications, with mechanism and management, without silent dose changes.
 Work:
